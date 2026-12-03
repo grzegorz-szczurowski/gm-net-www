@@ -109,14 +109,15 @@
   .fact span { color: var(--muted); font-size: 15px; }
   .fact.red { border-left-color: var(--red); }
   .portrait { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; object-position: 50% 18%; justify-self: center; margin-bottom: 10px; border: 5px solid #fff; box-shadow: 0 0 0 3px var(--red), 0 12px 30px rgba(0,37,64,.18); }
-  .timeline { margin: 8px 0 0; border-left: 2px solid #d3dae3; }
+  .timeline { margin: 32px 0 30px; padding-top: 4px; border-left: 2px solid #d3dae3; }
+  .timeline .tl:last-child { padding-bottom: 4px; }
   .tl { display: grid; grid-template-columns: 96px 1fr; gap: 14px; padding: 0 0 18px 18px; position: relative; }
   .tl::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--navy); }
   .tl:first-child::before { background: var(--red); }
   .tl > b { font-family: var(--head); color: var(--navy); font-size: 15px; padding-top: 1px; }
   .tl h3 { font-size: 17px; margin: 0 0 4px; }
   .tl p { margin: 0; color: var(--muted); font-size: 15.5px; }
-  .skills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .skills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 0; }
   .skills span { background: #fff; border: 1px solid var(--line); color: var(--navy); font-size: 14px; padding: 6px 12px; border-radius: 20px; }
   .btn-li { background: var(--navy); color: #fff; }
   .btn-li:hover { background: #0b3352; }
