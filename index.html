@@ -33,11 +33,15 @@
 <link rel="icon" href="assets/gm-net-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/gm-net-favicon-180.png">
 <style>
+  /* Kroj zastepczy dla Century Gothic (TeX Gyre Adventor, GUST Font License) - pobierany tylko,
+     gdy w systemie nie ma Century Gothic (Mac, iPhone, Android, Linux). */
+  @font-face { font-family: "GM Adventor"; src: url("assets/fonts/texgyreadventor-regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "GM Adventor"; src: url("assets/fonts/texgyreadventor-bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
   :root {
     /* Paleta i kroje zgodne z Księgą znaku GM-NET */
     --navy: #002540; --red: #BF0000; --red-light: #FF4D4D;
     --ink: #2B2B2B; --muted: #5d6977; --line: #DCE2EA; --bg-soft: #F4F6F9;
-    --head: "Century Gothic", "Futura", "Avenir Next", sans-serif;
+    --head: "Century Gothic", "GM Adventor", sans-serif;
     --body: Calibri, "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
   }
   * { box-sizing: border-box; }

@@ -1,0 +1,3 @@
+TeX Gyre Adventor (GUST e-foundry), pobrane 2026-12-03 z https://mirrors.ctan.org/fonts/tex-gyre/opentype/
+Licencja: GUST Font License, https://www.gust.org.pl/projects/e-foundry/licenses
+Uzycie: kroj zastepczy dla Century Gothic na stronie (gdy system go nie ma).
