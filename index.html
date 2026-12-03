@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GM-NET · Grzegorz Szczurowski · Oprogramowanie, sieci i bezpieczeństwo IT</title>
-<meta name="description" content="Grzegorz Szczurowski (GM-NET), programista i konsultant IT z Dzierżoniowa. Programy na zamówienie dla małych firm i organizacji, do tego sieć, kopie zapasowe i bezpieczeństwo IT. Umowa zlecenie lub o dzieło, także zdalnie.">
+<title>Programista Dzierżoniów – programy na zamówienie · Grzegorz Szczurowski</title>
+<meta name="description" content="Programy na zamówienie dla małych firm i organizacji. Grzegorz Szczurowski, programista z Dzierżoniowa. Do tego sieci, kopie zapasowe i bezpieczeństwo IT. Także zdalnie.">
 <link rel="canonical" href="https://www.gm-net.pl/">
 <meta name="msvalidate.01" content="29F1C73F084F21ECD5F0F8FAD595C52C">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:url" content="https://www.gm-net.pl/">
+<meta property="og:site_name" content="GM-NET">
 <meta property="og:title" content="GM-NET · Grzegorz Szczurowski">
 <meta property="og:description" content="Programy na zamówienie dla małych firm i organizacji, do tego sieć i bezpieczeństwo IT. Umowa zlecenie lub o dzieło.">
 <meta property="og:image" content="https://www.gm-net.pl/assets/og-image.png">
@@ -26,7 +27,8 @@
   "image": "https://www.gm-net.pl/assets/grzegorz-szczurowski.jpg",
   "sameAs": ["https://www.linkedin.com/in/grzegorz-szczurowski/"],
   "address": { "@type": "PostalAddress", "addressLocality": "Dzierżoniów", "addressRegion": "dolnośląskie", "addressCountry": "PL" },
-  "knowsAbout": ["Tworzenie oprogramowania", "Bezpieczeństwo informacji", "Administrowanie siecią", "Administrowanie systemami"]
+  "hasOccupation": { "@type": "Occupation", "name": "Programista", "occupationLocation": { "@type": "City", "name": "Dzierżoniów" } },
+  "knowsAbout": ["Oprogramowanie na zamówienie", "C#", ".NET", "Blazor", "Microsoft SQL Server", "Sieci komputerowe", "Kopie zapasowe", "Bezpieczeństwo informacji", "TISAX"]
 }
 </script>
 <link rel="icon" href="assets/favicon.ico" sizes="any">
@@ -86,10 +88,14 @@
   .sec-head p { color: var(--muted); margin: 14px 0 0; }
 
   /* oferta */
-  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .cards { display: grid; grid-template-columns: 1.7fr 1fr 1fr; gap: 22px; }
   .card { border: 1px solid var(--line); border-radius: 10px; padding: 30px 28px; background: #fff; transition: .15s; }
   .card:hover { box-shadow: 0 10px 30px rgba(0,37,64,.08); transform: translateY(-2px); }
-  .card.main { border-top: 4px solid var(--red); }
+  .card.main { border-top: 4px solid var(--red); background: var(--bg-soft); }
+  .card.main h3 { font-size: 25px; }
+  .card.main p { font-size: 17px; }
+  .cta-more { display: inline-block; margin-top: 14px; font-size: 15px; color: #c9d6e8; }
+  .stack { color: var(--muted); font-size: 15px; margin: 14px 0 0; }
   .card .ico { width: 46px; height: 46px; margin-bottom: 18px; }
   .card h3 { font-size: 21px; margin-bottom: 10px; }
   .card p { color: var(--muted); margin: 0 0 14px; font-size: 16px; }
@@ -212,11 +218,12 @@
     <div>
       <div class="eyebrow">Oprogramowanie · Sieci · Bezpieczeństwo IT</div>
       <h1>Zamieniam arkusze, maile i karteczki w jeden porządny program</h1>
-      <p>Jeśli coś w Twojej firmie albo organizacji działa „na słowo” albo w kilku plikach naraz, zbuduję narzędzie, które pasuje do Waszego sposobu pracy. Zajmę się też siecią, kopiami zapasowymi i zabezpieczeniami, bo nawet najlepszy program nie pomoże, gdy padnie serwer.</p>
+      <p>Piszę programy na zamówienie dla małych firm i organizacji: ewidencje, zgłoszenia, rezerwacje, raporty. Jeśli coś u Was działa „na słowo” albo w pięciu arkuszach naraz, zamienię to w jedno narzędzie, które uporządkuje codzienną pracę. Zajmuję się też siecią, kopiami i bezpieczeństwem IT.</p>
       <div class="cta">
         <a class="btn btn-red" href="#kontakt" data-c="tel" data-pre="Zadzwoń: ">Zadzwoń</a>
         <a class="btn btn-ghost" href="#kontakt" data-c="mail" data-fixed="Napisz e-mail">Napisz e-mail</a>
       </div>
+      <a class="cta-more" href="#kontakt">albo opisz, co chcesz usprawnić →</a>
       <p class="note"><b>Umowa zlecenie lub o dzieło</b> · Dzierżoniów i okolice, zdalnie w całej Polsce</p>
     </div>
     <img class="mark" src="assets/gm-net-znak-ciemne-tlo.svg" alt="">
@@ -227,8 +234,8 @@
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Oferta</div>
-      <h2>Czym się zajmuję</h2>
-      <p>Przede wszystkim programami na zamówienie. Do tego siecią i bezpieczeństwem, bo jedno bez drugiego długo nie działa.</p>
+      <h2>Programy na zamówienie, sieć i bezpieczeństwo</h2>
+      <p>Przede wszystkim programy. Do tego sieć i bezpieczeństwo, bo program jest tyle wart, ile serwer i kopie, na których działa.</p>
     </div>
     <div class="cards">
       <div class="card main">
@@ -239,6 +246,7 @@
           <li>ewidencje, zgłoszenia, rezerwacje, raporty</li>
           <li>koniec z przepisywaniem tych samych danych</li>
           <li>połączenie programów, które dziś działają osobno</li>
+          <li>działa w przeglądarce, także na telefonie, bez instalowania</li>
         </ul>
       </div>
       <div class="card">
@@ -254,7 +262,7 @@
       <div class="card">
         <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linejoin="round"><path d="M24 5 40 11v12c0 10-7 17-16 20C15 40 8 33 8 23V11z"/><path d="m17 24 5 5 9-10" stroke="#BF0000" stroke-linecap="round"/></svg>
         <h3>Bezpieczeństwo IT</h3>
-        <p>Kopie zapasowe, które naprawdę da się odtworzyć, i zabezpieczenia, które nie przeszkadzają w pracy.</p>
+        <p>Konfiguruję kopie zapasowe i sprawdzam, czy da się z nich odtworzyć dane. Zabezpieczenia ustawiam tak, żeby nie przeszkadzały w pracy.</p>
         <ul>
           <li>kopie zapasowe, także w chmurze</li>
           <li>ochrona przed włamaniami i wirusami</li>
@@ -263,7 +271,7 @@
       </div>
     </div>
     <div class="strip">
-      <p><b>Wolisz, żeby ktoś regularnie zaglądał do Waszego IT?</b> Na umowę zlecenie mogę pilnować komputerów, sieci i kopii, zanim coś się zepsuje.</p>
+      <p><b>Wolisz, żeby ktoś regularnie zaglądał do Waszego IT?</b> Na umowę zlecenie mogę pilnować komputerów, sieci i kopii, zanim coś się zepsuje. To opieka planowa, nie pogotowie 24/7: zakres i czas reakcji ustalamy w umowie.</p>
       <a class="btn btn-red" href="#kontakt">Zapytaj o szczegóły</a>
     </div>
   </div>
@@ -274,7 +282,7 @@
     <div class="sec-head">
       <div class="eyebrow">Co mogę zbudować</div>
       <h2>Przykłady</h2>
-      <p>Narzędzia, które w małej firmie albo organizacji najczęściej mają sens. Każde powstaje pod konkretną potrzebę, więc u Was może wyglądać inaczej.</p>
+      <p>Tak mogą wyglądać programy, które buduję. To przykłady zastosowań, a nie lista klientów: każdy program powstaje pod konkretną firmę albo organizację.</p>
     </div>
     <div class="examples">
       <div class="ex"><h3>Ewidencja sprzętu</h3><p>Kto ma który laptop, telefon i licencję, kiedy kończy się gwarancja. Jedna lista zamiast kilku arkuszy.</p></div>
@@ -323,7 +331,7 @@
       <div class="role">Programista i konsultant IT</div>
     </div>
     <div>
-      <p>W IT pracuję od ponad 20 lat. Zaczynałem od naprawiania komputerów, potem przez 15 lat dbałem o sieci, serwery i stanowiska w firmach klientów. Dziś piszę oprogramowanie i zajmuję się bezpieczeństwem IT w zakładzie produkcyjnym z branży motoryzacyjnej.</p>
+      <p>W IT pracuję od ponad 20 lat. Zaczynałem od naprawiania komputerów, potem przez 15 lat dbałem o sieci, serwery i stanowiska w firmach klientów. Dziś piszę oprogramowanie i zajmuję się bezpieczeństwem IT w zakładzie produkcyjnym z branży motoryzacyjnej. Mieszkam w Dzierżoniowie. Przyjmuję zlecenia z okolicy, a zdalnie współpracuję z klientami z całej Polski.</p>
       <p>Z tych lat wyniosłem prostą zasadę: zanim cokolwiek zbuduję, sprawdzam, jak ludzie naprawdę pracują. Program ma im zdjąć robotę z głowy, a nie dołożyć kolejnej.</p>
       <div class="timeline">
         <div class="tl"><b>od 2024</b><div><h3>Specjalista ds. IT – branża motoryzacyjna</h3><p>Piszę oprogramowanie dla biura i produkcji, m.in. portal do zarządzania IT. Przygotowuję zakład do audytu bezpieczeństwa informacji TISAX, piszę polityki i procedury IT, pomagam użytkownikom i utrzymuję infrastrukturę.</p></div></div>
@@ -332,6 +340,7 @@
         <div class="tl"><b>2005–2008</b><div><h3>Serwis komputerów i pierwsze strony WWW</h3><p>Naprawy, konfiguracja i proste strony dla klientów, także na własny rachunek.</p></div></div>
       </div>
       <div class="skills"><span>Tworzenie oprogramowania</span><span>Bezpieczeństwo informacji</span><span>Administrowanie siecią</span><span>Administrowanie systemami</span><span>Wsparcie techniczne</span></div>
+      <p class="stack">Na co dzień piszę w C# (.NET, Blazor) z bazami MS SQL Server. Po stronie infrastruktury: Active Directory i Microsoft 365.</p>
       <p style="margin-top:22px"><a class="btn btn-li" href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener">Profil na LinkedIn</a></p>
     </div>
     <div class="facts">
@@ -339,7 +348,7 @@
       <div class="fact red"><b>20+ lat</b><span>w IT, od serwisu sprzętu po własne programy</span></div>
       <div class="fact"><b>15 lat</b><span>opieki nad IT w firmach klientów</span></div>
       <div class="fact"><b>Od pomysłu do wdrożenia</b><span>projekt, kod, uruchomienie i późniejsza opieka</span></div>
-      <div class="fact"><b>Jeden kontakt</b><span>rozmawiasz z osobą, która wykonuje pracę</span></div>
+      <div class="fact"><b>Bez pośredników</b><span>rozmawiasz z osobą, która projektuje i pisze program</span></div>
     </div>
   </div>
 </section>
