@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GM-NET · Grzegorz Szczurowski · Oprogramowanie, sieci i bezpieczeństwo IT</title>
+<meta name="description" content="Grzegorz Szczurowski (GM-NET), programista i konsultant IT. Tworzę oprogramowanie na zamówienie oraz pomagam w sieciach i bezpieczeństwie IT. Współpraca na umowę zlecenie lub o dzieło, Dzierżoniów i okolice oraz zdalnie.">
+<link rel="canonical" href="https://www.gm-net.pl/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://www.gm-net.pl/">
+<meta property="og:title" content="GM-NET · Grzegorz Szczurowski">
+<meta property="og:description" content="Oprogramowanie szyte na miarę, sieci i bezpieczeństwo IT. Współpraca na umowę zlecenie lub o dzieło.">
+<meta property="og:image" content="https://www.gm-net.pl/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Grzegorz Szczurowski",
+  "jobTitle": "Programista i konsultant IT",
+  "url": "https://www.gm-net.pl/",
+  "image": "https://www.gm-net.pl/assets/grzegorz-szczurowski.jpg",
+  "sameAs": ["https://www.linkedin.com/in/grzegorz-szczurowski/"],
+  "address": { "@type": "PostalAddress", "addressLocality": "Dzierżoniów", "addressRegion": "dolnośląskie", "addressCountry": "PL" },
+  "knowsAbout": ["Tworzenie oprogramowania", "Bezpieczeństwo informacji", "Administrowanie siecią", "Administrowanie systemami"]
+}
+</script>
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/gm-net-favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/gm-net-favicon-180.png">
+<style>
+  :root {
+    /* Paleta i kroje zgodne z Księgą znaku GM-NET */
+    --navy: #002540; --red: #BF0000; --red-light: #FF4D4D;
+    --ink: #2B2B2B; --muted: #5d6977; --line: #DCE2EA; --bg-soft: #F4F6F9;
+    --head: "Century Gothic", "Futura", "Avenir Next", sans-serif;
+    --body: Calibri, "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--body); color: var(--ink); font-size: 17px; line-height: 1.6; background: #fff; }
+  a { color: inherit; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.2; margin: 0; }
+
+  /* naglowek */
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  header img { height: 34px; display: block; }
+  nav { display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
+  nav a:hover { color: var(--navy); }
+  .btn { display: inline-block; text-decoration: none; font-weight: 600; font-size: 15px; padding: 12px 22px; border-radius: 6px; transition: .15s; }
+  .btn-red { background: var(--red); color: #fff; }
+  .btn-red:hover { background: #a30000; }
+  .btn-ghost { border: 1.5px solid rgba(255,255,255,.5); color: #fff; }
+  .btn-ghost:hover { border-color: #fff; }
+  nav .btn { color: #fff; padding: 9px 18px; }
+
+  /* hero */
+  .hero { background: var(--navy); color: #fff; position: relative; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.35fr 1fr; gap: 40px; align-items: center; padding-top: 96px; padding-bottom: 104px; }
+  .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red-light); text-transform: uppercase; margin-bottom: 18px; }
+  .hero h1 { color: #fff; font-size: clamp(34px, 4.6vw, 54px); font-weight: 700; }
+  .hero p { font-size: 19px; color: #c9d6e8; max-width: 560px; margin: 22px 0 34px; }
+  .hero .cta { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero .mark { justify-self: center; width: min(320px, 70%); opacity: .95; }
+  .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--red); }
+
+  section { padding: 88px 0; }
+  .sec-head { max-width: 680px; margin-bottom: 44px; }
+  .sec-head .eyebrow { color: var(--red); }
+  .sec-head h2 { font-size: clamp(28px, 3.2vw, 38px); }
+  .sec-head p { color: var(--muted); margin: 14px 0 0; }
+
+  /* oferta */
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .card { border: 1px solid var(--line); border-radius: 10px; padding: 30px 28px; background: #fff; transition: .15s; }
+  .card:hover { box-shadow: 0 10px 30px rgba(0,37,64,.08); transform: translateY(-2px); }
+  .card.main { border-top: 4px solid var(--red); }
+  .card .ico { width: 46px; height: 46px; margin-bottom: 18px; }
+  .card h3 { font-size: 21px; margin-bottom: 10px; }
+  .card p { color: var(--muted); margin: 0 0 14px; font-size: 16px; }
+  .card ul { margin: 0; padding-left: 18px; color: var(--ink); font-size: 15px; }
+  .card li { margin-bottom: 4px; }
+  .strip { margin-top: 22px; background: var(--bg-soft); border-radius: 10px; padding: 22px 28px; display: flex; gap: 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+  .strip p { margin: 0; color: var(--ink); }
+  .strip b { color: var(--navy); }
+
+  /* o mnie */
+  .about { background: var(--bg-soft); }
+  .about .wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 56px; align-items: start; }
+  .about p { margin: 0 0 16px; }
+  .facts { display: grid; gap: 14px; }
+  .fact { background: #fff; border-radius: 10px; padding: 20px 22px; border-left: 4px solid var(--navy); }
+  .fact b { display: block; font-family: var(--head); font-size: 26px; color: var(--navy); line-height: 1.1; }
+  .fact span { color: var(--muted); font-size: 15px; }
+  .fact.red { border-left-color: var(--red); }
+  .portrait { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; object-position: 50% 18%; justify-self: center; margin-bottom: 10px; border: 5px solid #fff; box-shadow: 0 0 0 3px var(--red), 0 12px 30px rgba(0,37,64,.18); }
+  .timeline { margin: 8px 0 0; border-left: 2px solid #d3dae3; }
+  .tl { display: grid; grid-template-columns: 96px 1fr; gap: 14px; padding: 0 0 18px 18px; position: relative; }
+  .tl::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--navy); }
+  .tl:first-child::before { background: var(--red); }
+  .tl > b { font-family: var(--head); color: var(--navy); font-size: 15px; padding-top: 1px; }
+  .tl h3 { font-size: 17px; margin: 0 0 4px; }
+  .tl p { margin: 0; color: var(--muted); font-size: 15.5px; }
+  .skills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .skills span { background: #fff; border: 1px solid var(--line); color: var(--navy); font-size: 14px; padding: 6px 12px; border-radius: 20px; }
+  .btn-li { background: var(--navy); color: #fff; }
+  .btn-li:hover { background: #0b3352; }
+  .role { color: var(--red); font-family: var(--head); font-size: 17px; margin-top: 6px; }
+  @media (max-width: 520px) { .tl { grid-template-columns: 1fr; gap: 2px; } }
+
+  /* jak pracuje */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; counter-reset: s; }
+  .step { position: relative; padding-top: 18px; border-top: 2px solid var(--line); }
+  .step::before { counter-increment: s; content: "0" counter(s); font-family: var(--head); font-weight: 700; color: var(--red); font-size: 15px; letter-spacing: 1px; }
+  .step h3 { font-size: 19px; margin: 6px 0 8px; }
+  .step p { color: var(--muted); margin: 0; font-size: 15.5px; }
+
+  /* kontakt */
+  .contact { background: var(--navy); color: #fff; }
+  .contact .wrap { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
+  .contact h2 { color: #fff; font-size: clamp(28px, 3.2vw, 38px); }
+  .contact p { color: #c9d6e8; margin: 14px 0 0; }
+  .contact .lines a { display: block; text-decoration: none; font-family: var(--head); font-size: clamp(20px, 2.4vw, 26px); color: #fff; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.15); }
+  .contact .lines a span { display: inline-block; width: 30px; color: var(--red-light); font-weight: 700; }
+  .contact .lines a:hover { color: var(--red-light); }
+
+  /* przyklady */
+  .examples { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .ex { background: var(--bg-soft); border-radius: 10px; padding: 22px 24px; border-left: 4px solid var(--navy); }
+  .ex h3 { font-size: 18px; margin-bottom: 6px; }
+  .ex p { margin: 0; color: var(--muted); font-size: 15.5px; }
+
+  /* wspolpraca */
+  .coop { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .coop .box { border: 1px solid var(--line); border-radius: 10px; padding: 26px 28px; }
+  .coop .box h3 { font-size: 19px; margin-bottom: 12px; }
+  .coop ul { margin: 0; padding-left: 0; list-style: none; }
+  .coop li { padding: 8px 0 8px 26px; border-bottom: 1px solid var(--line); position: relative; }
+  .coop li:last-child { border-bottom: 0; }
+  .coop li::before { content: ""; position: absolute; left: 4px; top: 16px; width: 9px; height: 9px; border-radius: 50%; background: var(--red); }
+  .coop li b { color: var(--navy); }
+
+  /* faq */
+  .faq { background: var(--bg-soft); }
+  .faq details { background: #fff; border-radius: 10px; margin-bottom: 12px; border: 1px solid var(--line); }
+  .faq summary { cursor: pointer; padding: 18px 24px; font-family: var(--head); font-weight: 700; color: var(--navy); font-size: 17px; list-style: none; position: relative; padding-right: 56px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: 24px; top: 14px; font-size: 24px; color: var(--red); font-weight: 400; }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { margin: 0; padding: 0 24px 20px; color: var(--muted); }
+
+  footer { background: #001a2e; color: #8fa3bb; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 22px; padding-bottom: 22px; gap: 16px; flex-wrap: wrap; }
+  footer img { height: 22px; display: block; }
+
+  @media (max-width: 900px) {
+    nav a:not(.btn) { display: none; }
+    .hero .wrap, .about .wrap, .contact .wrap { grid-template-columns: 1fr; }
+    .hero .mark { display: none; }
+    .cards, .examples, .coop { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    section { padding: 64px 0; }
+  }
+  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } header img { height: 28px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#"><img src="assets/gm-net-logo-bez-hasla.svg" alt="GM-NET"></a>
+    <nav>
+      <a href="#oferta">Oferta</a>
+      <a href="#wspolpraca">Współpraca</a>
+      <a href="#o-mnie">O mnie</a>
+      <a href="#faq">Pytania</a>
+      <a class="btn btn-red" href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Oprogramowanie · Sieci · Bezpieczeństwo IT</div>
+      <h1>Oprogramowanie szyte na miarę Twojej firmy</h1>
+      <p>Nie sprzedaję gotowych programów z półki. Buduję rozwiązania dopasowane do tego, jak naprawdę pracujesz. Dbam też o to, żeby Internet działał, a dane były bezpieczne.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="#kontakt" data-c="tel" data-pre="Zadzwoń: ">Zadzwoń</a>
+        <a class="btn btn-ghost" href="#kontakt" data-c="mail" data-fixed="Napisz e-mail">Napisz e-mail</a>
+      </div>
+    </div>
+    <img class="mark" src="assets/gm-net-znak-ciemne-tlo.svg" alt="">
+  </div>
+</div>
+
+<section id="oferta">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Oferta</div>
+      <h2>W czym mogę pomóc</h2>
+      <p>Najważniejsze jest oprogramowanie. Przy okazji zadbam o resztę IT, żeby całość działała razem.</p>
+    </div>
+    <div class="cards">
+      <div class="card main">
+        <svg class="ico" viewBox="0 0 100 100"><polyline points="37,24 13,50 37,76" fill="none" stroke="#002540" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="63,24 87,50 63,76" fill="none" stroke="#002540" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="50" r="8.5" fill="#BF0000"/></svg>
+        <h3>Oprogramowanie na zamówienie</h3>
+        <p>Program, który robi dokładnie to, czego potrzebujesz. Projektuję i buduję od zera, a potem rozwijam razem z Tobą.</p>
+        <ul>
+          <li>ewidencje, zgłoszenia, rezerwacje, raporty</li>
+          <li>automatyzacja powtarzalnej pracy</li>
+          <li>połączenie programów, które dziś nie „rozmawiają” ze sobą</li>
+        </ul>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linecap="round"><circle cx="24" cy="10" r="5"/><circle cx="10" cy="36" r="5"/><circle cx="38" cy="36" r="5"/><path d="M21 14 13 31M27 14l8 17M15 36h18"/><circle cx="24" cy="10" r="1.6" fill="#BF0000" stroke="none"/></svg>
+        <h3>Sieci i serwery</h3>
+        <p>Internet i Wi-Fi, które po prostu działają, w całym biurze.</p>
+        <ul>
+          <li>sieć i Wi-Fi w biurze</li>
+          <li>bezpieczny dostęp do firmy z domu</li>
+          <li>serwer plików i porządek w sprzęcie</li>
+        </ul>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linejoin="round"><path d="M24 5 40 11v12c0 10-7 17-16 20C15 40 8 33 8 23V11z"/><path d="m17 24 5 5 9-10" stroke="#BF0000" stroke-linecap="round"/></svg>
+        <h3>Bezpieczeństwo IT</h3>
+        <p>Twoje dane mają być bezpieczne, a kopia zapasowa ma dać się odtworzyć, gdy będzie potrzebna.</p>
+        <ul>
+          <li>kopie zapasowe, także w chmurze</li>
+          <li>ochrona przed włamaniami i wirusami</li>
+          <li>przegląd zabezpieczeń i przygotowanie do audytu</li>
+        </ul>
+      </div>
+    </div>
+    <div class="strip">
+      <p><b>Potrzebujesz stałego wsparcia IT?</b> W ramach zlecenia mogę dbać o komputery, sieć i kopie zapasowe, zanim coś się zepsuje.</p>
+      <a class="btn btn-red" href="#kontakt">Porozmawiajmy</a>
+    </div>
+  </div>
+</section>
+
+<section id="przyklady" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Co mogę zbudować</div>
+      <h2>Przykłady rozwiązań</h2>
+      <p>Każdy program powstaje pod konkretną potrzebę. Oto kilka typowych pomysłów, od których często zaczynamy.</p>
+    </div>
+    <div class="examples">
+      <div class="ex"><h3>Ewidencja sprzętu</h3><p>Kto ma jaki laptop, telefon czy licencję, kiedy kończy się gwarancja. Wszystko w jednym miejscu zamiast w kilku plikach.</p></div>
+      <div class="ex"><h3>System zgłoszeń</h3><p>Prośby i usterki zgłaszane w jednym miejscu, z historią i informacją, kto się nimi zajmuje.</p></div>
+      <div class="ex"><h3>Rezerwacje</h3><p>Sale, samochody, sprzęt: kalendarz rezerwacji dostępny z komputera i telefonu, bez podwójnych terminów.</p></div>
+      <div class="ex"><h3>Automatyczne raporty</h3><p>Zestawienia, które dziś składa się ręcznie w Excelu, przygotowywane same, codziennie albo na żądanie.</p></div>
+      <div class="ex"><h3>Panel dla członków</h3><p>Dla stowarzyszeń i organizacji: lista członków, składki, dokumenty i komunikaty w jednym miejscu.</p></div>
+      <div class="ex"><h3>Połączenie programów</h3><p>Dane przenoszone automatycznie między programami, które dziś nie „rozmawiają” ze sobą, bez przepisywania.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="wspolpraca" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Współpraca</div>
+      <h2>Jak możemy współpracować</h2>
+      <p>Pracuję na etacie, a zlecenia realizuję dodatkowo. Dzięki temu mogę uczciwie powiedzieć, kiedy i w jakim zakresie jestem dostępny.</p>
+    </div>
+    <div class="coop">
+      <div class="box" style="background:var(--bg-soft); border-color:var(--bg-soft)">
+        <h3>Formy współpracy</h3>
+        <ul>
+          <li><b>Umowa o dzieło</b> – konkretny program albo projekt z określonym efektem.</li>
+          <li><b>Umowa zlecenie</b> – stałe wsparcie, rozwój istniejącego rozwiązania, opieka IT.</li>
+          <li><b>Konsultacje i przeglądy IT</b> – ocena stanu sieci, kopii i zabezpieczeń z raportem dla zarządu.</li>
+        </ul>
+      </div>
+      <div class="box" style="background:var(--bg-soft); border-color:var(--bg-soft)">
+        <h3>Dostępność i obszar</h3>
+        <ul>
+          <li><b>Kiedy:</b> popołudnia i weekendy; pilne sprawy według uzgodnienia.</li>
+          <li><b>Zdalnie:</b> w całej Polsce, większość prac da się wykonać na odległość.</li>
+          <li><b>Na miejscu:</b> Dzierżoniów i okolice, m.in. Świdnica, Wałbrzych, Wrocław.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="o-mnie">
+  <div class="wrap">
+    <div>
+      <div class="sec-head" style="margin-bottom:24px">
+        <div class="eyebrow">O mnie</div>
+        <h2>Grzegorz Szczurowski</h2>
+        <div class="role">Programista i konsultant IT</div>
+      </div>
+      <p>Od ponad 20 lat zajmuję się IT. Zaczynałem od serwisu sprzętu, przez 15 lat utrzymywałem systemy, sieci i komputery klientów firmy świadczącej usługi IT, a dziś projektuję i buduję oprogramowanie dla biznesu.</p>
+      <p>Lubię rozwiązywać problemy całościowo: zrozumieć, jak pracują ludzie, zbudować system, który im to ułatwia, i dopilnować, żeby działał bezpiecznie.</p>
+      <div class="timeline">
+        <div class="tl"><b>od 2024</b><div><h3>Specjalista ds. IT · branża motoryzacyjna</h3><p>Tworzę oprogramowanie wspierające procesy biznesowe i produkcyjne, m.in. portal do zarządzania IT. Przygotowuję lokalne IT do audytu bezpieczeństwa informacji TISAX, opracowuję polityki, procedury i instrukcje IT. Wspieram użytkowników i utrzymuję infrastrukturę IT.</p></div></div>
+        <div class="tl"><b>2009–2024</b><div><h3>Specjalista ds. IT · outsourcing IT dla firm</h3><p>Mała firma świadcząca usługi IT dla innych firm. Utrzymanie systemów, sieci i komputerów u klientów, diagnostyka i serwis sprzętu, nadzór nad projektami i wdrożeniami, bieżące wsparcie użytkowników.</p></div></div>
+        <div class="tl"><b>2009</b><div><h3>Serwisant u producenta sprzętu komputerowego</h3><p>Diagnostyka i naprawa sprzętu komputerowego w serwisie producenta.</p></div></div>
+        <div class="tl"><b>2005–2008</b><div><h3>Serwis komputerów i pierwsze strony WWW</h3><p>Naprawy, konfiguracja i proste strony dla klientów, także na własny rachunek.</p></div></div>
+      </div>
+      <div class="skills"><span>Tworzenie oprogramowania</span><span>Bezpieczeństwo informacji</span><span>Administrowanie siecią</span><span>Administrowanie systemami</span><span>Wsparcie techniczne</span></div>
+      <p style="margin-top:22px"><a class="btn btn-li" href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener">Profil na LinkedIn</a></p>
+    </div>
+    <div class="facts">
+      <img class="portrait" src="assets/grzegorz-szczurowski.jpg" alt="Grzegorz Szczurowski" width="600" height="800">
+      <div class="fact red"><b>20+ lat</b><span>doświadczenia w IT</span></div>
+      <div class="fact"><b>15 lat</b><span>obsługi IT firm klientów w modelu outsourcingu</span></div>
+      <div class="fact"><b>Od zera</b><span>projekt, programowanie, wdrożenie i opieka</span></div>
+      <div class="fact"><b>Jedna osoba</b><span>do kontaktu w każdej sprawie IT, bez pośredników</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="jak-pracuje">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Jak pracuję</div>
+      <h2>Prosto i bez niespodzianek</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Rozmowa</h3><p>Opowiadasz, co Ci przeszkadza albo co chcesz usprawnić. Pytam o szczegóły, nie o technologię.</p></div>
+      <div class="step"><h3>Propozycja</h3><p>Dostajesz opis rozwiązania, zakres i koszt, napisane zrozumiałym językiem.</p></div>
+      <div class="step"><h3>Realizacja</h3><p>Buduję etapami i pokazuję postępy, żebyś mógł zgłaszać uwagi na bieżąco.</p></div>
+      <div class="step"><h3>Opieka</h3><p>Po wdrożeniu dbam o rozwiązanie, poprawki i dalszy rozwój.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Pytania</div>
+      <h2>Najczęstsze pytania</h2>
+    </div>
+    <details><summary>Ile kosztuje program na zamówienie?</summary><p>To zależy od zakresu. Po rozmowie dostajesz wycenę za cały projekt albo stawkę godzinową, zanim cokolwiek zaczniemy. Większe projekty dzielę na etapy, żeby koszt był przewidywalny.</p></details>
+    <details><summary>Ile trwa realizacja?</summary><p>Proste narzędzie to zwykle kilka tygodni, większy system kilka miesięcy. Termin podaję w propozycji i pokazuję postępy po drodze.</p></details>
+    <details><summary>Na jakiej umowie pracujesz?</summary><p>Na umowę o dzieło (konkretny projekt) albo umowę zlecenie (stałe wsparcie i rozwój). Formę dobieramy do rodzaju pracy.</p></details>
+    <details><summary>Czy pomagasz po oddaniu programu?</summary><p>Tak. Po wdrożeniu mogę poprawiać, rozwijać i pilnować działania rozwiązania w ramach osobnego zlecenia.</p></details>
+    <details><summary>Gdzie są przechowywane dane?</summary><p>Tam, gdzie zdecydujesz: na Twoim serwerze albo w chmurze, np. Microsoft 365. Dbam o kopie zapasowe i o to, żeby dostęp mieli tylko uprawnieni.</p></details>
+    <details><summary>Czy musisz przyjeżdżać na miejsce?</summary><p>Zwykle nie. Większość prac wykonuję zdalnie, a w Dzierżoniowie i okolicach mogę też przyjechać.</p></details>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Kontakt</div>
+      <h2>Porozmawiajmy o współpracy</h2>
+      <p>Zadzwoń albo napisz. Umówimy krótką rozmowę o tym, czego potrzebujesz.</p>
+    </div>
+    <div class="lines">
+      <a href="#kontakt" data-c="tel"><span>T</span><b class="v" style="font-weight:inherit">numer telefonu</b></a>
+      <a href="#kontakt" data-c="mail"><span>E</span><b class="v" style="font-weight:inherit">adres e-mail</b></a>
+      <noscript><p style="font-size:14px">Dane kontaktowe wyświetlają się po włączeniu JavaScript. Możesz też napisać przez LinkedIn.</p></noscript>
+      <a href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener"><span>in</span>Profil na LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/gm-net-logo-bez-hasla-ciemne-tlo.svg" alt="GM-NET">
+    <span>© 2026 GM-NET · Grzegorz Szczurowski · <a href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener" style="color:#c9d6e8">LinkedIn</a></span>
+  </div>
+  <div class="wrap" style="padding-top:0; padding-bottom:22px; font-size:12.5px; color:#6f8299; display:block">
+    <b style="color:#8fa3bb">Prywatność:</b> strona nie używa plików cookies ani narzędzi statystyk. Dane przekazane telefonicznie lub e-mailem
+    (imię, kontakt, treść wiadomości) wykorzystuję wyłącznie do odpowiedzi i ustalenia współpracy i nie udostępniam ich innym.
+    Na prośbę usunę je; wystarczy napisać na adres powyżej.
+  </div>
+</footer>
+
+<script>
+/* Ochrona przed robotami zbierającymi adresy: telefon i e-mail nie występują w kodzie strony
+   jawnym tekstem, tylko w postaci zakodowanej, i są składane w przeglądarce. */
+(function () {
+  var d = function (s) { return decodeURIComponent(escape(atob(s))).split('').reverse().join(''); };
+  var K = { tel: 'NTc3MzA0MzY2ODQr', telD: 'NTc3IDMwNCAzNjYgODQr', mail: 'bHAudGVuLW1nQGlrc3dvcnV6Y3pzLnpyb2dlenJn' };
+  document.querySelectorAll('[data-c]').forEach(function (a) {
+    var isTel = a.getAttribute('data-c') === 'tel';
+    var href = isTel ? 'tel:' + d(K.tel) : 'mailto:' + d(K.mail);
+    var shown = isTel ? d(K.telD) : d(K.mail);
+    a.setAttribute('href', href);
+    var v = a.querySelector('.v');
+    if (v) { v.textContent = shown; }
+    else if (a.getAttribute('data-fixed')) { a.textContent = a.getAttribute('data-fixed'); }
+    else { a.textContent = (a.getAttribute('data-pre') || '') + shown; }
+  });
+})();
+</script>
+</body>
+</html>
