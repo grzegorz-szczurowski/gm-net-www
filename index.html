@@ -159,6 +159,11 @@
   .coop li:last-child { border-bottom: 0; }
   .coop li::before { content: ""; position: absolute; left: 4px; top: 16px; width: 9px; height: 9px; border-radius: 50%; background: var(--red); }
   .coop li b { color: var(--navy); }
+  .coop .report { grid-column: 1 / -1; }
+  .coop .report p { margin: 0 0 6px; color: var(--muted); }
+  .coop .report ul { columns: 2; column-gap: 36px; }
+  .coop .report li { break-inside: avoid; }
+  @media (max-width: 900px) { .coop .report ul { columns: 1; } }
 
   /* faq */
   .faq { background: var(--bg-soft); }
@@ -220,7 +225,8 @@
       <div class="cta">
         <a class="btn btn-red" href="#kontakt" data-c="tel" data-pre="Zadzwoń: ">Zadzwoń</a>
         <a class="btn btn-ghost" href="#kontakt" data-c="mail" data-fixed="Napisz e-mail">Napisz e-mail</a>
-      </div>      <p class="note"><b>Umowa zlecenie lub o dzieło</b> · Dzierżoniów i okolice, zdalnie w całej Polsce</p>
+      </div>      <p class="note"><b>Pierwsza rozmowa jest bezpłatna i niezobowiązująca.</b> Zwykle odpowiadam w ciągu jednego dnia roboczego.</p>
+      <p class="note" style="margin-top:6px"><b>Umowa zlecenie lub o dzieło</b> · Dzierżoniów i okolice, zdalnie w całej Polsce</p>
     </div>
     <img class="mark" src="assets/gm-net-znak-ciemne-tlo.svg" alt="">
   </div>
@@ -304,7 +310,7 @@
         <ul>
           <li><b>Umowa o dzieło:</b> konkretny program albo projekt z jasno opisanym efektem.</li>
           <li><b>Umowa zlecenie:</b> stała opieka nad IT albo rozwój programu, który już działa.</li>
-          <li><b>Przegląd IT:</b> sprawdzam sieć, kopie i zabezpieczenia, a wyniki opisuję w raporcie zrozumiałym dla zarządu. Na życzenie porównuję je z wybranymi wymaganiami ISO/IEC 27001 lub NIS2.</li>
+          <li><b>Przegląd IT:</b> sprawdzam sieć, kopie i zabezpieczenia, a wyniki opisuję w raporcie zrozumiałym dla zarządu (szczegóły poniżej).</li>
         </ul>
       </div>
       <div class="box" style="background:var(--bg-soft); border-color:var(--bg-soft)">
@@ -313,6 +319,17 @@
           <li><b>Kiedy:</b> popołudnia i weekendy. Pilne sprawy ustalamy indywidualnie.</li>
           <li><b>Zdalnie:</b> cała Polska. Większość pracy da się zrobić bez przyjazdu.</li>
           <li><b>Na miejscu:</b> Dzierżoniów i okolice, m.in. Świdnica, Wałbrzych, Wrocław.</li>
+        </ul>
+      </div>
+      <div class="box report" style="background:var(--bg-soft); border-color:var(--bg-soft)">
+        <h3>Co dostajesz po przeglądzie IT</h3>
+        <p>Raport w PDF, na podstawie którego zarząd może podjąć decyzje:</p>
+        <ul>
+          <li><b>Stan obecny:</b> sieć, serwery, kopie zapasowe i zabezpieczenia.</li>
+          <li><b>Wykryte problemy:</b> co jest w porządku, a co wymaga poprawy i jak pilnie.</li>
+          <li><b>Zalecenia:</b> co zrobić, w jakiej kolejności, w jakim terminie i za ile.</li>
+          <li><b>Podsumowanie dla zarządu:</b> bez żargonu, ze słowniczkiem pojęć.</li>
+          <li><b>Na życzenie:</b> porównanie z wybranymi wymaganiami ISO/IEC 27001 lub NIS2.</li>
         </ul>
       </div>
     </div>
@@ -386,7 +403,7 @@
     <div>
       <div class="eyebrow">Kontakt</div>
       <h2>Opowiedz, co chcesz usprawnić</h2>
-      <p>Zadzwoń albo napisz kilka zdań o tym, co Wam przeszkadza. Umówimy krótką rozmowę i od razu powiem, czy i jak mogę pomóc.</p>
+      <p>Zadzwoń albo napisz kilka zdań o tym, co Wam przeszkadza. Umówimy krótką, bezpłatną rozmowę i od razu powiem, czy i jak mogę pomóc. Odpowiadam zwykle w ciągu jednego dnia roboczego.</p>
     </div>
     <div class="lines">
       <a href="#kontakt" data-c="tel"><span>T</span><b class="v" style="font-weight:inherit">numer telefonu</b></a>
