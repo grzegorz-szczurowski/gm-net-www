@@ -44,7 +44,9 @@
   body { margin: 0; font-family: var(--body); color: var(--ink); font-size: 17px; line-height: 1.6; background: #fff; }
   a { color: inherit; }
   .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-  h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.2; margin: 0; }
+  h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.2; margin: 0; text-wrap: balance; }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--red-light); outline-offset: 3px; border-radius: 4px; }
+  section[id], .hero { scroll-margin-top: 72px; }
 
   /* naglowek */
   header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
@@ -67,6 +69,8 @@
   .hero h1 { color: #fff; font-size: clamp(34px, 4.6vw, 54px); font-weight: 700; }
   .hero p { font-size: 19px; color: #c9d6e8; max-width: 560px; margin: 22px 0 34px; }
   .hero .cta { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero .note { font-size: 15px; color: #9fb3cb; margin: 22px 0 0; }
+  .hero .note b { color: #fff; font-weight: 600; }
   .hero .mark { justify-self: center; width: min(320px, 70%); opacity: .95; }
   .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--red); }
 
@@ -160,7 +164,19 @@
   footer img { height: 22px; display: block; }
 
   @media (max-width: 900px) {
-    nav a:not(.btn) { display: none; }
+    header .wrap { height: auto; flex-wrap: wrap; padding-top: 12px; padding-bottom: 0; row-gap: 6px; }
+    nav { order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; }
+    nav a { white-space: nowrap; }
+    nav .btn { background: none; color: var(--red); padding: 0; font-weight: 700; }
+    .hero .wrap { padding-top: 56px; padding-bottom: 64px; }
+    .hero .cta .btn { flex: 1 1 100%; text-align: center; }
+    .about .wrap { gap: 32px; }
+    .about .sec-head { margin-bottom: 0 !important; }
+    .about .facts { grid-template-columns: 1fr 1fr; order: 1; }
+    .about .wrap > div:not(.sec-head):not(.facts) { order: 2; }
+    .fact span { font-size: 14px; line-height: 1.4; display: block; margin-top: 4px; }
+    .about .portrait { grid-column: 1 / -1; }
+    .fact b { font-size: 21px; }
     .hero .wrap, .about .wrap, .contact .wrap { grid-template-columns: 1fr; }
     .hero .mark { display: none; }
     .cards, .examples, .coop { grid-template-columns: 1fr; }
@@ -195,6 +211,7 @@
         <a class="btn btn-red" href="#kontakt" data-c="tel" data-pre="Zadzwoń: ">Zadzwoń</a>
         <a class="btn btn-ghost" href="#kontakt" data-c="mail" data-fixed="Napisz e-mail">Napisz e-mail</a>
       </div>
+      <p class="note"><b>Umowa zlecenie lub o dzieło</b> · Dzierżoniów i okolice oraz zdalnie</p>
     </div>
     <img class="mark" src="assets/gm-net-znak-ciemne-tlo.svg" alt="">
   </div>
@@ -294,17 +311,17 @@
 
 <section class="about" id="o-mnie">
   <div class="wrap">
+    <div class="sec-head" style="margin-bottom:-24px; grid-column:1 / -1">
+      <div class="eyebrow">O mnie</div>
+      <h2>Grzegorz Szczurowski</h2>
+      <div class="role">Programista i konsultant IT</div>
+    </div>
     <div>
-      <div class="sec-head" style="margin-bottom:24px">
-        <div class="eyebrow">O mnie</div>
-        <h2>Grzegorz Szczurowski</h2>
-        <div class="role">Programista i konsultant IT</div>
-      </div>
       <p>Od ponad 20 lat zajmuję się IT. Zaczynałem od serwisu sprzętu, przez 15 lat utrzymywałem systemy, sieci i komputery klientów firmy świadczącej usługi IT, a dziś projektuję i buduję oprogramowanie dla biznesu.</p>
       <p>Lubię rozwiązywać problemy całościowo: zrozumieć, jak pracują ludzie, zbudować system, który im to ułatwia, i dopilnować, żeby działał bezpiecznie.</p>
       <div class="timeline">
-        <div class="tl"><b>od 2024</b><div><h3>Specjalista ds. IT · branża motoryzacyjna</h3><p>Tworzę oprogramowanie wspierające procesy biznesowe i produkcyjne, m.in. portal do zarządzania IT. Przygotowuję lokalne IT do audytu bezpieczeństwa informacji TISAX, opracowuję polityki, procedury i instrukcje IT. Wspieram użytkowników i utrzymuję infrastrukturę IT.</p></div></div>
-        <div class="tl"><b>2009–2024</b><div><h3>Specjalista ds. IT · outsourcing IT dla firm</h3><p>Mała firma świadcząca usługi IT dla innych firm. Utrzymanie systemów, sieci i komputerów u klientów, diagnostyka i serwis sprzętu, nadzór nad projektami i wdrożeniami, bieżące wsparcie użytkowników.</p></div></div>
+        <div class="tl"><b>od 2024</b><div><h3>Specjalista ds. IT – branża motoryzacyjna</h3><p>Tworzę oprogramowanie wspierające procesy biznesowe i produkcyjne, m.in. portal do zarządzania IT. Przygotowuję lokalne IT do audytu bezpieczeństwa informacji TISAX, opracowuję polityki, procedury i instrukcje IT. Wspieram użytkowników i utrzymuję infrastrukturę IT.</p></div></div>
+        <div class="tl"><b>2009–2024</b><div><h3>Specjalista ds. IT – outsourcing IT dla firm</h3><p>Mała firma świadcząca usługi IT dla innych firm. Utrzymanie systemów, sieci i komputerów u klientów, diagnostyka i serwis sprzętu, nadzór nad projektami i wdrożeniami, bieżące wsparcie użytkowników.</p></div></div>
         <div class="tl"><b>2009</b><div><h3>Serwisant u producenta sprzętu komputerowego</h3><p>Diagnostyka i naprawa sprzętu komputerowego w serwisie producenta.</p></div></div>
         <div class="tl"><b>2005–2008</b><div><h3>Serwis komputerów i pierwsze strony WWW</h3><p>Naprawy, konfiguracja i proste strony dla klientów, także na własny rachunek.</p></div></div>
       </div>
@@ -372,8 +389,8 @@
     <img src="assets/gm-net-logo-bez-hasla-ciemne-tlo.svg" alt="GM-NET">
     <span>© 2026 GM-NET · Grzegorz Szczurowski · <a href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener" style="color:#c9d6e8">LinkedIn</a></span>
   </div>
-  <div class="wrap" style="padding-top:0; padding-bottom:22px; font-size:12.5px; color:#6f8299; display:block">
-    <b style="color:#8fa3bb">Prywatność:</b> strona nie używa plików cookies ani narzędzi statystyk. Dane przekazane telefonicznie lub e-mailem
+  <div class="wrap" style="padding-top:0; padding-bottom:22px; font-size:13.5px; line-height:1.5; color:#8fa3bb; display:block">
+    <b style="color:#c9d6e8">Prywatność:</b> strona nie używa plików cookies ani narzędzi statystyk. Dane przekazane telefonicznie lub e-mailem
     (imię, kontakt, treść wiadomości) wykorzystuję wyłącznie do odpowiedzi i ustalenia współpracy i nie udostępniam ich innym.
     Na prośbę usunę je; wystarczy napisać na adres powyżej.
   </div>
