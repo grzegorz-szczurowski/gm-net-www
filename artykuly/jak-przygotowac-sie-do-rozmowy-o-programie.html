@@ -22,92 +22,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"Jak przygotować się do rozmowy o programie na zamówienie?","inLanguage":"pl","datePublished":"2026-12-04","dateModified":"2026-12-04","author":{"@type":"Person","name":"Grzegorz Szczurowski","url":"https://www.gm-net.pl/"},"publisher":{"@type":"Organization","name":"GM-NET","url":"https://www.gm-net.pl/"},"mainEntityOfPage":"https://www.gm-net.pl/artykuly/jak-przygotowac-sie-do-rozmowy-o-programie.html","image":"https://www.gm-net.pl/assets/og-image.png?v=3"}
 </script>
-<style>
-  @font-face { font-family: "GM Adventor"; src: url("../assets/fonts/texgyreadventor-regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
-  @font-face { font-family: "GM Adventor"; src: url("../assets/fonts/texgyreadventor-bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
-  :root {
-    --navy: #002540; --red: #BF0000; --red-light: #FF4D4D;
-    --ink: #2B2B2B; --muted: #5d6977; --line: #DCE2EA; --bg-soft: #F4F6F9;
-    --head: "Century Gothic", "GM Adventor", sans-serif;
-    --body: Calibri, "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
-  }
-  * { box-sizing: border-box; }
-  body { display: flex; flex-direction: column; min-height: 100vh; margin: 0; font-family: var(--body); color: var(--ink); font-size: 18px; line-height: 1.7; background: #fff; }
-  a { color: var(--navy); }
-  a:focus-visible { outline: 3px solid var(--red-light); outline-offset: 3px; border-radius: 4px; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
-  header { border-bottom: 1px solid var(--line); }
-  header .wrap { max-width: 1120px; display: flex; align-items: center; justify-content: space-between; height: 72px; }
-  header img { height: 34px; display: block; }
-  header .back { font-size: 15px; color: var(--muted); text-decoration: none; }
-  header .back:hover { color: var(--navy); }
-  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); }
-  nav { display: flex; gap: 28px; align-items: center; }
-  nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
-  nav a:hover { color: var(--navy); }
-  nav a.cur { color: var(--navy); font-weight: 700; }
-  nav a.navbtn { background: var(--red); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 6px; }
-  nav a.navbtn:hover { background: #a30000; color: #fff; }
-  .menu-btn { display: none; align-items: center; justify-content: center; gap: 8px; min-height: 44px; min-width: 44px; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 0 14px; font-family: inherit; font-size: 15px; font-weight: 600; line-height: 1; color: var(--navy); cursor: pointer; -webkit-tap-highlight-color: transparent; }
-  .menu-btn svg { width: 20px; height: 20px; display: block; }
-  .menu-btn[aria-expanded="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
-  .menu-btn[aria-expanded="true"] .i-open, .menu-btn[aria-expanded="false"] .i-close { display: none; }
-  .menu-btn:focus-visible, nav a:focus-visible { outline: 3px solid #FF4D4D; outline-offset: 2px; }
-  @keyframes menuIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
-  @keyframes menuFade { from { opacity: 0; } to { opacity: 1; } }
-  @media (max-width: 900px) {
-    header .wrap { height: auto !important; min-height: 64px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; row-gap: 0; }
-    header.menu-ready .menu-btn { display: inline-flex; }
-    nav { order: 3; width: 100%; flex-wrap: wrap; gap: 6px 18px; padding: 8px 0 2px; }
-    nav a { white-space: nowrap; }
-    nav .btn, nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; border-radius: 0; }
-    header.menu-ready nav { display: none; }
-    header.menu-ready nav.open { display: flex; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px 20px; background: #fff; border-bottom: 1px solid var(--line); box-shadow: 0 16px 32px rgba(0,37,64,.16); max-height: calc(100vh - 64px); max-height: calc(100dvh - 64px); overflow-y: auto; overscroll-behavior: contain; animation: menuIn .18s ease-out; }
-    header.menu-ready nav.open a { display: flex; align-items: center; min-height: 48px; padding: 0 14px; border-top: 1px solid var(--line); font-size: 17px; color: var(--navy); white-space: normal; }
-    header.menu-ready nav.open a:first-child { border-top: 0; }
-    header.menu-ready nav.open a[aria-current="page"], header.menu-ready nav.open a.cur { font-weight: 700; background: #F4F6F9; box-shadow: inset 3px 0 0 var(--red); }
-    header.menu-ready nav.open .btn, header.menu-ready nav.open a.navbtn { justify-content: center; margin-top: 16px; border-top: 0; background: var(--red); color: #fff; border-radius: 8px; font-weight: 700; }
-    header.menu-open { background: #fff; }
-    .menu-backdrop { position: fixed; inset: 0; z-index: 9; background: rgba(0,37,64,.4); animation: menuFade .18s ease-out; }
-  }
-  @media (prefers-reduced-motion: reduce) { header.menu-ready nav.open, .menu-backdrop { animation: none; } }
-  @media (max-width: 360px) { .menu-txt { display: none; } .menu-btn { padding: 0 12px; } }
-  @media (min-width: 901px) and (max-width: 1100px) { nav { gap: 15px; } nav a { font-size: 14px; white-space: nowrap; } nav .btn, nav a.navbtn { padding: 8px 14px; } }
-  nav a.navcta { border: 1.5px solid var(--navy); color: var(--navy); font-weight: 600; padding: 8px 16px; border-radius: 6px; margin-right: -14px; white-space: nowrap; }
-  nav a.navcta:hover, nav a.navcta[aria-current="page"] { background: var(--navy); color: #fff !important; }
-  @media (min-width: 901px) and (max-width: 1100px) { nav a.navcta { padding: 7px 12px; margin-right: -5px; } }
-  @media (max-width: 900px) {
-    nav a.navcta { border: 0; padding: 0; margin: 0; background: none; color: var(--navy) !important; font-weight: 700; }
-    header.menu-ready nav.open a.navcta { justify-content: center; margin-top: 16px; border: 1.5px solid var(--navy); border-radius: 8px; box-shadow: none; background: #fff; }
-    header.menu-ready nav.open a.navcta + a { margin-top: 10px; }
-    nav a.navcta[aria-current="page"] { background: none; color: var(--navy) !important; }
-    header.menu-ready nav.open a.navcta[aria-current="page"] { background: var(--navy); color: #fff !important; }
-  }
-  main { flex: 1 0 auto; padding: 64px 0 80px; }
-  .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
-  h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.25; margin: 0; }
-  h1, h2, h3 { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; }
-  p, li { overflow-wrap: break-word; }
-  h1 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 18px; }
-  h2 { font-size: 23px; margin: 44px 0 12px; }
-  h3 { font-size: 18px; margin: 26px 0 6px; }
-  p, li { margin: 0 0 14px; }
-  ul { padding-left: 22px; margin: 0 0 14px; }
-  .lead { color: var(--muted); font-size: 20px; }
-  .meta { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
-  .box { background: var(--bg-soft); border-left: 4px solid var(--navy); border-radius: 6px; padding: 18px 22px; margin: 28px 0; }
-  .cta { background: var(--navy); color: #fff; border-radius: 10px; padding: 28px 30px; margin: 48px 0 0; }
-  .cta h2 { color: #fff; margin-top: 0; }
-  .cta p { color: #dbe5f1; }
-  .cta a.btn { display: inline-block; background: var(--red); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 6px; margin-top: 6px; }
-  .cta a.btn:hover { background: #a30000; }
-  footer { background: #001a2e; color: #8fa3bb; font-size: 14px; }
-  footer .wrap { max-width: 1120px; display: flex; justify-content: space-between; align-items: center; padding-top: 22px; padding-bottom: 22px; gap: 16px; flex-wrap: wrap; }
-  footer img { height: 22px; display: block; }
-  footer a { color: #c9d6e8; }
-</style>
+<link rel="stylesheet" href="../assets/gm-net.css?v=11">
 </head>
-<body>
+<body class="doc">
 
 <header>
   <div class="wrap">
@@ -121,7 +38,7 @@
       <a href="../o-mnie/">O mnie</a>
       <a href="../artykuly/" class="cur">Artykuły</a>
       <a class="navcta" href="../samoocena-it/" data-goatcounter-click="menu-samoocena" data-goatcounter-title="Sprawdź swoje IT (menu)">Sprawdź swoje IT</a>
-      <a class="navbtn" href="../#kontakt">Kontakt</a>
+      <a class="btn btn-red" href="../#kontakt">Kontakt</a>
     </nav>
   </div>
   <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector(".menu-btn"),n=h.querySelector("nav"),t=b.querySelector(".menu-txt"),bd=null;h.classList.add("menu-ready");function set(o){n.classList.toggle("open",o);h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");t.textContent=o?"Zamknij":"Menu";document.documentElement.style.overflow=o?"hidden":"";if(o&&!bd){bd=document.createElement("div");bd.className="menu-backdrop";bd.addEventListener("click",function(){set(false);});document.body.appendChild(bd);}else if(!o&&bd){bd.remove();bd=null;}}b.addEventListener("click",function(){set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){set(false);b.focus();}});var mq=window.matchMedia("(min-width: 901px)");if(mq.addEventListener)mq.addEventListener("change",function(m){if(m.matches)set(false);});})();</script>
@@ -129,7 +46,8 @@
 
 <main>
   <article class="wrap">
-    <div class="eyebrow">Artykuł</div>
+    <div class="crumbs"><a href="../">Strona główna</a> › <a href="./">Artykuły</a></div>
+    <div class="eyebrow">Programy dla firm</div>
     <h1>Jak przygotować się do rozmowy o programie na zamówienie?</h1>
     <p class="lead">Wiele firm odkłada rozmowę o własnym programie, bo zakłada, że najpierw trzeba przygotować szczegółową dokumentację. Nie trzeba. Na początek wystarczy opisać, jak dziś wygląda praca i co w niej przeszkadza. Podpowiadam, co warto przemyśleć i co pokazać, żeby pierwsza rozmowa była konkretna.</p>
     <p class="meta">Grzegorz Szczurowski · 4 grudnia 2026 r. · ok. 4 minuty czytania</p>
@@ -187,10 +105,10 @@
     <p>Na pierwszej rozmowie pytam o to, jak wygląda Twoja praca, oglądam materiały i dopytuję o szczegóły. Po rozmowie przedstawiam wstępną ocenę: czy program może pomóc, jaki zakres pierwszego etapu warto rozważyć i jakie mogą być kolejne kroki. Jeśli lepszym rozwiązaniem będzie gotowy program albo uporządkowanie arkusza, też to powiem.</p>
     <p>Jeśli zastanawiasz się jeszcze, czy w ogóle potrzebujesz własnego programu, przeczytaj <a href="excel-czy-wlasny-program.html">Excel czy własny program?</a> albo <a href="gotowy-program-czy-na-zamowienie.html">Gotowy program czy program na zamówienie?</a></p>
 
-    <section class="cta">
+    <section class="cta-box">
       <h2>Czas na rozmowę?</h2>
       <p>Napisz kilka zdań: czego dotyczy sprawa, ile osób będzie korzystać z programu i jakich programów dziś używasz. Resztę ustalimy w rozmowie.</p>
-      <a class="btn" href="../#kontakt">Porozmawiajmy</a>
+      <a class="btn btn-red" href="../#kontakt">Porozmawiajmy</a>
     </section>
   </article>
 </main>
