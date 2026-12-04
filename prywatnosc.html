@@ -36,7 +36,19 @@
   nav a.cur { color: var(--navy); font-weight: 700; }
   nav a.navbtn { background: var(--red); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 6px; }
   nav a.navbtn:hover { background: #a30000; color: #fff; }
-  @media (max-width: 900px) { header .wrap { height: auto !important; flex-wrap: wrap; padding-top: 12px; row-gap: 6px; } nav { order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; } nav a { white-space: nowrap; } nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; } }
+  .menu-btn { display: none; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font-family: inherit; font-size: 15px; font-weight: 600; line-height: 1; color: var(--navy); cursor: pointer; }
+  .menu-btn svg { width: 18px; height: 18px; display: block; }
+  .menu-btn[aria-expanded="true"] .i-open, .menu-btn[aria-expanded="false"] .i-close { display: none; }
+  @media (max-width: 900px) {
+    header .wrap { height: auto !important; min-height: 64px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; row-gap: 0; }
+    header.menu-ready .menu-btn { display: inline-flex; }
+    nav { order: 3; width: 100%; flex-wrap: wrap; gap: 6px 18px; padding: 8px 0 2px; }
+    nav a { white-space: nowrap; }
+    nav .btn, nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; border-radius: 0; }
+    header.menu-ready nav { display: none; }
+    header.menu-ready nav.open { display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 0 0; }
+    header.menu-ready nav.open a { padding: 13px 2px; border-top: 1px solid var(--line); font-size: 16px; white-space: normal; }
+  }
   main { flex: 1 0 auto; padding: 64px 0 80px; }
   .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
   h1, h2 { font-family: var(--head); color: var(--navy); line-height: 1.2; margin: 0; }
@@ -58,7 +70,8 @@
 <header>
   <div class="wrap">
     <a href="./"><img src="assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
-    <nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg class="i-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="i-close" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Menu</button>
+    <nav id="menu">
       <a href="./">Start</a>
       <a href="programy-na-zamowienie/">Programy</a>
       <a href="infrastruktura-it/">Infrastruktura IT</a>
@@ -68,6 +81,7 @@
       <a class="navbtn" href="./#kontakt">Kontakt</a>
     </nav>
   </div>
+  <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector(".menu-btn"),n=h.querySelector("nav");h.classList.add("menu-ready");b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});n.addEventListener("click",function(e){if(e.target.tagName==="A"){n.classList.remove("open");b.setAttribute("aria-expanded","false");}});})();</script>
 </header>
 
 <main>

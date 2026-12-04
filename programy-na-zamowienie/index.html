@@ -50,7 +50,8 @@
 <header>
   <div class="wrap">
     <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
-    <nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg class="i-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="i-close" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Menu</button>
+    <nav id="menu">
       <a href="../">Start</a>
       <a href="./" aria-current="page" style="color:var(--navy);font-weight:700">Programy</a>
       <a href="../infrastruktura-it/">Infrastruktura IT</a>
@@ -60,6 +61,7 @@
       <a class="btn btn-red" href="#kontakt">Kontakt</a>
     </nav>
   </div>
+  <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector(".menu-btn"),n=h.querySelector("nav");h.classList.add("menu-ready");b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});n.addEventListener("click",function(e){if(e.target.tagName==="A"){n.classList.remove("open");b.setAttribute("aria-expanded","false");}});})();</script>
 </header>
 
 <div class="hero sub">
