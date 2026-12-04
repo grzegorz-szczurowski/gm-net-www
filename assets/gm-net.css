@@ -124,6 +124,9 @@
   .examples { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .ex { background: var(--bg-soft); border-radius: 10px; padding: 22px 24px; border-left: 4px solid var(--navy); }
   .ex-ico { width: 36px; height: 36px; display: block; margin-bottom: 14px; }
+  .panel h3.with-ico { display: flex; align-items: center; gap: 12px; }
+  .ph-ico { width: 30px; height: 30px; flex: none; }
+  .f-ico { width: 30px; height: 30px; display: block; margin-bottom: 12px; }
   .ex h3 { font-size: 18px; margin-bottom: 6px; }
   .ex p { margin: 0; color: var(--muted); font-size: 15.5px; }
   .ex-more { margin: 14px 0 0; font-size: 16px; }
