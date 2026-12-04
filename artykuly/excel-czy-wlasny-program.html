@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel czy własny program? Kiedy warto stworzyć aplikację · GM-NET</title>
+<meta name="description" content="Excel sprawdza się na początku, ale z czasem może utrudniać pracę. Sprawdźcie, kiedy warto zastąpić arkusz własnym programem i jak zacząć małym krokiem.">
+<link rel="canonical" href="https://www.gm-net.pl/artykuly/excel-czy-wlasny-program.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://www.gm-net.pl/artykuly/excel-czy-wlasny-program.html">
+<meta property="og:site_name" content="GM-NET">
+<meta property="og:title" content="Excel czy własny program? Kiedy arkusz przestaje wystarczać">
+<meta property="og:description" content="Excel sprawdza się na początku, ale z czasem może utrudniać pracę. Sprawdźcie, kiedy warto zastąpić arkusz własnym programem.">
+<meta property="og:image" content="https://www.gm-net.pl/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Excel czy własny program? Kiedy arkusz przestaje wystarczać","inLanguage":"pl","datePublished":"2026-12-04","dateModified":"2026-12-04","author":{"@type":"Person","name":"Grzegorz Szczurowski","url":"https://www.gm-net.pl/"},"publisher":{"@type":"Organization","name":"GM-NET","url":"https://www.gm-net.pl/"},"mainEntityOfPage":"https://www.gm-net.pl/artykuly/excel-czy-wlasny-program.html","image":"https://www.gm-net.pl/assets/og-image.png"}
+</script>
+<style>
+  @font-face { font-family: "GM Adventor"; src: url("../assets/fonts/texgyreadventor-regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "GM Adventor"; src: url("../assets/fonts/texgyreadventor-bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
+  :root {
+    --navy: #002540; --red: #BF0000; --red-light: #FF4D4D;
+    --ink: #2B2B2B; --muted: #5d6977; --line: #DCE2EA; --bg-soft: #F4F6F9;
+    --head: "Century Gothic", "GM Adventor", sans-serif;
+    --body: Calibri, "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--body); color: var(--ink); font-size: 18px; line-height: 1.7; background: #fff; }
+  a { color: var(--navy); }
+  a:focus-visible { outline: 3px solid var(--red-light); outline-offset: 3px; border-radius: 4px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { max-width: 1120px; display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  header img { height: 34px; display: block; }
+  header .back { font-size: 15px; color: var(--muted); text-decoration: none; }
+  header .back:hover { color: var(--navy); }
+  main { padding: 64px 0 80px; }
+  .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
+  h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.25; margin: 0; }
+  h1 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 18px; }
+  h2 { font-size: 23px; margin: 44px 0 12px; }
+  h3 { font-size: 18px; margin: 26px 0 6px; }
+  p, li { margin: 0 0 14px; }
+  ul { padding-left: 22px; margin: 0 0 14px; }
+  .lead { color: var(--muted); font-size: 20px; }
+  .meta { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
+  .box { background: var(--bg-soft); border-left: 4px solid var(--navy); border-radius: 6px; padding: 18px 22px; margin: 28px 0; }
+  .cta { background: var(--navy); color: #fff; border-radius: 10px; padding: 28px 30px; margin: 48px 0 0; }
+  .cta h2 { color: #fff; margin-top: 0; }
+  .cta p { color: #dbe5f1; }
+  .cta a.btn { display: inline-block; background: var(--red); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 6px; margin-top: 6px; }
+  .cta a.btn:hover { background: #a30000; }
+  footer { background: #001a2e; color: #8fa3bb; font-size: 14px; }
+  footer .wrap { max-width: 1120px; display: flex; justify-content: space-between; align-items: center; padding-top: 22px; padding-bottom: 22px; gap: 16px; flex-wrap: wrap; }
+  footer img { height: 22px; display: block; }
+  footer a { color: #c9d6e8; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
+    <a class="back" href="../">← Wróć na stronę główną</a>
+  </div>
+</header>
+
+<main>
+  <article class="wrap">
+    <div class="eyebrow">Artykuł</div>
+    <h1>Excel czy własny program? Kiedy arkusz przestaje wystarczać</h1>
+    <p class="lead">Excel to świetne narzędzie i w wielu firmach od niego wszystko się zaczyna. Z czasem jednak arkusz, który miał pomagać, zaczyna spowalniać pracę. Pokazuję, po czym poznać, że arkusz przestaje wystarczać, i jak można zastąpić go programem, zaczynając od niewielkiego projektu.</p>
+    <p class="meta">Grzegorz Szczurowski · 4 grudnia 2026 r. · ok. 6 minut czytania</p>
+
+    <h2>Excel to dobry początek</h2>
+    <p>Nie trzeba od razu wyrzucać Excela. Jest dostępny niemal na każdym komputerze, większość osób zna jego podstawową obsługę, a prostą tabelę można przygotować w kilkanaście minut. Do obliczeń, jednorazowych zestawień i prostych list sprawdza się znakomicie.</p>
+    <p>Problem zaczyna się wtedy, gdy arkusz przestaje być tylko pomocą, a staje się głównym miejscem pracy całego zespołu: ewidencją, rejestrem zleceń, kalendarzem i bazą klientów naraz. Excel jest przede wszystkim arkuszem kalkulacyjnym. Można w nim zbudować bardzo rozbudowane rozwiązania, ale gdy firma potrzebuje kontroli dostępu, historii działań, przypomnień i obsługi kilku procesów naraz, zarządzanie wszystkim w arkuszach staje się coraz trudniejsze.</p>
+
+    <h2>6 sygnałów, że Excel przestaje wystarczać</h2>
+
+    <h3>1. Krąży kilka wersji tego samego pliku</h3>
+    <p>„Zestawienie_final”, „Zestawienie_final_2”, „Zestawienie_poprawione_Ania”. Plik wysłany mailem żyje własnym życiem i nikt nie ma pewności, która wersja jest aktualna. Zanim zapadnie decyzja, trzeba ustalić, z którego pliku pochodzą dane.</p>
+
+    <h3>2. Trudno ustalić, kto i kiedy zmienił dane</h3>
+    <p>Ktoś poprawił termin, ktoś inny usunął wiersz, a formuła przestała liczyć. Microsoft 365 ma historię wersji pliku, ale jeśli z niej nie korzystacie albo plik krąży jako załącznik, ustalenie, kto i kiedy zmienił dane, bywa trudne. Gdy na jednym pliku pracuje kilka osób, przywrócenie wcześniejszego stanu bez utraty pracy innych też nie zawsze jest proste.</p>
+
+    <h3>3. Te same dane przepisuje się w kilku miejscach</h3>
+    <p>Zlecenie trafia do arkusza, potem do drugiego pliku na potrzeby rozliczeń, a na koniec do raportu dla szefa. Każde przepisywanie to strata czasu i okazja do pomyłki.</p>
+
+    <h3>4. Terminów pilnuje pamięć, a nie system</h3>
+    <p>Przeglądy, umowy, gwarancje, płatności. Sam arkusz nie wyśle przypomnienia, że jutro mija ważny termin. Da się to zbudować za pomocą dodatkowych narzędzi, np. automatyzacji w Microsoft 365, ale w praktyce zwykle ktoś musi regularnie otwierać plik i go przeglądać. Gdy ta osoba jest na urlopie, terminy potrafią umknąć.</p>
+
+    <h3>5. Trudno kontrolować, kto co widzi i może zmieniać</h3>
+    <p>Pracownik, który ma wpisać kilka danych, często dostaje dostęp do całego pliku, także do informacji, których nie powinien oglądać. Excel pozwala chronić arkusze i skoroszyty, ale nie daje takiej kontroli nad dostępem do poszczególnych danych i czynności jak odpowiednio zaprojektowany program.</p>
+
+    <h3>6. Plik rozumie tylko jedna osoba</h3>
+    <p>Rozbudowane formuły, makra, ukryte kolumny i zależności między arkuszami, których działania nikt poza autorem nie potrafi wyjaśnić. Problemem nie jest samo skomplikowanie pliku, ale brak opisu i osoby, która potrafi go rozwijać. Gdy autor choruje, idzie na urlop albo odchodzi z firmy, nikt nie wie, jak poprawnie obsługiwać arkusz.</p>
+
+    <div class="box">
+      <b>Jeśli rozpoznajecie u siebie dwa lub trzy z tych sygnałów,</b> to dobry moment, żeby porozmawiać o własnym programie. Nie musi to być duży system, wystarczy zacząć od jednej sprawy.
+    </div>
+
+    <h2>Co daje własny program zamiast arkusza</h2>
+    <p>Program na zamówienie powstaje pod konkretny sposób pracy firmy, a jego funkcje projektujemy razem, zależnie od potrzeb. W miejscach, w których Excel zaczyna przeszkadzać, może dać:</p>
+    <ul>
+      <li><b>Jedno miejsce na dane.</b> Zespół korzysta z jednej bazy informacji, zamiast przesyłać sobie kolejne wersje plików.</li>
+      <li><b>Uprawnienia.</b> Można określić, kto ma dostęp do poszczególnych informacji i kto może je zmieniać.</li>
+      <li><b>Historię zmian.</b> Widać, kto, kiedy i co zmienił, więc łatwo wyjaśnić wątpliwości.</li>
+      <li><b>Przypomnienia.</b> Można ustawić powiadomienia o zbliżających się terminach i wskazać osoby, które mają je dostawać.</li>
+      <li><b>Raporty.</b> Zestawienia powstają z aktualnych danych, bez ręcznego przepisywania ich do kolejnych plików.</li>
+      <li><b>Pracę z telefonu.</b> Program działa w przeglądarce, więc można z niego korzystać także na telefonie, np. w terenie.</li>
+      <li><b>Porządek w sprawach.</b> Widać, na jakim etapie jest sprawa, kto się nią zajmuje i co czeka na działanie.</li>
+    </ul>
+    <p>Najważniejsza różnica dotyczy sposobu pracy. Arkusz przede wszystkim przechowuje dane. Program może dodatkowo prowadzić użytkownika przez kolejne etapy sprawy, przypominać o zadaniach i pokazywać, co wymaga działania.</p>
+
+    <h2>Czy własny program zawsze się opłaca?</h2>
+    <p>Nie. Jeśli z arkusza korzystają dwie osoby, dane zmieniają się rzadko, a pomyłka nie ma poważnych skutków, Excel w zupełności wystarczy. Czasem wystarczy też uporządkować plik, przygotować lepszy szablon albo wykorzystać narzędzia, które firma już ma. Własny program nie jest potrzebny również wtedy, gdy gotowe narzędzie z rynku robi dokładnie to, czego potrzebujecie, i nie wymaga przestawiania całej firmy pod swoje zasady.</p>
+    <p>Program na zamówienie ma sens wtedy, gdy:</p>
+    <ul>
+      <li>z danych korzysta kilka osób albo kilka działów,</li>
+      <li>przepisywanie i szukanie informacji zabiera zauważalną część tygodnia,</li>
+      <li>pomyłka albo przeoczony termin kosztuje pieniądze, klienta lub nerwy,</li>
+      <li>gotowe programy są za duże, za drogie w abonamencie albo nie pasują do Waszego sposobu pracy.</li>
+    </ul>
+    <p>Dobrym punktem wyjścia jest policzenie, ile czasu w miesiącu zespół poświęca na przepisywanie danych, szukanie informacji i poprawianie błędów. Warto doliczyć skutki pomyłek i opóźnień. Dopiero wtedy można uczciwie porównać te straty z kosztem stworzenia i utrzymania programu.</p>
+
+    <h3>Przykład: obsługa zleceń w małej firmie</h3>
+    <p>Firma obsługuje kilkadziesiąt zleceń miesięcznie. Każde zlecenie jest zapisane w arkuszu, a szczegóły trafiają do osobnych plików i maili. Kiedy klient dzwoni z pytaniem o postęp prac, pracownik musi sprawdzić kilka miejsc. Nie zawsze wiadomo, kto zajmuje się zleceniem, czy zamówiono materiały i co trzeba zrobić dalej.</p>
+    <p>Program może zebrać te informacje w jednym miejscu. Pracownik widzi aktualny etap, osobę odpowiedzialną, historię działań i zadania do wykonania, a właściciel od razu widzi, które zlecenia wymagają uwagi. Nie chodzi o to, żeby zastąpić programem każdy arkusz, tylko o to, żeby przestać ręcznie pilnować spraw, które można uporządkować w jednym miejscu.</p>
+
+    <h2>Nie musicie od razu tworzyć dużego systemu</h2>
+    <p>Najczęstsza obawa brzmi: „To będzie wielki projekt na wiele miesięcy”. Wcale nie musi tak być. Lepiej zacząć od jednej, najbardziej uciążliwej sprawy i rozwijać program etapami, gdy widać, że się sprawdza.</p>
+    <p>Nie musicie znać się na programowaniu ani przygotowywać szczegółowej specyfikacji. Wystarczy, że pokażecie, jak dziś wygląda Wasza praca i co chcielibyście usprawnić. Wspólnie ustalimy, od czego najlepiej zacząć.</p>
+    <p>Dane, które macie w Excelu, zwykle da się przenieść do programu. Najpierw sprawdzam, czy są kompletne i spójne, a jeśli trzeba, porządkujemy je przed przeniesieniem. Zakres tych prac ustalamy na początku, bo zależy od stanu arkuszy.</p>
+
+    <h2>Jak może wyglądać pierwszy krok</h2>
+    <p>Przykład: firma prowadzi w Excelu ewidencję sprzętu, czyli komputery, telefony i narzędzia, wraz z informacją, kto z czego korzysta i kiedy kończy się gwarancja. Plik ma kilka wersji, a o końcu gwarancji wszyscy dowiadują się po fakcie.</p>
+    <ol>
+      <li><b>Pierwszy etap:</b> prosty program do ewidencji sprzętu. Jedna aktualna lista, wyszukiwanie, historia zmian i przypomnienia o kończących się gwarancjach. Dane z arkusza zostają przeniesione.</li>
+      <li><b>Drugi etap:</b> zgłoszenia usterek powiązane ze sprzętem. Pracownik zgłasza problem z telefonu, a osoba odpowiedzialna widzi, co jest do zrobienia.</li>
+      <li><b>Kolejne etapy:</b> rezerwacje wspólnego sprzętu albo samochodów, raporty kosztów, kolejne działy.</li>
+    </ol>
+    <p>Etapy planujemy tak, żeby każdy dawał korzyść już po wdrożeniu. O kolejnych decydujecie wtedy, gdy pojawi się taka potrzeba.</p>
+
+    <section class="cta">
+      <h2>Czy Wasz arkusz przestaje wystarczać?</h2>
+      <p>Napiszcie kilka zdań: czego dotyczy plik, ile osób z niego korzysta i co sprawia najwięcej kłopotu. Powiem, czy i jak program może pomóc i od czego warto zacząć.</p>
+      <a class="btn" href="../#kontakt">Porozmawiajmy</a>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/gm-net-logo-bez-hasla-ciemne-tlo.svg" alt="GM-NET">
+    <span>© 2026 GM-NET · Grzegorz Szczurowski · <a href="../">Strona główna</a> · <a href="../#oferta">Oferta</a> · <a href="../prywatnosc.html">Prywatność</a></span>
+  </div>
+</footer>
+
+<script data-goatcounter="https://gm-net.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
