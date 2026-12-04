@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samoocena IT dla firm: sprawdź bezpieczeństwo i infrastrukturę – GM-NET</title>
+<meta name="description" content="Bezpłatna samoocena IT dla małych firm: 18 pytań o sieć, serwery, kopie zapasowe, konta, pocztę i komputery. Wynik z oceną i komentarzami od razu.">
+<link rel="canonical" href="https://www.gm-net.pl/samoocena-it/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://www.gm-net.pl/samoocena-it/">
+<meta property="og:site_name" content="GM-NET">
+<meta property="og:title" content="Samoocena IT dla firm – GM-NET">
+<meta property="og:description" content="18 pytań o sieć, serwery, kopie zapasowe, konta, pocztę i komputery. Wynik z oceną i komentarzami od razu, bez wysyłania danych.">
+<meta property="og:image" content="https://www.gm-net.pl/assets/og-image.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Samoocena IT dla firm",
+  "url": "https://www.gm-net.pl/samoocena-it/",
+  "description": "Bezpłatna samoocena stanu infrastruktury i bezpieczeństwa IT w małej firmie.",
+  "inLanguage": "pl",
+  "publisher": { "@type": "Person", "name": "Grzegorz Szczurowski", "url": "https://www.gm-net.pl/" }
+}
+</script>
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
+<link rel="stylesheet" href="../assets/gm-net.css?v=7">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg class="i-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="i-close" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="menu-txt">Menu</span></button>
+    <nav id="menu" aria-label="Menu główne">
+      <a href="../">Start</a>
+      <a href="../programy-na-zamowienie/">Programy</a>
+      <a href="../infrastruktura-it/">Infrastruktura IT</a>
+      <a href="../bezpieczenstwo-it/">Bezpieczeństwo IT</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../artykuly/">Artykuły</a>
+      <a class="btn btn-red" href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+  <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector(".menu-btn"),n=h.querySelector("nav"),t=b.querySelector(".menu-txt"),bd=null;h.classList.add("menu-ready");function set(o){n.classList.toggle("open",o);h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");t.textContent=o?"Zamknij":"Menu";document.documentElement.style.overflow=o?"hidden":"";if(o&&!bd){bd=document.createElement("div");bd.className="menu-backdrop";bd.addEventListener("click",function(){set(false);});document.body.appendChild(bd);}else if(!o&&bd){bd.remove();bd=null;}}b.addEventListener("click",function(){set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){set(false);b.focus();}});var mq=window.matchMedia("(min-width: 901px)");if(mq.addEventListener)mq.addEventListener("change",function(m){if(m.matches)set(false);});})();</script>
+</header>
+
+<style>
+  .q-area { margin: 0 0 34px; }
+  .q-area > h2 { display: flex; align-items: center; gap: 12px; font-size: 22px; margin: 0 0 14px; }
+  .q-area > h2 .ph-ico { width: 30px; height: 30px; flex: none; }
+  .q { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin-bottom: 12px; }
+  .q.missing { border-color: var(--red); box-shadow: 0 0 0 2px rgba(191,0,0,.15); }
+  .q p { margin: 0 0 12px; font-weight: 600; color: var(--navy); }
+  .q .opts { display: flex; flex-wrap: wrap; gap: 8px; border: 0; margin: 0; padding: 0; }
+  .q .opts legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .q .opts label { position: relative; }
+  .q .opts input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .q .opts span { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 22px; font-size: 15px; color: var(--ink); background: #fff; cursor: pointer; }
+  .q .opts input:checked + span { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .q .opts input:focus-visible + span { outline: 3px solid #FF4D4D; outline-offset: 2px; }
+  .q-bar { position: sticky; bottom: 0; z-index: 5; background: rgba(255,255,255,.97); border-top: 1px solid var(--line); padding: 14px 0; margin-top: 10px; }
+  .q-bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .q-bar .count { color: var(--muted); font-size: 15px; }
+  .q-msg { color: var(--red); font-weight: 600; margin: 0; flex-basis: 100%; }
+  .q-msg:empty { display: none; }
+  #wynik[hidden] { display: none; }
+  .score { display: grid; grid-template-columns: 200px 1fr; gap: 34px; align-items: center; background: #fff; border-radius: 12px; padding: 30px; border-top: 6px solid var(--st); }
+  .score .pct { font-family: var(--head); font-weight: 700; font-size: 64px; line-height: 1; color: var(--navy); }
+  .score .pct small { font-size: 22px; }
+  .badge { display: inline-block; padding: 6px 12px; border-radius: 6px; color: #fff; font-family: var(--head); font-weight: 700; font-size: 14px; letter-spacing: 1px; background: var(--st); margin-top: 12px; }
+  .score h2 { margin: 0 0 10px; font-size: 26px; }
+  .score p { margin: 0 0 10px; }
+  .areas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 22px 0 30px; }
+  .area { background: #fff; border-radius: 10px; padding: 16px 18px; border-left: 4px solid var(--st); }
+  .area b { display: block; font-family: var(--head); color: var(--navy); font-size: 16px; margin-bottom: 8px; }
+  .area .track { height: 8px; background: #E4E9F0; border-radius: 4px; overflow: hidden; }
+  .area .fill { height: 100%; background: var(--st); }
+  .area small { display: block; margin-top: 6px; color: var(--muted); font-size: 13px; }
+  .recs { list-style: none; padding: 0; margin: 0 0 30px; }
+  .recs li { background: #fff; border-radius: 10px; padding: 16px 20px; margin-bottom: 10px; border-left: 4px solid var(--st); }
+  .recs li .tag { display: inline-block; font-family: var(--head); font-weight: 700; font-size: 12px; letter-spacing: 1px; color: var(--st); margin-bottom: 4px; }
+  .recs li p { margin: 0; }
+  .recs li .qq { font-weight: 600; color: var(--navy); margin-bottom: 4px; }
+  .q-cta { background: var(--navy); color: #fff; border-radius: 12px; padding: 30px; }
+  .q-cta h3 { color: #fff; font-size: 24px; margin-bottom: 10px; }
+  .q-cta p { color: #C9D6E8; margin: 0 0 18px; }
+  .q-cta .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .q-cta .btn-ghost { color: #fff; border: 1px solid rgba(255,255,255,.5); }
+  .q-cta a.small { color: #fff; }
+  @media (max-width: 900px) { .score { grid-template-columns: 1fr; gap: 16px; } .areas { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .areas { grid-template-columns: 1fr; } .score { padding: 22px; } .score .pct { font-size: 52px; } .q-cta .cta .btn { flex: 1 1 100%; text-align: center; white-space: normal; } }
+</style>
+
+<div class="hero sub">
+  <div class="wrap">
+    <div>
+      <div class="crumbs"><a href="../">Strona główna</a> › Samoocena IT</div>
+      <div class="eyebrow">Bezpłatna samoocena, ok. 5 minut</div>
+      <h1>Jak dobrze zabezpieczone jest IT w Twojej firmie?</h1>
+      <p>Odpowiedz na 18 krótkich pytań o sieć, serwery, kopie zapasowe, konta, pocztę i komputery. Po kliknięciu przycisku zobaczysz ocenę i komentarze, od czego warto zacząć.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="#pytania">Zacznij samoocenę</a>
+      </div>
+      <p class="note"><b>Odpowiedzi nie są nigdzie wysyłane ani zapisywane.</b> Wynik liczy się w Twojej przeglądarce.</p>
+    </div>
+    <img class="mark" src="../assets/gm-net-znak-ciemne-tlo.svg" alt="">
+  </div>
+</div>
+
+<section id="pytania" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Pytania</div>
+      <h2>Odpowiedz zgodnie z tym, co wiesz dziś</h2>
+      <p>„Nie wiem” to też dobra odpowiedź: pokazuje miejsca, które warto sprawdzić. Samoocena jest orientacyjna i nie zastępuje przeglądu IT.</p>
+    </div>
+    <form id="quiz" novalidate>
+      <div id="q-list"></div>
+    </form>
+  </div>
+</section>
+<div class="q-bar" id="q-bar">
+  <div class="wrap">
+    <span class="count" id="q-count">Odpowiedzi: 0 z 18</span>
+    <button type="button" class="btn btn-red" id="q-go" style="border:0;cursor:pointer">Pokaż wynik</button>
+    <p class="q-msg" id="q-msg" role="alert"></p>
+  </div>
+</div>
+
+<section id="wynik" hidden>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Twój wynik</div>
+    </div>
+    <div class="score" id="r-score"></div>
+    <div class="areas" id="r-areas"></div>
+    <h2 id="r-recs-h" style="font-size:24px;margin:0 0 14px">Na co zwrócić uwagę</h2>
+    <ul class="recs" id="r-recs"></ul>
+    <div class="q-cta">
+      <h3>Sprawdźmy to dokładnie: przegląd IT z raportem</h3>
+      <p>Samoocena opiera się na Twojej wiedzy. W przeglądzie sprawdzam konfigurację na miejscu i zdalnie, a Ty dostajesz raport w PDF z oceną każdego obszaru, priorytetami i planem działań z orientacyjnymi kosztami. Przegląd to płatna usługa, bez zobowiązania do zlecania mi napraw.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="#kontakt" data-c="tel" data-pre="Zadzwoń: " data-goatcounter-click="tel-samoocena" data-goatcounter-title="Zadzwoń (Samoocena, wynik)">Zadzwoń</a>
+        <a class="btn btn-ghost" href="#kontakt" data-c="mail" data-fixed="Wyślij wynik i zapytaj o przegląd" id="r-mail" data-goatcounter-click="mail-samoocena" data-goatcounter-title="E-mail z wynikiem (Samoocena)">Wyślij wynik i zapytaj o przegląd</a>
+      </div>
+      <p style="margin:14px 0 14px;font-size:14px;color:#C9D6E8">Twoje odpowiedzi nie są nigdzie wysyłane. Wynik trafi do mnie tylko wtedy, gdy klikniesz przycisk i wyślesz wiadomość ze swojej poczty.</p>
+      <p style="margin:16px 0 0;font-size:15px"><a class="small" href="../przyklad-raportu-z-przegladu-it.pdf" target="_blank" rel="noopener">Zobacz przykładowy raport (PDF)</a> · <a class="small" href="../bezpieczenstwo-it/#przeglad-it">Więcej o przeglądzie IT</a> · <a class="small" href="#pytania" id="q-reset">Zacznij od nowa</a></p>
+    </div>
+    <p class="more-links">Wynik jest orientacyjny: opiera się wyłącznie na Twoich odpowiedziach i nie jest oceną zgodności z przepisami ani normami.</p>
+  </div>
+</section>
+
+<script>
+(function () {
+  var ICO = {
+    net: '<circle cx="24" cy="10" r="5"/><circle cx="10" cy="36" r="5"/><circle cx="38" cy="36" r="5"/><path d="M21 14 13 31M27 14l8 17M15 36h18"/><circle cx="24" cy="10" r="2" fill="#BF0000" stroke="none"/>',
+    srv: '<rect x="9" y="8" width="30" height="13" rx="2.5"/><rect x="9" y="27" width="30" height="13" rx="2.5"/><path d="M15 14.5h8M15 33.5h8"/><circle cx="33" cy="14.5" r="2.4" fill="#BF0000" stroke="none"/>',
+    bkp: '<ellipse cx="21" cy="11" rx="13" ry="5"/><path d="M8 11v22c0 2.8 5.8 5 13 5M34 11v8M8 22c0 2.8 5.8 5 13 5"/><path d="M42 33a7 7 0 1 1-2-5" stroke="#BF0000"/><path d="M41 23v5h-5" stroke="#BF0000"/>',
+    lck: '<rect x="10" y="21" width="28" height="20" rx="3"/><path d="M16 21v-6a8 8 0 0 1 16 0v6"/><circle cx="24" cy="31" r="2.8" fill="#BF0000" stroke="none"/>',
+    mail: '<rect x="6" y="11" width="36" height="26" rx="3"/><path d="m7 13 17 13 17-13"/><circle cx="36" cy="31" r="2.4" fill="#BF0000" stroke="none"/>',
+    lap: '<rect x="10" y="10" width="28" height="19" rx="2"/><path d="M5 37h38M10 29l-4 8M38 29l4 8"/><circle cx="24" cy="19.5" r="2.4" fill="#BF0000" stroke="none"/>'
+  };
+  // w: waga (2 = kluczowe), c: komentarz przy „Nie” / „Nie wiem”, p: komentarz przy „Częściowo”
+  // w: waga (2 = kluczowe), c: komentarz przy „Nie”, u: komentarz przy „Nie wiem”, p: przy „Częściowo”, na: można wybrać „Nie dotyczy”
+  var AREAS = [
+    { id: 'siec', name: 'Sieć i Wi-Fi', ico: 'net', q: [
+      { t: 'Czy Wi-Fi dla gości jest oddzielone od sieci firmowej?', w: 2,
+        c: 'Goście i prywatne telefony w firmowej sieci mogą mieć dostęp do firmowych komputerów i plików. Osobna sieć dla gości to prosta i tania zmiana.',
+        u: 'Warto sprawdzić, czy goście i prywatne urządzenia nie trafiają do tej samej sieci co firmowe komputery.',
+        p: 'Sprawdź, czy sieć dla gości na pewno nie widzi firmowych komputerów, drukarek i serwera.' },
+      { t: 'Czy hasła do routera i urządzeń sieciowych zostały zmienione z fabrycznych?', w: 2,
+        c: 'Fabryczne hasła łatwo znaleźć w internecie. Ich zmiana to jedna z najprostszych i najskuteczniejszych ochron sieci.',
+        u: 'Warto sprawdzić, czy na routerze i innych urządzeniach nie zostały hasła ustawione fabrycznie.',
+        p: 'Zmień hasła na wszystkich urządzeniach, także na drukarkach, kamerach i punktach dostępowych.' },
+      { t: 'Czy pracownicy łączą się z firmą spoza biura w bezpieczny sposób, np. przez VPN?', w: 1, na: true,
+        c: 'Zdalny dostęp bez odpowiednich zabezpieczeń, np. przez udostępniony do internetu pulpit zdalny, to częsta droga ataków. Warto to zmienić.',
+        u: 'Warto sprawdzić, jak pracownicy łączą się z firmą spoza biura i czy to połączenie jest zabezpieczone.',
+        p: 'Upewnij się, że każdy zdalny dostęp przechodzi przez to samo, zabezpieczone rozwiązanie.' }
+    ]},
+    { id: 'serwery', name: 'Serwery i pliki', ico: 'srv', q: [
+      { t: 'Czy najważniejsze pliki firmy są w jednym, wspólnym miejscu, a nie tylko na pojedynczych komputerach?', w: 1,
+        c: 'Pliki na pojedynczych komputerach łatwo stracić przy awarii dysku albo odejściu pracownika. Wspólne miejsce ułatwia też kopie zapasowe.',
+        u: 'Warto ustalić, gdzie są najważniejsze dane firmy i czy obejmują je kopie zapasowe.',
+        p: 'Część danych wciąż jest na pojedynczych komputerach. Warto je przenieść tam, gdzie obejmują je kopie zapasowe.' },
+      { t: 'Czy dostęp do folderów jest ustawiony tak, że każdy widzi tylko to, czego potrzebuje?', w: 1,
+        c: 'Gdy wszyscy widzą wszystko, jeden błąd albo jedno przejęte konto może dotknąć wszystkich danych firmy.',
+        u: 'Warto sprawdzić, kto ma dostęp do folderów z danymi kadrowymi, finansowymi i umowami.',
+        p: 'Przejrzyj dostęp do folderów z danymi kadrowymi, finansowymi i umowami.' },
+      { t: 'Czy serwer lub urządzenie z firmowymi plikami (np. NAS) ma zasilanie awaryjne (UPS)?', w: 1, na: true,
+        c: 'Nagły zanik prądu może przerwać pracę serwera i uszkodzić zapisywane dane. Zasilacz awaryjny daje czas na bezpieczne wyłączenie.',
+        u: 'Warto sprawdzić, czy serwer ma zasilacz awaryjny i czy ten nadal działa.',
+        p: 'Sprawdź, czy zasilacz awaryjny działa i czy jego akumulatory nadal podtrzymują zasilanie.' }
+    ]},
+    { id: 'kopie', name: 'Kopie zapasowe', ico: 'bkp', q: [
+      { t: 'Czy kopie zapasowe najważniejszych danych wykonują się automatycznie?', w: 2,
+        c: 'Jeśli kopie nie wykonują się automatycznie, łatwo o sytuację, w której ważne dane nie mają aktualnej kopii. Warto ustalić stały harmonogram i kontrolować jego wykonanie.',
+        u: 'Warto sprawdzić, czy kopie zapasowe w ogóle się wykonują i co obejmują.',
+        p: 'Upewnij się, że kopie obejmują wszystkie ważne dane, także pocztę i programy w chmurze.' },
+      { t: 'Czy przynajmniej jedna kopia jest poza biurem albo chroniona tak, że wirus szyfrujący nie może jej usunąć?', w: 2,
+        c: 'Jeśli wirus zaszyfruje dane w firmowej sieci, może też usunąć kopię na podłączonym dysku. Potrzebujesz przynajmniej jednej aktualnej kopii, której nie da się w ten sposób skasować.',
+        u: 'Warto sprawdzić, czy istnieje kopia odseparowana od firmowej sieci, której atak nie może usunąć.',
+        p: 'Sprawdź, czy kopia poza biurem jest aktualna i czy ktoś z dostępem do sieci nie może jej skasować.' },
+      { t: 'Czy w ostatnich 6 miesiącach ktoś sprawdził, że z kopii da się odtworzyć dane?', w: 2,
+        c: 'Sam komunikat o poprawnym wykonaniu kopii nie gwarantuje, że odzyskasz z niej dane. Próbne odtworzenie pozwala sprawdzić, czy kopia rzeczywiście działa.',
+        u: 'Brak potwierdzenia, że z kopii da się odzyskać dane. Warto zrobić próbne odtworzenie.',
+        p: 'Odtwórz próbnie także większe zbiory, np. całą bazę programu, i zapisz, ile to trwało.' }
+    ]},
+    { id: 'konta', name: 'Konta i uprawnienia', ico: 'lck', q: [
+      { t: 'Czy poczta i najważniejsze usługi mają włączone logowanie dwuskładnikowe?', w: 2,
+        c: 'Jeśli ktoś pozna hasło, może próbować przejąć skrzynkę lub inne konto. Drugi składnik logowania znacznie to utrudnia.',
+        u: 'Warto sprawdzić, na których kontach działa logowanie dwuskładnikowe, zaczynając od poczty.',
+        p: 'Włącz logowanie dwuskładnikowe na wszystkich kontach, zaczynając od poczty i kont administratorów.' },
+      { t: 'Czy konta byłych pracowników są wyłączane od razu po ich odejściu?', w: 1,
+        c: 'Aktywne konta byłych pracowników to niekontrolowany dostęp do danych firmy. Pomaga prosta procedura przy odejściu.',
+        u: 'Warto przejrzeć listę kont w poczcie, na serwerze i w programach.',
+        p: 'Przejrzyj listę kont w poczcie, na serwerze i w programach, i wyłącz te, których nikt nie używa.' },
+      { t: 'Czy pracownicy na co dzień pracują bez uprawnień administratora komputera?', w: 1,
+        c: 'Praca na koncie administratora ułatwia instalację szkodliwego oprogramowania, np. po otwarciu złośliwego załącznika.',
+        u: 'Warto sprawdzić, kto ma na komputerach uprawnienia administratora.',
+        p: 'Zostaw uprawnienia administratora tylko osobom, które naprawdę ich potrzebują.' }
+    ]},
+    { id: 'poczta', name: 'Poczta i domena', ico: 'mail', q: [
+      { t: 'Czy wiesz, kto ma dostęp do panelu domeny firmy i kiedy domena wygasa?', w: 1,
+        c: 'Wygasła domena oznacza niedziałającą pocztę i stronę. Dostęp do panelu domeny często ma tylko ktoś, kogo w firmie już nie ma.',
+        u: 'Warto ustalić, gdzie jest domena firmy i kto ma do niej dostęp.',
+        p: 'Zapisz, gdzie jest domena i kto ma do niej dostęp, i włącz automatyczne odnawianie albo przypomnienie.' },
+      { t: 'Czy firmowa poczta jest zabezpieczona przed podszywaniem się pod Twój adres (ustawienia SPF, DKIM i DMARC)?', w: 1,
+        c: 'Bez odpowiednich zabezpieczeń ktoś może wysyłać wiadomości podszywające się pod adres Twojej firmy. Warto sprawdzić konfigurację poczty i domeny.',
+        u: 'Warto sprawdzić ustawienia domeny, które chronią przed podszywaniem się pod firmowe adresy.',
+        p: 'Nie wszystkie zabezpieczenia poczty są w pełni skonfigurowane. Warto sprawdzić ustawienia domeny.' },
+      { t: 'Czy zmiana numeru konta przez kontrahenta jest zawsze potwierdzana telefonicznie, pod znanym numerem?', w: 2,
+        c: 'Fałszywe faktury i „zmiana numeru konta” to częste oszustwa w małych firmach. Potwierdzenie telefonem pod znany numer to najprostsza ochrona.',
+        u: 'Warto ustalić jasną zasadę: każdą zmianę numeru konta potwierdzamy telefonicznie pod znanym numerem.',
+        p: 'Zapisz tę zasadę i przekaż ją wszystkim osobom, które zlecają przelewy.', link: '../artykuly/falszywe-faktury-zmiana-numeru-konta.html' }
+    ]},
+    { id: 'komputery', name: 'Komputery i dokumentacja', ico: 'lap', q: [
+      { t: 'Czy wszystkie firmowe komputery mają aktualny system i programy oraz ochronę antywirusową?', w: 2,
+        c: 'Nieaktualne systemy i programy mogą mieć znane, wykorzystywane przez atakujących błędy bezpieczeństwa. Ochrona antywirusowa nie zastępuje aktualizacji.',
+        u: 'Warto sprawdzić, czy aktualizacje rzeczywiście instalują się na wszystkich komputerach.',
+        p: 'Nie wszystkie komputery są aktualizowane lub chronione. Sprawdź także te rzadko używane.' },
+      { t: 'Czy laptopy mają zaszyfrowane dyski?', w: 1, na: true,
+        c: 'Skradziony albo zgubiony laptop bez szyfrowania oznacza ryzyko wycieku zapisanych na nim danych.',
+        u: 'Warto sprawdzić, czy na laptopach jest włączone szyfrowanie dysku.',
+        p: 'Włącz szyfrowanie na wszystkich laptopach i zapisz klucze odzyskiwania w bezpiecznym miejscu.' },
+      { t: 'Czy jest aktualny spis sprzętu i prosta instrukcja, co robić po awarii?', w: 1,
+        c: 'Bez spisu i instrukcji awaria zamienia się w szukanie haseł i dostawców. Wystarczy prosty, aktualny dokument.',
+        u: 'Warto sprawdzić, czy taki dokument istnieje i kto go ma.',
+        p: 'Uzupełnij dokumentację i ustal, kto ją aktualizuje.' }
+    ]}
+  ];
+  var OPTS = [['tak', 'Tak'], ['czesciowo', 'Częściowo'], ['nie', 'Nie'], ['niewiem', 'Nie wiem'], ['nd', 'Nie dotyczy']];
+  var PTS = { tak: 2, czesciowo: 1, nie: 0, niewiem: 0 };
+  var ST = { dobry: '#2E7D4F', popr: '#B7791F', spr: '#1F5F8B', pilne: '#BF0000' };
+  var LABEL = { dobry: 'DOBRY', popr: 'DO POPRAWY', spr: 'DO SPRAWDZENIA', pilne: 'PILNE' };
+  var total = 0, list = document.getElementById('q-list'), n = 0, html = '';
+  AREAS.forEach(function (a) {
+    html += '<div class="q-area"><h2><svg class="ph-ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICO[a.ico] + '</svg>' + a.name + '</h2>';
+    a.q.forEach(function (q) {
+      n++; q.id = 'q' + n; total++;
+      html += '<div class="q" id="' + q.id + '"><p id="' + q.id + '-t">' + n + '. ' + q.t + '</p><fieldset class="opts" aria-labelledby="' + q.id + '-t"><legend>' + q.t + '</legend>';
+      OPTS.forEach(function (o) { if (o[0] === 'nd' && !q.na) return; html += '<label><input type="radio" name="' + q.id + '" value="' + o[0] + '"><span>' + o[1] + '</span></label>'; });
+      html += '</fieldset></div>';
+    });
+    html += '</div>';
+  });
+  list.innerHTML = html;
+  var form = document.getElementById('quiz'), cnt = document.getElementById('q-count'), msg = document.getElementById('q-msg');
+  function val(q) { var r = form.querySelector('input[name="' + q.id + '"]:checked'); return r ? r.value : null; }
+  function upd() {
+    var k = 0; AREAS.forEach(function (a) { a.q.forEach(function (q) { if (val(q)) { k++; document.getElementById(q.id).classList.remove('missing'); } }); });
+    cnt.textContent = 'Odpowiedzi: ' + k + ' z ' + total; return k;
+  }
+  form.addEventListener('change', upd);
+  function level(p, urgent) { if (urgent || p < 50) return 'pilne'; if (p >= 80) return 'dobry'; return 'popr'; }
+  var SUMMARY = {
+    dobry: ['Podstawowe zabezpieczenia wyglądają dobrze', 'Na podstawie Twoich odpowiedzi najważniejsze zabezpieczenia działają. Warto jednak regularnie sprawdzać ich skuteczność. Samoocena nie sprawdza konfiguracji, więc wynik nie oznacza, że firmowe IT jest całkowicie bezpieczne.'],
+    popr: ['Część zabezpieczeń wymaga poprawy', 'Masz podstawowe zabezpieczenia, ale niektóre wymagają uzupełnienia lub sprawdzenia. Warto zająć się wskazanymi sprawami, zanim doprowadzą do przestoju, utraty danych lub nieuprawnionego dostępu.'],
+    spr: ['Brak pewności, czy zabezpieczenia działają', 'Na wiele pytań odpowiedź to „Nie wiem”. To nie znaczy, że zabezpieczenia nie działają, ale nie masz potwierdzenia, że działają. Właśnie to sprawdza przegląd IT: na miejscu i w konfiguracji, a nie na podstawie pamięci.'],
+    pilne: ['Firmowe IT wymaga pilnej uwagi', 'W ważnych zabezpieczeniach są braki. Nie odkładaj ich poprawy. Zacznij od pozycji oznaczonych jako PILNE.']
+  };
+  document.getElementById('q-go').addEventListener('click', function () {
+    var missing = [];
+    AREAS.forEach(function (a) { a.q.forEach(function (q) { if (!val(q)) { missing.push(q); document.getElementById(q.id).classList.add('missing'); } }); });
+    if (missing.length) {
+      msg.textContent = 'Brakuje odpowiedzi na ' + missing.length + (missing.length === 1 ? ' pytanie' : (missing.length < 5 ? ' pytania' : ' pytań')) + '. Jeśli nie znasz odpowiedzi, wybierz „Nie wiem”.';
+      document.getElementById(missing[0].id).scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    msg.textContent = '';
+    var unkAll = 0, nAll = 0, got = 0, max = 0, recs = [], areasHtml = '', lines = [], cnt = { pilne: 0, popr: 0, spr: 0 }, anyUrgent = false;
+    AREAS.forEach(function (a) {
+      var ag = 0, am = 0, aUrg = false, aUnk = 0, aN = 0;
+      a.q.forEach(function (q) {
+        var v = val(q); if (v === 'nd') return;
+        aN++; if (v === 'niewiem') { aUnk++; unkAll++; } nAll++;
+        ag += PTS[v] * q.w; am += 2 * q.w;
+        if (v === 'nie') { var urg = q.w === 2; if (urg) { aUrg = true; anyUrgent = true; } recs.push({ o: urg ? 3 : 1, q: q, txt: q.c, tag: urg ? 'pilne' : 'popr' }); }
+        else if (v === 'niewiem') recs.push({ o: q.w === 2 ? 2 : 0, q: q, txt: q.u, tag: 'spr' });
+        else if (v === 'czesciowo') recs.push({ o: q.w === 2 ? 1 : 0, q: q, txt: q.p, tag: 'popr' });
+      });
+      got += ag; max += am;
+      if (!am) { areasHtml += '<div class="area" style="--st:#9AA5B1"><b>' + a.name + '</b><div class="track"><div class="fill" style="width:0"></div></div><small>nie dotyczy</small></div>'; return; }
+      var ap = Math.round(ag / am * 100), al = (!aUrg && aUnk * 2 >= aN) ? 'spr' : level(ap, aUrg);
+      areasHtml += '<div class="area" style="--st:' + ST[al] + '"><b>' + a.name + '</b><div class="track"><div class="fill" style="width:' + Math.max(ap, 3) + '%"></div></div><small>' + LABEL[al] + ' · ' + ap + '%</small></div>';
+      lines.push('- ' + a.name + ': ' + LABEL[al] + ' (' + ap + '%)');
+    });
+    recs.forEach(function (r) { cnt[r.tag]++; });
+    var pct = max ? Math.round(got / max * 100) : 0, lv = (!anyUrgent && unkAll * 3 >= nAll) ? 'spr' : level(pct, anyUrgent);
+    var sc = document.getElementById('r-score');
+    sc.style.setProperty('--st', ST[lv]);
+    var why = (lv === 'pilne' && pct >= 50) ? '<p>Mimo wyniku ' + pct + '% co najmniej jedno kluczowe zabezpieczenie nie działa, dlatego ocena to PILNE.</p>' : '';
+    var stats = '<p style="margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px">' +
+      '<span><b style="color:' + ST.pilne + '">' + cnt.pilne + '</b> pilne</span>' +
+      '<span><b style="color:' + ST.popr + '">' + cnt.popr + '</b> do poprawy</span>' +
+      '<span><b style="color:' + ST.spr + '">' + cnt.spr + '</b> do sprawdzenia (odpowiedź „Nie wiem”)</span></p>';
+    sc.innerHTML = '<div><div class="pct">' + pct + '<small>%</small></div><span class="badge">' + LABEL[lv] + '</span></div><div><h2>' + SUMMARY[lv][0] + '</h2><p>' + SUMMARY[lv][1] + '</p>' + why + stats + '</div>';
+    document.getElementById('r-areas').innerHTML = areasHtml;
+    recs.sort(function (x, y) { return y.o - x.o; });
+    var rh = '';
+    recs.forEach(function (r) {
+      rh += '<li style="--st:' + ST[r.tag] + '"><span class="tag">' + LABEL[r.tag] + '</span><p class="qq">' + r.q.t + '</p><p>' + r.txt + (r.q.link ? ' <a href="' + r.q.link + '">Więcej w artykule →</a>' : '') + '</p></li>';
+    });
+    if (!recs.length) rh = '<li style="--st:' + ST.dobry + '"><span class="tag">DOBRY</span><p>Wszystkie odpowiedzi to „Tak”. Przegląd IT potwierdzi, że konfiguracja rzeczywiście odpowiada temu, co zakładasz.</p></li>';
+    document.getElementById('r-recs').innerHTML = rh;
+    var m = document.getElementById('r-mail');
+    var base = (m.getAttribute('href') || '').split('?')[0];
+    if (base.indexOf('mailto:') === 0) {
+      var body = 'Dzień dobry,\n\npo samoocenie IT na www.gm-net.pl chcę zapytać o przegląd IT z raportem.\n\nWynik: ' + LABEL[lv] + ' (' + pct + '%), pilne: ' + cnt.pilne + ', do poprawy: ' + cnt.popr + ', do sprawdzenia: ' + cnt.spr + '\n' + lines.join('\n') + '\n\nFirma: \nLiczba komputerów: \nTelefon: \n';
+      m.setAttribute('href', base + '?subject=' + encodeURIComponent('Samoocena IT: ' + LABEL[lv] + ' (' + pct + '%) – pytanie o przegląd IT') + '&body=' + encodeURIComponent(body));
+    }
+    var w = document.getElementById('wynik'); w.hidden = false; document.getElementById('q-bar').hidden = true;
+    w.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (window.goatcounter && window.goatcounter.count) { try { window.goatcounter.count({ path: 'samoocena-wynik-' + lv, title: 'Samoocena: wynik ' + LABEL[lv], event: true }); } catch (e) {} }
+  });
+  document.getElementById('q-reset').addEventListener('click', function () {
+    form.reset(); upd(); document.getElementById('wynik').hidden = true; document.getElementById('q-bar').hidden = false;
+  });
+})();
+</script>
+
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Kontakt</div>
+      <h2>Porozmawiajmy o Twoim IT</h2>
+      <p>Zadzwoń albo napisz kilka zdań: czego dotyczy sprawa, ile masz komputerów, czy jest serwer i co dziś sprawia problem. Podpowiem, od czego zacząć. Odpowiadam zwykle w ciągu jednego dnia roboczego.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="#kontakt" data-c="tel" data-fixed="Zadzwoń" data-goatcounter-click="tel-samoocena-kontakt" data-goatcounter-title="Zadzwoń (Samoocena, kontakt)">Zadzwoń</a>
+        <a class="btn btn-ghost" href="#kontakt" data-c="mail" data-fixed="Napisz e-mail" data-goatcounter-click="mail-samoocena-kontakt" data-goatcounter-title="E-mail (Samoocena, kontakt)">Napisz e-mail</a>
+      </div>
+    </div>
+    <div>
+      <div class="vcard">
+        <div class="who">
+          <img class="mark" src="../assets/gm-net-znak.svg" alt="">
+          <div class="nm">Grzegorz Szczurowski</div>
+          <div class="rl">Twórca oprogramowania i konsultant IT</div>
+          <div class="ln">
+            <a href="#kontakt" data-c="tel"><span class="v">numer telefonu</span></a>
+            <a href="#kontakt" data-c="mail"><span class="v">adres e-mail</span></a>
+            <a href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <noscript><p class="nojs">Telefon i e-mail wyświetlają się po włączeniu JavaScript. Możesz też napisać przez LinkedIn.</p></noscript>
+        </div>
+        <figure class="qr"><img src="../assets/gm-net-kontakt-qr.svg" alt="Kod QR z danymi kontaktowymi"><figcaption>Zapisz kontakt w telefonie</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/gm-net-logo-bez-hasla-ciemne-tlo.svg" alt="GM-NET">
+    <span>© 2026 GM-NET · Grzegorz Szczurowski · <a href="../" style="color:#c9d6e8">Strona główna</a> · <a href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener" style="color:#c9d6e8">LinkedIn</a> · <a href="https://www.facebook.com/gmnetpl" target="_blank" rel="noopener" style="color:#c9d6e8">Facebook</a> · <a href="../prywatnosc.html" style="color:#c9d6e8">Prywatność</a></span>
+  </div>
+</footer>
+
+<script src="../assets/kontakt.js"></script>
+<script data-goatcounter="https://gm-net.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
