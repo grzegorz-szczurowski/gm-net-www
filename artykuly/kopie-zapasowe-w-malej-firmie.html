@@ -41,6 +41,14 @@
   header img { height: 34px; display: block; }
   header .back { font-size: 15px; color: var(--muted); text-decoration: none; }
   header .back:hover { color: var(--navy); }
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); }
+  nav { display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
+  nav a:hover { color: var(--navy); }
+  nav a.cur { color: var(--navy); font-weight: 700; }
+  nav a.navbtn { background: var(--red); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 6px; }
+  nav a.navbtn:hover { background: #a30000; color: #fff; }
+  @media (max-width: 900px) { header .wrap { height: auto !important; flex-wrap: wrap; padding-top: 12px; row-gap: 6px; } nav { order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; } nav a { white-space: nowrap; } nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; } }
   main { padding: 64px 0 80px; }
   .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
   h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.25; margin: 0; }
@@ -68,7 +76,15 @@
 <header>
   <div class="wrap">
     <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
-    <a class="back" href="../">← Wróć na stronę główną</a>
+    <nav>
+      <a href="../">Start</a>
+      <a href="../programy-na-zamowienie/">Programy</a>
+      <a href="../przeglad-it/">Przegląd IT</a>
+      <a href="../sieci-i-bezpieczenstwo/">Sieci i bezpieczeństwo</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../artykuly/" class="cur">Artykuły</a>
+      <a class="navbtn" href="../#kontakt">Kontakt</a>
+    </nav>
   </div>
 </header>
 
@@ -104,7 +120,7 @@
     <h3>4. Skąd wiadomo, że kopia się wykonała?</h3>
     <p>Program do kopii powinien wysyłać powiadomienie o błędzie, a ktoś powinien je czytać. Jeśli powiadomień nie ma albo trafiają do skrzynki, której nikt nie sprawdza, nie wiadomo, kiedy kopia przestała działać.</p>
 
-    <h3>5. Kiedy ostatnio odtwarzaliście dane z kopii?</h3>
+    <h3>5. Kiedy ostatnio odtwarzano dane z kopii?</h3>
     <p>To najważniejsze pytanie. Najlepszym praktycznym sposobem sprawdzenia kopii jest próbne odtworzenie danych. Warto co jakiś czas przywrócić wybrany folder, skrzynkę pocztową albo bazę programu w bezpieczne miejsce i sprawdzić, czy wszystko się otwiera.</p>
 
     <h3>6. Ile potrwa powrót do pracy?</h3>
@@ -118,23 +134,23 @@
     </div>
 
     <h2>A co z danymi w chmurze?</h2>
-    <p>Microsoft 365, Google Workspace i inne usługi dbają o to, żeby ich serwery działały. Nie zawsze jednak chronią przed skutkami pomyłki albo ataku na Wasze konto: usunięte pliki i wiadomości są przechowywane tylko przez określony czas, a zaszyfrowane pliki mogą się zsynchronizować. Warto sprawdzić, jak długo usługa przechowuje usunięte dane, i rozważyć dodatkową kopię najważniejszych danych z chmury.</p>
+    <p>Microsoft 365, Google Workspace i inne usługi dbają o to, żeby ich serwery działały. Nie zawsze jednak chronią przed skutkami pomyłki albo ataku na Twoje konto: usunięte pliki i wiadomości są przechowywane tylko przez określony czas, a zaszyfrowane pliki mogą się zsynchronizować. Warto sprawdzić, jak długo usługa przechowuje usunięte dane, i rozważyć dodatkową kopię najważniejszych danych z chmury.</p>
 
-    <h2>Prosty test, który możecie zrobić sami</h2>
+    <h2>Prosty test, który możesz zrobić sami</h2>
     <ol>
-      <li>Wybierzcie jeden ważny plik albo folder, np. umowy z ostatniego miesiąca.</li>
-      <li>Poproście osobę odpowiedzialną za IT o przywrócenie go z dwóch różnych kopii, np. najnowszej i starszej, jeśli jest dostępna, do innego folderu.</li>
-      <li>Sprawdźcie, czy pliki się otwierają i czy są aktualne.</li>
-      <li>Zapiszcie, ile to trwało i kto to zrobił.</li>
+      <li>Wybierz jeden ważny plik albo folder, np. umowy z ostatniego miesiąca.</li>
+      <li>Poproś osobę odpowiedzialną za IT o przywrócenie go z dwóch różnych kopii, np. najnowszej i starszej, jeśli jest dostępna, do innego folderu.</li>
+      <li>Sprawdź, czy pliki się otwierają i czy są aktualne.</li>
+      <li>Zapisz, ile to trwało i kto to zrobił.</li>
     </ol>
-    <p>Jeśli test się uda, macie potwierdzenie, że kopie działają przynajmniej w tym zakresie. Jeśli się nie uda, dowiedzieliście się o tym w spokojnym momencie, a nie w czasie awarii.</p>
+    <p>Jeśli test się uda, masz potwierdzenie, że kopie działają przynajmniej w tym zakresie. Jeśli się nie uda, wiesz o tym w spokojnym momencie, a nie w czasie awarii.</p>
 
     <h2>Co zrobić, jeśli odpowiedzi nie są pewne</h2>
-    <p>Nie trzeba od razu wymieniać całego systemu kopii. Na początek warto uporządkować kilka podstawowych rzeczy: ustalić, co ma być kopiowane, dodać kopię poza firmą, włączyć powiadomienia o błędach i raz na jakiś czas zrobić próbne odtworzenie. Sprawdzenie kopii zapasowych jest też jednym z elementów <a href="../przeglad-it/">Przeglądu IT</a>, po którym dostajecie raport z oceną i planem działań.</p>
+    <p>Nie trzeba od razu wymieniać całego systemu kopii. Na początek warto uporządkować kilka podstawowych rzeczy: ustalić, co ma być kopiowane, dodać kopię poza firmą, włączyć powiadomienia o błędach i raz na jakiś czas zrobić próbne odtworzenie. Sprawdzenie kopii zapasowych jest też jednym z elementów <a href="../przeglad-it/">Przeglądu IT</a>, po którym dostajesz raport z oceną i planem działań.</p>
 
     <section class="cta">
-      <h2>Chcecie sprawdzić swoje kopie?</h2>
-      <p>Napiszcie, gdzie trzymacie dane i jak dziś robicie kopie. Podpowiem, co warto sprawdzić najpierw, albo zaproponuję przegląd.</p>
+      <h2>Chcesz sprawdzić swoje kopie?</h2>
+      <p>Napisz, gdzie trzymasz dane i jak dziś robisz kopie. Podpowiem, co warto sprawdzić najpierw, albo zaproponuję przegląd.</p>
       <a class="btn" href="../#kontakt">Porozmawiajmy</a>
     </section>
   </article>

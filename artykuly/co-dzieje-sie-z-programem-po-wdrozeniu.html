@@ -41,6 +41,14 @@
   header img { height: 34px; display: block; }
   header .back { font-size: 15px; color: var(--muted); text-decoration: none; }
   header .back:hover { color: var(--navy); }
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); }
+  nav { display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
+  nav a:hover { color: var(--navy); }
+  nav a.cur { color: var(--navy); font-weight: 700; }
+  nav a.navbtn { background: var(--red); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 6px; }
+  nav a.navbtn:hover { background: #a30000; color: #fff; }
+  @media (max-width: 900px) { header .wrap { height: auto !important; flex-wrap: wrap; padding-top: 12px; row-gap: 6px; } nav { order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; } nav a { white-space: nowrap; } nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; } }
   main { padding: 64px 0 80px; }
   .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
   h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.25; margin: 0; }
@@ -68,7 +76,15 @@
 <header>
   <div class="wrap">
     <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
-    <a class="back" href="../">← Wróć na stronę główną</a>
+    <nav>
+      <a href="../">Start</a>
+      <a href="../programy-na-zamowienie/">Programy</a>
+      <a href="../przeglad-it/">Przegląd IT</a>
+      <a href="../sieci-i-bezpieczenstwo/">Sieci i bezpieczeństwo</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../artykuly/" class="cur">Artykuły</a>
+      <a class="navbtn" href="../#kontakt">Kontakt</a>
+    </nav>
   </div>
 </header>
 
@@ -129,11 +145,11 @@
     <p>Program, który się sprawdza, zwykle obrasta w kolejne pomysły. Warto je zbierać, a potem razem z opiekunem programu ustalać, co jest najważniejsze. Dobrą praktyką jest krótki przegląd co kilka miesięcy: co działa, co poprawić, co dodać. Dlaczego rozbudowa bywa tańsza niż stworzenie programu, wyjaśniam w artykule <a href="kolejne-moduly-programu.html">Pierwszy moduł programu jest najtrudniejszy</a>.</p>
 
     <h2>Jak to wygląda u mnie</h2>
-    <p>Przed wdrożeniem ustalamy, kto będzie opiekunem programu po Waszej stronie, jak zgłaszać problemy i kto odpowiada za serwer i kopie. Opiekuna szkolę tak, żeby mógł samodzielnie załatwiać codzienne sprawy. Po wdrożeniu chętnie dalej rozwijam program i zajmuję się jego utrzymaniem. Zakres tych prac, sposób rozliczenia i dostępność ustalamy osobno. Pracuję na umowę zlecenie albo o dzieło, głównie popołudniami i w weekendy, dlatego nie świadczę pogotowia ani wsparcia całodobowego. W umowie określamy godziny dostępności i czas reakcji na zgłoszenia.</p>
+    <p>Przed wdrożeniem ustalamy, kto będzie opiekunem programu po Twojej stronie, jak zgłaszać problemy i kto odpowiada za serwer i kopie. Opiekuna szkolę tak, żeby mógł samodzielnie załatwiać codzienne sprawy. Po wdrożeniu chętnie dalej rozwijam program i zajmuję się jego utrzymaniem. Zakres tych prac, sposób rozliczenia i dostępność ustalamy osobno. Pracuję na umowę zlecenie albo o dzieło, głównie popołudniami i w weekendy, dlatego nie świadczę pogotowia ani wsparcia całodobowego. W umowie określamy godziny dostępności i czas reakcji na zgłoszenia.</p>
 
     <section class="cta">
-      <h2>Planujecie program i zastanawiacie się, co potem?</h2>
-      <p>Napiszcie, czego ma dotyczyć program i kto w firmie mógłby się nim opiekować. Omówimy zasady utrzymania jeszcze przed rozpoczęciem prac.</p>
+      <h2>Planujesz program i zastanawiasz się, co potem?</h2>
+      <p>Napisz, czego ma dotyczyć program i kto w firmie mógłby się nim opiekować. Omówimy zasady utrzymania jeszcze przed rozpoczęciem prac.</p>
       <a class="btn" href="../#kontakt">Porozmawiajmy</a>
     </section>
   </article>

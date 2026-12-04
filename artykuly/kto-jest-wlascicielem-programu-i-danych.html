@@ -41,6 +41,14 @@
   header img { height: 34px; display: block; }
   header .back { font-size: 15px; color: var(--muted); text-decoration: none; }
   header .back:hover { color: var(--navy); }
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); }
+  nav { display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
+  nav a:hover { color: var(--navy); }
+  nav a.cur { color: var(--navy); font-weight: 700; }
+  nav a.navbtn { background: var(--red); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 6px; }
+  nav a.navbtn:hover { background: #a30000; color: #fff; }
+  @media (max-width: 900px) { header .wrap { height: auto !important; flex-wrap: wrap; padding-top: 12px; row-gap: 6px; } nav { order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; } nav a { white-space: nowrap; } nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; } }
   main { padding: 64px 0 80px; }
   .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
   h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.25; margin: 0; }
@@ -68,7 +76,15 @@
 <header>
   <div class="wrap">
     <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
-    <a class="back" href="../">← Wróć na stronę główną</a>
+    <nav>
+      <a href="../">Start</a>
+      <a href="../programy-na-zamowienie/">Programy</a>
+      <a href="../przeglad-it/">Przegląd IT</a>
+      <a href="../sieci-i-bezpieczenstwo/">Sieci i bezpieczeństwo</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../artykuly/" class="cur">Artykuły</a>
+      <a class="navbtn" href="../#kontakt">Kontakt</a>
+    </nav>
   </div>
 </header>
 
@@ -86,15 +102,15 @@
     <h2>Dostęp do danych i możliwość ich odzyskania</h2>
     <p>Zacznijmy od najważniejszego: firma powinna mieć zapewniony dostęp do danych wprowadzanych do programu, czyli klientów, zleceń, ewidencji i dokumentów, oraz możliwość ich eksportu i odzyskania po zakończeniu współpracy. Umowa powinna jasno określać:</p>
     <ul>
-      <li>gdzie dane są przechowywane, np. na Waszym serwerze albo w chmurze, i kto ma do nich dostęp,</li>
+      <li>gdzie dane są przechowywane, np. na Twoim serwerze albo w chmurze, i kto ma do nich dostęp,</li>
       <li>kto robi kopie zapasowe i jak często,</li>
-      <li>w jakiej formie dostaniecie dane, gdy zakończycie współpracę, np. w formacie, który da się otworzyć w Excelu albo zaimportować do innego programu,</li>
+      <li>w jakiej formie dostaniesz dane, gdy zakończysz współpracę, np. w formacie, który da się otworzyć w Excelu albo zaimportować do innego programu,</li>
       <li>co wykonawca robi z danymi po zakończeniu współpracy.</li>
     </ul>
     <p>Jeśli wykonawca przetwarza dane osobowe w imieniu firmy, np. utrzymując serwer z programem albo obsługując go, co do zasady potrzebna jest też umowa powierzenia przetwarzania danych osobowych zgodna z art. 28 RODO.</p>
 
     <h2>Program to co innego niż dane</h2>
-    <p>Z programem jest trudniej, bo z punktu widzenia prawa jest utworem. Prawa do niego zależą od tego, co zapiszecie w umowie. Najczęściej spotyka się dwa rozwiązania.</p>
+    <p>Z programem jest trudniej, bo z punktu widzenia prawa jest utworem. Prawa do niego zależą od tego, co zapiszesz w umowie. Najczęściej spotyka się dwa rozwiązania.</p>
 
     <h3>Przeniesienie autorskich praw majątkowych</h3>
     <p>Wykonawca przenosi na firmę prawa do programu. Firma może wtedy korzystać z programu, modyfikować go i zlecać jego rozwój innemu wykonawcy, o ile umowa obejmuje odpowiednie pola eksploatacji. Przeniesienie praw wymaga formy pisemnej pod rygorem nieważności. Umowa musi też wyraźnie wymieniać pola eksploatacji, czyli sposoby korzystania z programu, np. jego zwielokrotnianie, modyfikowanie i rozpowszechnianie. Ogólne zdanie „wszystkie prawa przechodzą na zamawiającego” może nie wystarczyć.</p>
@@ -103,13 +119,13 @@
     <p>Wykonawca zachowuje prawa do programu, a firma dostaje zgodę na korzystanie z niego na określonych zasadach. Licencja może być szeroka, np. obejmować prawo do modyfikowania programu i korzystania z niego przez długi okres, albo ograniczona do określonych sposobów używania. Warto ustalić, na jak długo jest udzielona, na jakich zasadach można ją wypowiedzieć i czy można przekazać uprawnienia innym podmiotom. Takie rozwiązanie ma sens zwłaszcza wtedy, gdy program korzysta z elementów, których wykonawca używa w wielu projektach. Ważne, żeby zakres licencji był jasno opisany.</p>
 
     <p>Warto wiedzieć, że jeśli umowa nie zawiera wyraźnego postanowienia o przeniesieniu autorskich praw majątkowych, co do zasady przyjmuje się, że wykonawca udzielił licencji. Samo zapisanie, że program powstaje na zamówienie firmy, nie wystarczy.</p>
-    <p>Żadne z tych rozwiązań nie jest z góry lepsze. Ważne, żebyście wiedzieli, które wybieracie i co z niego wynika.</p>
+    <p>Żadne z tych rozwiązań nie jest z góry lepsze. Ważne, żeby było jasne, które wybierasz i co z niego wynika.</p>
 
     <h2>Kod źródłowy i dokumentacja</h2>
-    <p>Prawa do programu niewiele dają, jeśli nie macie kodu źródłowego. To z niego inny programista może rozwijać program. Warto ustalić:</p>
+    <p>Prawa do programu niewiele dają, jeśli nie masz kodu źródłowego. To z niego inny programista może rozwijać program. Warto ustalić:</p>
     <ul>
-      <li><b>czy i kiedy dostajecie kod źródłowy,</b> np. po odbiorze każdego etapu,</li>
-      <li><b>gdzie kod jest przechowywany,</b> np. w repozytorium, do którego macie dostęp,</li>
+      <li><b>czy i kiedy dostajesz kod źródłowy,</b> np. po odbiorze każdego etapu,</li>
+      <li><b>gdzie kod jest przechowywany,</b> np. w repozytorium, do którego masz dostęp,</li>
       <li><b>jaka dokumentacja powstaje:</b> instrukcja dla użytkowników, opis instalacji i konfiguracji, opis najważniejszych zasad działania,</li>
       <li><b>jakie gotowe komponenty i biblioteki zostały użyte</b> i na jakich licencjach. Większość programów korzysta z bibliotek open source, co jest normalne, ale warto wiedzieć, czy któreś z nich nie wymagają płatnych licencji.</li>
     </ul>
@@ -117,10 +133,10 @@
     <h2>Dostęp administracyjny</h2>
     <p>Często pomijana sprawa: kto ma hasła i dostęp do serwera, bazy danych, domeny i kont w usługach chmurowych, na których działa program? Bezpieczne rozwiązanie to takie, w którym te konta są założone na firmę, a wykonawca ma do nich dostęp, który można mu odebrać. Jeśli wszystkie konta należą do wykonawcy, zmiana wykonawcy może być bardzo trudna.</p>
 
-    <h2>Co, jeśli zmienicie wykonawcę</h2>
+    <h2>Co, jeśli zmienisz wykonawcę</h2>
     <p>Nikt nie zakłada końca współpracy na początku, ale warto go przewidzieć. Dobrze przygotowana umowa odpowiada na pytania:</p>
     <ul>
-      <li>co dostaniecie przy zakończeniu współpracy: kod, dokumentację, dane, dostępy,</li>
+      <li>co dostaniesz przy zakończeniu współpracy: kod, dokumentację, dane, dostępy,</li>
       <li>w jakim terminie,</li>
       <li>czy wykonawca pomoże przekazać program nowej osobie i na jakich zasadach.</li>
     </ul>
@@ -139,13 +155,13 @@
     </ol>
 
     <h2>Jak to wygląda u mnie</h2>
-    <p>Kod napisany dla Waszej firmy zawsze przechodzi na Was razem z autorskimi prawami majątkowymi, po zapłacie za dany etap. Umowa ma formę pisemną i wymienia pola eksploatacji. Moje elementy wielokrotnego użytku, np. mechanizmy logowania, uprawnień czy raportów stosowane w wielu projektach, zostają przy mnie, a Wy dostajecie do nich niewyłączną, bezterminową licencję. Dzięki temu kolejne projekty mogą być tańsze, a Wy możecie rozwijać program także z innym wykonawcą.</p>
-    <p>Zachowujecie dostęp do swoich danych, a przy zakończeniu współpracy przekazuję je w uzgodnionej formie. Na pytania z listy odpowiadam przed podpisaniem umowy, żebyście wiedzieli, co dostajecie.</p>
-    <p>Więcej o tym, jak przygotować się do współpracy, przeczytacie w artykule <a href="jak-przygotowac-sie-do-rozmowy-o-programie.html">Jak przygotować się do rozmowy o programie na zamówienie?</a></p>
+    <p>Kod napisany dla Twojej firmy zawsze przechodzi na Ciebie razem z autorskimi prawami majątkowymi, po zapłacie za dany etap. Umowa ma formę pisemną i wymienia pola eksploatacji. Moje elementy wielokrotnego użytku, np. mechanizmy logowania, uprawnień czy raportów stosowane w wielu projektach, zostają przy mnie, a Ty dostajesz do nich niewyłączną, bezterminową licencję. Dzięki temu kolejne projekty mogą być tańsze, a Ty możesz rozwijać program także z innym wykonawcą.</p>
+    <p>Zachowujesz dostęp do swoich danych, a przy zakończeniu współpracy przekazuję je w uzgodnionej formie. Na pytania z listy odpowiadam przed podpisaniem umowy, żeby było jasne, co dostajesz.</p>
+    <p>Więcej o tym, jak przygotować się do współpracy, przeczytasz w artykule <a href="jak-przygotowac-sie-do-rozmowy-o-programie.html">Jak przygotować się do rozmowy o programie na zamówienie?</a></p>
 
     <section class="cta">
-      <h2>Macie pytania o prawa do programu?</h2>
-      <p>Napiszcie, czego dotyczy projekt i co jest dla Was ważne. Na pierwszej rozmowie omówimy także zasady dotyczące kodu, dokumentacji i danych.</p>
+      <h2>Masz pytania o prawa do programu?</h2>
+      <p>Napisz, czego dotyczy projekt i co jest dla Ciebie ważne. Na pierwszej rozmowie omówimy także zasady dotyczące kodu, dokumentacji i danych.</p>
       <a class="btn" href="../#kontakt">Porozmawiajmy</a>
     </section>
   </article>

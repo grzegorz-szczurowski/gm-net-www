@@ -41,6 +41,14 @@
   header img { height: 34px; display: block; }
   header .back { font-size: 15px; color: var(--muted); text-decoration: none; }
   header .back:hover { color: var(--navy); }
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); }
+  nav { display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
+  nav a:hover { color: var(--navy); }
+  nav a.cur { color: var(--navy); font-weight: 700; }
+  nav a.navbtn { background: var(--red); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 6px; }
+  nav a.navbtn:hover { background: #a30000; color: #fff; }
+  @media (max-width: 900px) { header .wrap { height: auto !important; flex-wrap: wrap; padding-top: 12px; row-gap: 6px; } nav { order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; } nav a { white-space: nowrap; } nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; } }
   main { padding: 64px 0 80px; }
   .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
   h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.25; margin: 0; }
@@ -68,7 +76,15 @@
 <header>
   <div class="wrap">
     <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
-    <a class="back" href="../">← Wróć na stronę główną</a>
+    <nav>
+      <a href="../">Start</a>
+      <a href="../programy-na-zamowienie/">Programy</a>
+      <a href="../przeglad-it/">Przegląd IT</a>
+      <a href="../sieci-i-bezpieczenstwo/">Sieci i bezpieczeństwo</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../artykuly/" class="cur">Artykuły</a>
+      <a class="navbtn" href="../#kontakt">Kontakt</a>
+    </nav>
   </div>
 </header>
 
@@ -76,7 +92,7 @@
   <article class="wrap">
     <div class="eyebrow">Artykuł</div>
     <h1>Przegląd IT w małej firmie. Co warto sprawdzić przynajmniej raz w roku?</h1>
-    <p class="lead">Samochód firmowy przechodzi przegląd co roku, a komputery, serwer i sieć często działają latami bez sprawdzenia. Do czasu, aż coś się zepsuje. Oto lista rzeczy, które warto sprawdzać regularnie, z podziałem na to, co możecie zrobić sami, i to, przy czym przyda się informatyk.</p>
+    <p class="lead">Samochód firmowy przechodzi przegląd co roku, a komputery, serwer i sieć często działają latami bez sprawdzenia. Do czasu, aż coś się zepsuje. Oto lista rzeczy, które warto sprawdzać regularnie, z podziałem na to, co możesz zrobić sami, i to, przy czym przyda się informatyk.</p>
     <p class="meta">Grzegorz Szczurowski · 4 grudnia 2026 r. · ok. 4 minuty czytania</p>
 
     <h2>Po co regularny przegląd</h2>
@@ -143,7 +159,7 @@
     </ul>
 
     <div class="box">
-      <b>Co możecie sprawdzić sami:</b> listę kont byłych pracowników, logowanie dwuskładnikowe do poczty, osobną sieć dla gości, datę ostatniego odtworzenia danych z kopii i to, na kogo jest zarejestrowana domena. To dobre pierwsze kroki nawet bez informatyka.
+      <b>Co możesz sprawdzić sami:</b> listę kont byłych pracowników, logowanie dwuskładnikowe do poczty, osobną sieć dla gości, datę ostatniego odtworzenia danych z kopii i to, na kogo jest zarejestrowana domena. To dobre pierwsze kroki nawet bez informatyka.
     </div>
 
     <h2>Czego przegląd nie zastąpi</h2>
@@ -153,11 +169,11 @@
     <p>Lista kontrolna jest najbardziej przydatna, gdy kończy się planem: co jest pilne, co można zrobić w ciągu kilku miesięcy, a co przy okazji wymiany sprzętu. Najlepiej, jeśli każda rzecz ma przypisaną osobę i termin. Po roku warto wrócić do tej samej listy i sprawdzić postępy.</p>
 
     <h2>Jak wygląda Przegląd IT u mnie</h2>
-    <p>W ramach <a href="../przeglad-it/">Przeglądu IT</a> sprawdzam sieć, serwery, kopie zapasowe, konta i zabezpieczenia, a na koniec przekazuję raport w PDF: stan obecny, wykryte problemy, plan działań z orientacyjnym kosztem i podsumowanie dla właściciela prostym językiem. Przegląd to niezależna ocena stanu IT w uzgodnionym zakresie, a nie certyfikacja ani potwierdzenie zgodności z normami. Raport wskazuje problemy i zalecane działania, a ich wdrożenie jest osobnym zleceniem. Możecie zobaczyć <a href="../przyklad-raportu-z-przegladu-it.pdf">przykładowy raport</a> przygotowany dla fikcyjnej firmy.</p>
+    <p>W ramach <a href="../przeglad-it/">Przeglądu IT</a> sprawdzam sieć, serwery, kopie zapasowe, konta i zabezpieczenia, a na koniec przekazuję raport w PDF: stan obecny, wykryte problemy, plan działań z orientacyjnym kosztem i podsumowanie dla właściciela prostym językiem. Przegląd to niezależna ocena stanu IT w uzgodnionym zakresie, a nie certyfikacja ani potwierdzenie zgodności z normami. Raport wskazuje problemy i zalecane działania, a ich wdrożenie jest osobnym zleceniem. Możesz zobaczyć <a href="../przyklad-raportu-z-przegladu-it.pdf">przykładowy raport</a> przygotowany dla fikcyjnej firmy.</p>
 
     <section class="cta">
-      <h2>Kiedy ostatnio ktoś sprawdzał Wasze IT?</h2>
-      <p>Napiszcie, ile macie komputerów, czy jest serwer i z jakiej poczty korzystacie. Zaproponuję zakres przeglądu dopasowany do Waszej firmy.</p>
+      <h2>Kiedy ostatnio ktoś sprawdzał Twoje IT?</h2>
+      <p>Napisz, ile masz komputerów, czy jest serwer i z jakiej poczty korzystasz. Zaproponuję zakres przeglądu dopasowany do Twojej firmy.</p>
       <a class="btn" href="../#kontakt">Porozmawiajmy</a>
     </section>
   </article>

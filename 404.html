@@ -28,6 +28,14 @@
   header img { height: 34px; display: block; }
   header .back { font-size: 15px; color: var(--muted); text-decoration: none; }
   header .back:hover { color: var(--navy); }
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); }
+  nav { display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
+  nav a:hover { color: var(--navy); }
+  nav a.cur { color: var(--navy); font-weight: 700; }
+  nav a.navbtn { background: var(--red); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 6px; }
+  nav a.navbtn:hover { background: #a30000; color: #fff; }
+  @media (max-width: 900px) { header .wrap { height: auto !important; flex-wrap: wrap; padding-top: 12px; row-gap: 6px; } nav { order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; } nav a { white-space: nowrap; } nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; } }
   main { padding: 64px 0 80px; }
   .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
   h1, h2 { font-family: var(--head); color: var(--navy); line-height: 1.2; margin: 0; }
@@ -49,7 +57,15 @@
 <header>
   <div class="wrap">
     <a href="/"><img src="/assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
-    <a class="back" href="/">← Wróć na stronę główną</a>
+    <nav>
+      <a href="/">Start</a>
+      <a href="/programy-na-zamowienie/">Programy</a>
+      <a href="/przeglad-it/">Przegląd IT</a>
+      <a href="/sieci-i-bezpieczenstwo/">Sieci i bezpieczeństwo</a>
+      <a href="/o-mnie/">O mnie</a>
+      <a href="/artykuly/">Artykuły</a>
+      <a class="navbtn" href="/#kontakt">Kontakt</a>
+    </nav>
   </div>
 </header>
 
@@ -59,7 +75,7 @@
     <h1>Nie ma takiej strony</h1>
     <p class="lead">Adres mógł się zmienić albo zawierać literówkę. Na stronie głównej zobaczysz, w czym mogę pomóc.</p>
     <div class="box">
-      <a href="/">Strona główna</a> · <a href="/#kontakt">Kontakt</a> · <a href="/przyklad-raportu-z-przegladu-it.pdf">Przykładowy raport z przeglądu IT (PDF)</a>
+      <a href="/">Strona główna</a> · <a href="/programy-na-zamowienie/">Programy na zamówienie</a> · <a href="/przeglad-it/">Przegląd IT</a> · <a href="/sieci-i-bezpieczenstwo/">Sieci i bezpieczeństwo</a> · <a href="/artykuly/">Artykuły</a> · <a href="/#kontakt">Kontakt</a>
     </div>
   </div>
 </main>

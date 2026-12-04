@@ -38,6 +38,14 @@
   header img { height: 34px; display: block; }
   header .back { font-size: 15px; color: var(--muted); text-decoration: none; }
   header .back:hover { color: var(--navy); }
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); }
+  nav { display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
+  nav a:hover { color: var(--navy); }
+  nav a.cur { color: var(--navy); font-weight: 700; }
+  nav a.navbtn { background: var(--red); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 6px; }
+  nav a.navbtn:hover { background: #a30000; color: #fff; }
+  @media (max-width: 900px) { header .wrap { height: auto !important; flex-wrap: wrap; padding-top: 12px; row-gap: 6px; } nav { order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; } nav a { white-space: nowrap; } nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; } }
   main { padding: 64px 0 80px; }
   .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
   h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.25; margin: 0; }
@@ -65,7 +73,15 @@
 <header>
   <div class="wrap">
     <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
-    <a class="back" href="../">← Wróć na stronę główną</a>
+    <nav>
+      <a href="../">Start</a>
+      <a href="../programy-na-zamowienie/">Programy</a>
+      <a href="../przeglad-it/">Przegląd IT</a>
+      <a href="../sieci-i-bezpieczenstwo/">Sieci i bezpieczeństwo</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../artykuly/" class="cur">Artykuły</a>
+      <a class="navbtn" href="../#kontakt">Kontakt</a>
+    </nav>
   </div>
 </header>
 
@@ -88,25 +104,25 @@
 
     <h2>Programy dla firm</h2>
     <div class="articles">
-      <a class="art" href="excel-czy-wlasny-program.html"><div class="cat">Programy dla firm</div><h3>Excel czy własny program? Kiedy arkusz przestaje wystarczać</h3><p>Excel świetnie sprawdza się na początek. Sprawdźcie, po czym poznać, że arkusz zaczyna utrudniać pracę i kiedy warto pomyśleć o własnym programie.</p><span class="go">Czytaj artykuł →</span></a>
-      <a class="art" href="gotowy-program-czy-na-zamowienie.html"><div class="cat">Programy dla firm</div><h3>Gotowy program czy program na zamówienie? Co wybrać dla firmy?</h3><p>Uczciwe porównanie: kiedy lepszy jest gotowy program w abonamencie, a kiedy program dopasowany do Waszej firmy.</p><span class="go">Czytaj artykuł →</span></a>
-      <a class="art" href="jak-przygotowac-sie-do-rozmowy-o-programie.html"><div class="cat">Programy dla firm</div><h3>Jak przygotować się do rozmowy o programie na zamówienie?</h3><p>Nie potrzebujecie specyfikacji. Co przemyśleć i co pokazać, żeby pierwsza rozmowa była konkretna.</p><span class="go">Czytaj artykuł →</span></a>
+      <a class="art" href="excel-czy-wlasny-program.html"><div class="cat">Programy dla firm</div><h3>Excel czy własny program? Kiedy arkusz przestaje wystarczać</h3><p>Excel świetnie sprawdza się na początek. Sprawdź, po czym poznać, że arkusz zaczyna utrudniać pracę i kiedy warto pomyśleć o własnym programie.</p><span class="go">Czytaj artykuł →</span></a>
+      <a class="art" href="gotowy-program-czy-na-zamowienie.html"><div class="cat">Programy dla firm</div><h3>Gotowy program czy program na zamówienie? Co wybrać dla firmy?</h3><p>Uczciwe porównanie: kiedy lepszy jest gotowy program w abonamencie, a kiedy program dopasowany do Twojej firmy.</p><span class="go">Czytaj artykuł →</span></a>
+      <a class="art" href="jak-przygotowac-sie-do-rozmowy-o-programie.html"><div class="cat">Programy dla firm</div><h3>Jak przygotować się do rozmowy o programie na zamówienie?</h3><p>Nie potrzebujesz specyfikacji. Co przemyśleć i co pokazać, żeby pierwsza rozmowa była konkretna.</p><span class="go">Czytaj artykuł →</span></a>
       <a class="art" href="ile-kosztuje-program-na-zamowienie.html"><div class="cat">Programy dla firm</div><h3>Ile kosztuje program na zamówienie i od czego zależy cena?</h3><p>Co wpływa na wycenę, jak się rozlicza projekty i jak ograniczyć koszt, nie rezygnując z tego, co najważniejsze.</p><span class="go">Czytaj artykuł →</span></a>
-      <a class="art" href="kolejne-moduly-programu.html"><div class="cat">Programy dla firm</div><h3>Pierwszy moduł programu jest najtrudniejszy. Dlaczego kolejne mogą kosztować mniej?</h3><p>Stworzenie pierwszej wersji wymaga przygotowania podstaw. Zobaczcie, dlaczego rozbudowa bywa prostsza i kiedy ta zasada nie działa.</p><span class="go">Czytaj artykuł →</span></a>
+      <a class="art" href="kolejne-moduly-programu.html"><div class="cat">Programy dla firm</div><h3>Pierwszy moduł programu jest najtrudniejszy. Dlaczego kolejne mogą kosztować mniej?</h3><p>Stworzenie pierwszej wersji wymaga przygotowania podstaw. Zobacz, dlaczego rozbudowa bywa prostsza i kiedy ta zasada nie działa.</p><span class="go">Czytaj artykuł →</span></a>
       <a class="art" href="kto-jest-wlascicielem-programu-i-danych.html"><div class="cat">Programy dla firm</div><h3>Kto jest właścicielem programu i danych? Co ustalić przed podpisaniem umowy?</h3><p>Prawa do programu, licencja, kod źródłowy, dokumentacja i dostęp do danych. Lista pytań przed podpisaniem umowy.</p><span class="go">Czytaj artykuł →</span></a>
       <a class="art" href="co-dzieje-sie-z-programem-po-wdrozeniu.html"><div class="cat">Programy dla firm</div><h3>Co dzieje się z programem po wdrożeniu? Kto odpowiada za utrzymanie?</h3><p>Kopie, aktualizacje, błędy i zmiany, rola opiekuna programu w firmie i programisty. Co ustalić przed startem.</p><span class="go">Czytaj artykuł →</span></a>
     </div>
 
     <h2>Bezpieczeństwo IT</h2>
     <div class="articles">
-      <a class="art" href="kopie-zapasowe-w-malej-firmie.html"><div class="cat">Bezpieczeństwo IT</div><h3>Kopie zapasowe w małej firmie. Jak sprawdzić, czy można odzyskać dane?</h3><p>Kopia to jeszcze nie odzyskane dane. 7 pytań o kopie zapasowe i prosty test, który możecie zrobić sami.</p><span class="go">Czytaj artykuł →</span></a>
+      <a class="art" href="kopie-zapasowe-w-malej-firmie.html"><div class="cat">Bezpieczeństwo IT</div><h3>Kopie zapasowe w małej firmie. Jak sprawdzić, czy można odzyskać dane?</h3><p>Kopia to jeszcze nie odzyskane dane. 7 pytań o kopie zapasowe i prosty test, który możesz zrobić sami.</p><span class="go">Czytaj artykuł →</span></a>
       <a class="art" href="falszywe-faktury-zmiana-numeru-konta.html"><div class="cat">Bezpieczeństwo IT</div><h3>Fałszywe faktury i zmiana numeru konta. Jak chronić firmę przed oszustwem?</h3><p>Jak działa oszustwo na „nowy numer konta”, jakie proste zasady je utrudniają i co zrobić, gdy przelew już poszedł.</p><span class="go">Czytaj artykuł →</span></a>
       <a class="art" href="przeglad-it-w-malej-firmie.html"><div class="cat">Bezpieczeństwo IT</div><h3>Przegląd IT w małej firmie. Co warto sprawdzić przynajmniej raz w roku?</h3><p>Lista kontrolna: kopie, konta, komputery, serwer, sieć, poczta i dokumentacja. Co sprawdzić samemu, a co z informatykiem.</p><span class="go">Czytaj artykuł →</span></a>
     </div>
 
     <section class="cta">
-      <h2>Nie znaleźliście odpowiedzi?</h2>
-      <p>Napiszcie, czego dotyczy Wasza sprawa. Odpowiem, czy i jak mogę pomóc.</p>
+      <h2>Nie ma tu odpowiedzi na Twoje pytanie?</h2>
+      <p>Napisz, czego dotyczy Twoja sprawa. Odpowiem, czy i jak mogę pomóc.</p>
       <a class="btn" href="../#kontakt">Porozmawiajmy</a>
     </section>
   </article>

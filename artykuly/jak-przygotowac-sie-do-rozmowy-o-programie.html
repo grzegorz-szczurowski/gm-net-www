@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jak przygotować się do rozmowy o programie na zamówienie? · GM-NET</title>
-<meta name="description" content="Nie potrzebujecie specyfikacji. Co przemyśleć i co pokazać przed pierwszą rozmową o programie na zamówienie, żeby była konkretna.">
+<meta name="description" content="Nie potrzebujesz specyfikacji. Co przemyśleć i co pokazać przed pierwszą rozmową o programie na zamówienie, żeby była konkretna.">
 <link rel="canonical" href="https://www.gm-net.pl/artykuly/jak-przygotowac-sie-do-rozmowy-o-programie.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:url" content="https://www.gm-net.pl/artykuly/jak-przygotowac-sie-do-rozmowy-o-programie.html">
 <meta property="og:site_name" content="GM-NET">
 <meta property="og:title" content="Jak przygotować się do rozmowy o programie na zamówienie?">
-<meta property="og:description" content="Nie potrzebujecie specyfikacji. Co przemyśleć i co pokazać przed pierwszą rozmową o programie na zamówienie, żeby była konkretna.">
+<meta property="og:description" content="Nie potrzebujesz specyfikacji. Co przemyśleć i co pokazać przed pierwszą rozmową o programie na zamówienie, żeby była konkretna.">
 <meta property="og:image" content="https://www.gm-net.pl/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -41,6 +41,14 @@
   header img { height: 34px; display: block; }
   header .back { font-size: 15px; color: var(--muted); text-decoration: none; }
   header .back:hover { color: var(--navy); }
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); }
+  nav { display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
+  nav a:hover { color: var(--navy); }
+  nav a.cur { color: var(--navy); font-weight: 700; }
+  nav a.navbtn { background: var(--red); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 6px; }
+  nav a.navbtn:hover { background: #a30000; color: #fff; }
+  @media (max-width: 900px) { header .wrap { height: auto !important; flex-wrap: wrap; padding-top: 12px; row-gap: 6px; } nav { order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; } nav a { white-space: nowrap; } nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; } }
   main { padding: 64px 0 80px; }
   .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
   h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.25; margin: 0; }
@@ -68,7 +76,15 @@
 <header>
   <div class="wrap">
     <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
-    <a class="back" href="../">← Wróć na stronę główną</a>
+    <nav>
+      <a href="../">Start</a>
+      <a href="../programy-na-zamowienie/">Programy</a>
+      <a href="../przeglad-it/">Przegląd IT</a>
+      <a href="../sieci-i-bezpieczenstwo/">Sieci i bezpieczeństwo</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../artykuly/" class="cur">Artykuły</a>
+      <a class="navbtn" href="../#kontakt">Kontakt</a>
+    </nav>
   </div>
 </header>
 
@@ -79,31 +95,31 @@
     <p class="lead">Wiele firm odkłada rozmowę o własnym programie, bo zakłada, że najpierw trzeba przygotować szczegółową dokumentację. Nie trzeba. Na początek wystarczy opisać, jak dziś wygląda praca i co w niej przeszkadza. Podpowiadam, co warto przemyśleć i co pokazać, żeby pierwsza rozmowa była konkretna.</p>
     <p class="meta">Grzegorz Szczurowski · 4 grudnia 2026 r. · ok. 4 minuty czytania</p>
 
-    <h2>Nie potrzebujecie specyfikacji</h2>
-    <p>Nie musicie znać się na programowaniu, wiedzieć, jak działa baza danych, ani pisać listy wymagań technicznych. To moja praca. Waszą rolą jest opowiedzieć, jak wygląda codzienna praca, gdzie tracicie czas i co chcielibyście zmienić. Z tego wspólnie ustalimy, co program ma robić i od czego zacząć.</p>
-    <p>Im lepiej poznam problem i sposób pracy firmy, tym łatwiej zaproponować rozwiązanie, które będzie do niej pasować. Dlatego warto poświęcić trochę czasu na przygotowanie, zanim zadzwonicie albo napiszecie.</p>
+    <h2>Nie potrzebujesz specyfikacji</h2>
+    <p>Nie musisz znać się na programowaniu, wiedzieć, jak działa baza danych, ani pisać listy wymagań technicznych. To moja praca. Twoją rolą jest opowiedzieć, jak wygląda codzienna praca, gdzie tracisz czas i co chcesz zmienić. Z tego wspólnie ustalimy, co program ma robić i od czego zacząć.</p>
+    <p>Im lepiej poznam problem i sposób pracy firmy, tym łatwiej zaproponować rozwiązanie, które będzie do niej pasować. Dlatego warto poświęcić trochę czasu na przygotowanie, zanim zadzwonisz albo napiszesz.</p>
 
-    <h2>1. Opiszcie problem, nie rozwiązanie</h2>
-    <p>Zamiast „potrzebujemy programu z modułem zleceń i powiadomieniami” lepiej napisać: „klienci dzwonią z pytaniem, na jakim etapie jest zlecenie, a my musimy szukać w trzech miejscach”. Opis problemu pozwala znaleźć najprostsze rozwiązanie. Czasem okazuje się, że wystarczy mniej, niż zakładaliście.</p>
+    <h2>1. Opisz problem, nie rozwiązanie</h2>
+    <p>Zamiast „potrzebujemy programu z modułem zleceń i powiadomieniami” lepiej napisać: „klienci dzwonią z pytaniem, na jakim etapie jest zlecenie, a my musimy szukać w trzech miejscach”. Opis problemu pozwala znaleźć najprostsze rozwiązanie. Czasem okazuje się, że wystarczy mniej, niż się zakładało.</p>
     <p>Pomocne pytania:</p>
     <ul>
       <li>Co dziś zabiera najwięcej czasu?</li>
       <li>Gdzie najczęściej zdarzają się pomyłki albo coś umyka?</li>
-      <li>Czego najczęściej szukacie i gdzie?</li>
+      <li>Czego najczęściej szukasz i gdzie?</li>
       <li>Co by się zmieniło, gdyby ten problem zniknął?</li>
     </ul>
 
-    <h2>2. Pokażcie, jak wygląda praca dziś</h2>
-    <p>Dużo łatwiej zrozumieć sposób pracy, gdy można zobaczyć przykładowe materiały. Przygotujcie, jeśli możecie:</p>
+    <h2>2. Pokaż, jak wygląda praca dziś</h2>
+    <p>Dużo łatwiej zrozumieć sposób pracy, gdy można zobaczyć przykładowe materiały. Przygotuj, jeśli możesz:</p>
     <ul>
-      <li>arkusze, na których pracujecie, nawet jeśli są nieuporządkowane,</li>
+      <li>arkusze, na których pracujesz, nawet jeśli są nieuporządkowane,</li>
       <li>formularze, druki i wzory dokumentów,</li>
       <li>przykładowe maile albo zestawienia, które ktoś przygotowuje ręcznie,</li>
-      <li>zrzuty ekranu programów, z których korzystacie.</li>
+      <li>zrzuty ekranu programów, z których korzystasz.</li>
     </ul>
     <p>Jeśli materiały zawierają dane osobowe albo poufne informacje, wystarczy wersja z usuniętymi lub zmyślonymi danymi. Chodzi o układ i sposób pracy, nie o konkretne nazwiska i kwoty.</p>
 
-    <h2>3. Ustalcie, kto będzie korzystał z programu</h2>
+    <h2>3. Ustal, kto będzie korzystał z programu</h2>
     <p>Program dla trzech osób w biurze to co innego niż program dla trzydziestu osób, z których część pracuje w terenie. Warto zapisać:</p>
     <ul>
       <li>ile osób będzie korzystać z programu,</li>
@@ -112,29 +128,29 @@
       <li>czy z programu mają korzystać osoby spoza firmy, np. klienci albo podwykonawcy.</li>
     </ul>
 
-    <h2>4. Wypiszcie programy, których już używacie</h2>
-    <p>Program na zamówienie często musi współpracować z narzędziami, których już używacie. Warto wiedzieć, z czym ma współpracować: program księgowy, sklep internetowy, poczta, Microsoft 365 albo Google Workspace, system na produkcji. Nie trzeba znać szczegółów technicznych. Wystarczy nazwa programu i informacja, do czego służy.</p>
+    <h2>4. Wypisz programy, których już używasz</h2>
+    <p>Program na zamówienie często musi współpracować z narzędziami, których już używasz. Warto wiedzieć, z czym ma współpracować: program księgowy, sklep internetowy, poczta, Microsoft 365 albo Google Workspace, system na produkcji. Nie trzeba znać szczegółów technicznych. Wystarczy nazwa programu i informacja, do czego służy.</p>
 
-    <h2>5. Oddzielcie to, co niezbędne, od tego, co byłoby miłe</h2>
-    <p>Zróbcie dwie listy: rzeczy, bez których program nie ma sensu, i rzeczy, które byłyby miłym dodatkiem. Pierwsza lista to dobry kandydat na pierwszy etap. Druga to plan na później. Dzięki temu łatwiej zacząć od niewielkiego projektu i rozwijać program etapami.</p>
+    <h2>5. Oddziel to, co niezbędne, od tego, co byłoby miłe</h2>
+    <p>Zrób dwie listy: rzeczy, bez których program nie ma sensu, i rzeczy, które byłyby miłym dodatkiem. Pierwsza lista to dobry kandydat na pierwszy etap. Druga to plan na później. Dzięki temu łatwiej zacząć od niewielkiego projektu i rozwijać program etapami.</p>
 
-    <h2>6. Wskażcie osobę, która zna temat</h2>
+    <h2>6. Wskaż osobę, która zna temat</h2>
     <p>Najlepiej, jeśli w rozmowie weźmie udział osoba, która na co dzień zajmuje się sprawą, której ma dotyczyć program. Taka osoba może później zostać opiekunem programu: zna jego zasady, pomaga innym użytkownikom i zgłasza pomysły na zmiany. Warto wcześniej zastanowić się, kto mógłby pełnić tę rolę.</p>
 
-    <h2>7. Zastanówcie się nad terminem i budżetem</h2>
-    <p>Nie musicie podawać kwoty na pierwszej rozmowie. Warto jednak wiedzieć, czy termin jest ważny, np. ze względu na sezon albo wymagania kontrahenta, i czy budżet jest ograniczony. Wtedy mogę ocenić, jaki zakres pierwszego etapu jest realny w tych ramach, albo powiedzieć wprost, że w takich warunkach lepszy będzie gotowy program.</p>
+    <h2>7. Zastanów się nad terminem i budżetem</h2>
+    <p>Nie musisz podawać kwoty na pierwszej rozmowie. Warto jednak wiedzieć, czy termin jest ważny, np. ze względu na sezon albo wymagania kontrahenta, i czy budżet jest ograniczony. Wtedy mogę ocenić, jaki zakres pierwszego etapu jest realny w tych ramach, albo powiedzieć wprost, że w takich warunkach lepszy będzie gotowy program.</p>
 
     <div class="box">
-      <b>Krótka lista na start:</b> opis problemu w kilku zdaniach, przykładowe arkusze lub dokumenty, liczba użytkowników i ich role, programy, których używacie, lista rzeczy niezbędnych, osoba do kontaktu i oczekiwany termin.
+      <b>Krótka lista na start:</b> opis problemu w kilku zdaniach, przykładowe arkusze lub dokumenty, liczba użytkowników i ich role, programy, których używasz, lista rzeczy niezbędnych, osoba do kontaktu i oczekiwany termin.
     </div>
 
     <h2>Jak wygląda pierwsza rozmowa</h2>
-    <p>Na pierwszej rozmowie pytam o to, jak wygląda Wasza praca, oglądam materiały i dopytuję o szczegóły. Po rozmowie przedstawiam wstępną ocenę: czy program może pomóc, jaki zakres pierwszego etapu warto rozważyć i jakie mogą być kolejne kroki. Jeśli lepszym rozwiązaniem będzie gotowy program albo uporządkowanie arkusza, też to powiem.</p>
-    <p>Jeśli zastanawiacie się jeszcze, czy w ogóle potrzebujecie własnego programu, przeczytajcie <a href="excel-czy-wlasny-program.html">Excel czy własny program?</a> albo <a href="gotowy-program-czy-na-zamowienie.html">Gotowy program czy program na zamówienie?</a></p>
+    <p>Na pierwszej rozmowie pytam o to, jak wygląda Twoja praca, oglądam materiały i dopytuję o szczegóły. Po rozmowie przedstawiam wstępną ocenę: czy program może pomóc, jaki zakres pierwszego etapu warto rozważyć i jakie mogą być kolejne kroki. Jeśli lepszym rozwiązaniem będzie gotowy program albo uporządkowanie arkusza, też to powiem.</p>
+    <p>Jeśli zastanawiasz się jeszcze, czy w ogóle potrzebujesz własnego programu, przeczytaj <a href="excel-czy-wlasny-program.html">Excel czy własny program?</a> albo <a href="gotowy-program-czy-na-zamowienie.html">Gotowy program czy program na zamówienie?</a></p>
 
     <section class="cta">
-      <h2>Gotowi na rozmowę?</h2>
-      <p>Napiszcie kilka zdań: czego dotyczy sprawa, ile osób będzie korzystać z programu i jakich programów dziś używacie. Resztę ustalimy w rozmowie.</p>
+      <h2>Czas na rozmowę?</h2>
+      <p>Napisz kilka zdań: czego dotyczy sprawa, ile osób będzie korzystać z programu i jakich programów dziś używasz. Resztę ustalimy w rozmowie.</p>
       <a class="btn" href="../#kontakt">Porozmawiajmy</a>
     </section>
   </article>

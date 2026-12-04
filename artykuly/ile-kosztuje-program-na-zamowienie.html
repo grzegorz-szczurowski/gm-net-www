@@ -41,6 +41,14 @@
   header img { height: 34px; display: block; }
   header .back { font-size: 15px; color: var(--muted); text-decoration: none; }
   header .back:hover { color: var(--navy); }
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); }
+  nav { display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
+  nav a:hover { color: var(--navy); }
+  nav a.cur { color: var(--navy); font-weight: 700; }
+  nav a.navbtn { background: var(--red); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 6px; }
+  nav a.navbtn:hover { background: #a30000; color: #fff; }
+  @media (max-width: 900px) { header .wrap { height: auto !important; flex-wrap: wrap; padding-top: 12px; row-gap: 6px; } nav { order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; } nav a { white-space: nowrap; } nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; } }
   main { padding: 64px 0 80px; }
   .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
   h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.25; margin: 0; }
@@ -68,7 +76,15 @@
 <header>
   <div class="wrap">
     <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
-    <a class="back" href="../">← Wróć na stronę główną</a>
+    <nav>
+      <a href="../">Start</a>
+      <a href="../programy-na-zamowienie/">Programy</a>
+      <a href="../przeglad-it/">Przegląd IT</a>
+      <a href="../sieci-i-bezpieczenstwo/">Sieci i bezpieczeństwo</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../artykuly/" class="cur">Artykuły</a>
+      <a class="navbtn" href="../#kontakt">Kontakt</a>
+    </nav>
   </div>
 </header>
 
@@ -80,7 +96,7 @@
     <p class="meta">Grzegorz Szczurowski · 4 grudnia 2026 r. · ok. 4 minuty czytania</p>
 
     <h2>Dlaczego nie ma jednego cennika</h2>
-    <p>Program na zamówienie wycenia się przede wszystkim na podstawie zakresu i złożoności prac, a nie samej nazwy rozwiązania. „Program do zleceń” może oznaczać prostą listę ze statusami albo system z kalendarzem, rozliczeniami, dokumentami i dostępem dla klientów. Dlatego rzetelna wycena wymaga rozmowy o tym, jak wygląda Wasza praca i co program ma robić.</p>
+    <p>Program na zamówienie wycenia się przede wszystkim na podstawie zakresu i złożoności prac, a nie samej nazwy rozwiązania. „Program do zleceń” może oznaczać prostą listę ze statusami albo system z kalendarzem, rozliczeniami, dokumentami i dostępem dla klientów. Dlatego rzetelna wycena wymaga rozmowy o tym, jak wygląda Twoja praca i co program ma robić.</p>
 
     <h2>Co wpływa na koszt programu</h2>
 
@@ -103,7 +119,7 @@
     <p>Program przechowujący dane osobowe, dane finansowe albo informacje objęte wymaganiami kontrahenta potrzebuje staranniej przemyślanych uprawnień, historii zmian i zabezpieczeń. To element, na którym nie warto oszczędzać.</p>
 
     <h3>Miejsce, w którym działa program</h3>
-    <p>Program może działać na Waszym serwerze albo w chmurze. Od tego zależą koszty stałe: serwer, kopie zapasowe, certyfikat, domena. Ich wysokość zależy od wybranego rozwiązania, dostawców i wymagań dotyczących dostępności oraz kopii zapasowych.</p>
+    <p>Program może działać na Twoim serwerze albo w chmurze. Od tego zależą koszty stałe: serwer, kopie zapasowe, certyfikat, domena. Ich wysokość zależy od wybranego rozwiązania, dostawców i wymagań dotyczących dostępności oraz kopii zapasowych.</p>
 
     <h2>Koszt stworzenia to nie wszystko</h2>
     <p>Porównując oferty, warto pamiętać o kosztach po wdrożeniu:</p>
@@ -118,29 +134,29 @@
     <p>Najczęściej stosuje się dwa sposoby rozliczenia:</p>
     <ul>
       <li><b>Cena za cały projekt lub etap.</b> Zakres i warunki odbioru są opisane, a wynagrodzenie ustalone z góry. Ten sposób sprawdza się, gdy wiadomo, co ma powstać. Zmiany wykraczające poza ustalony zakres wymagają osobnej wyceny.</li>
-      <li><b>Stawka godzinowa.</b> Płacicie za faktycznie przepracowany czas. Dobrze sprawdza się przy rozwoju działającego programu albo gdy zakres trudno z góry opisać.</li>
+      <li><b>Stawka godzinowa.</b> Płacisz za faktycznie przepracowany czas. Dobrze sprawdza się przy rozwoju działającego programu albo gdy zakres trudno z góry opisać.</li>
     </ul>
     <p>Przy większych projektach dobrze działa połączenie obu: pierwszy etap za ustaloną cenę, a kolejne wyceniane osobno, gdy wiadomo już więcej.</p>
 
     <h2>Jak ograniczyć koszt</h2>
     <ul>
-      <li><b>Zacznijcie od jednej sprawy.</b> Pierwszy etap powinien rozwiązywać najbardziej uciążliwy problem, a nie wszystko naraz.</li>
-      <li><b>Oddzielcie to, co niezbędne, od tego, co byłoby miłe.</b> Dodatki mogą poczekać na kolejne etapy.</li>
-      <li><b>Przygotujcie dane i materiały.</b> Uporządkowane arkusze i przykłady dokumentów skracają pracę.</li>
-      <li><b>Wskażcie jedną osobę do kontaktu,</b> która zna temat i szybko odpowiada na pytania.</li>
-      <li><b>Nie zmieniajcie założeń w trakcie etapu</b> bez potrzeby. Nowe pomysły zapisujcie na listę na kolejny etap.</li>
+      <li><b>Zacznij od jednej sprawy.</b> Pierwszy etap powinien rozwiązywać najbardziej uciążliwy problem, a nie wszystko naraz.</li>
+      <li><b>Oddziel to, co niezbędne, od tego, co byłoby miłe.</b> Dodatki mogą poczekać na kolejne etapy.</li>
+      <li><b>Przygotuj dane i materiały.</b> Uporządkowane arkusze i przykłady dokumentów skracają pracę.</li>
+      <li><b>Wskaż jedną osobę do kontaktu,</b> która zna temat i szybko odpowiada na pytania.</li>
+      <li><b>Nie zmieniaj założeń w trakcie etapu</b> bez potrzeby. Nowe pomysły zapisuj na listę na kolejny etap.</li>
     </ul>
     <p>Dlaczego kolejne etapy często wymagają mniej pracy niż pierwszy, wyjaśniam w artykule <a href="kolejne-moduly-programu.html">Pierwszy moduł programu jest najtrudniejszy</a>.</p>
 
     <h2>Kiedy program na zamówienie się nie opłaci</h2>
-    <p>Jeśli gotowy program w rozsądnym abonamencie robi to, czego potrzebujecie, zwykle będzie tańszy. Jeśli problem dotyczy dwóch osób i kilkunastu wierszy w arkuszu, może wystarczyć jego uporządkowanie. Porównanie obu dróg znajdziecie w artykule <a href="gotowy-program-czy-na-zamowienie.html">Gotowy program czy program na zamówienie?</a></p>
+    <p>Jeśli gotowy program w rozsądnym abonamencie robi to, czego potrzebujesz, zwykle będzie tańszy. Jeśli problem dotyczy dwóch osób i kilkunastu wierszy w arkuszu, może wystarczyć jego uporządkowanie. Porównanie obu dróg znajdziesz w artykule <a href="gotowy-program-czy-na-zamowienie.html">Gotowy program czy program na zamówienie?</a></p>
 
     <h2>Jak to wygląda u mnie</h2>
     <p>Po rozmowie i obejrzeniu materiałów przygotowuję wycenę projektu albo proponuję stawkę godzinową, zależnie od tego, co lepiej pasuje do zakresu. Większe projekty dzielę na etapy. Przy ograniczonym budżecie możemy ustalić mniejszy zakres pierwszego etapu, obejmujący najważniejsze funkcje. Jeśli uznam, że program się nie opłaci, powiem to wprost.</p>
 
     <section class="cta">
-      <h2>Chcecie poznać koszt w Waszym przypadku?</h2>
-      <p>Opiszcie, czego dotyczy sprawa, ile osób będzie korzystać z programu i jakich programów dziś używacie. Po rozmowie przygotuję wycenę albo powiem, co warto zrobić najpierw.</p>
+      <h2>Chcesz poznać koszt w Twoim przypadku?</h2>
+      <p>Opisz, czego dotyczy sprawa, ile osób będzie korzystać z programu i jakich programów dziś używasz. Po rozmowie przygotuję wycenę albo powiem, co warto zrobić najpierw.</p>
       <a class="btn" href="../#kontakt">Porozmawiajmy</a>
     </section>
   </article>

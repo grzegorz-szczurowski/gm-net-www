@@ -41,6 +41,14 @@
   header img { height: 34px; display: block; }
   header .back { font-size: 15px; color: var(--muted); text-decoration: none; }
   header .back:hover { color: var(--navy); }
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); }
+  nav { display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
+  nav a:hover { color: var(--navy); }
+  nav a.cur { color: var(--navy); font-weight: 700; }
+  nav a.navbtn { background: var(--red); color: #fff; font-weight: 600; padding: 9px 18px; border-radius: 6px; }
+  nav a.navbtn:hover { background: #a30000; color: #fff; }
+  @media (max-width: 900px) { header .wrap { height: auto !important; flex-wrap: wrap; padding-top: 12px; row-gap: 6px; } nav { order: 3; width: 100%; gap: 22px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; } nav a { white-space: nowrap; } nav a.navbtn { background: none; color: var(--red); padding: 0; font-weight: 700; } }
   main { padding: 64px 0 80px; }
   .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
   h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.25; margin: 0; }
@@ -68,7 +76,15 @@
 <header>
   <div class="wrap">
     <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
-    <a class="back" href="../">← Wróć na stronę główną</a>
+    <nav>
+      <a href="../">Start</a>
+      <a href="../programy-na-zamowienie/">Programy</a>
+      <a href="../przeglad-it/">Przegląd IT</a>
+      <a href="../sieci-i-bezpieczenstwo/">Sieci i bezpieczeństwo</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../artykuly/" class="cur">Artykuły</a>
+      <a class="navbtn" href="../#kontakt">Kontakt</a>
+    </nav>
   </div>
 </header>
 
@@ -83,27 +99,27 @@
     <p>Gotowe programy, często dostępne w chmurze i w abonamencie, obejmują dziś wiele obszarów pracy firmy: CRM, obsługa zgłoszeń, rezerwacje, magazyn, fakturowanie. Mają realne zalety:</p>
     <ul>
       <li><b>szybki start:</b> często można zacząć korzystać z programu w krótkim czasie, choć konfiguracja, przeniesienie danych i szkolenie też trwają,</li>
-      <li><b>niski koszt na początku:</b> płacicie miesięcznie, zwykle za każdego użytkownika,</li>
+      <li><b>niski koszt na początku:</b> płacisz miesięcznie, zwykle za każdego użytkownika,</li>
       <li><b>sprawdzone rozwiązania:</b> popularne programy rozwijają się na podstawie doświadczeń wielu użytkowników, choć ich dopasowanie warto sprawdzić przed zakupem,</li>
       <li><b>aktualizacje i utrzymanie po stronie dostawcy.</b></li>
     </ul>
     <p>Są też ograniczenia, które zwykle wychodzą dopiero po kilku miesiącach:</p>
     <ul>
-      <li><b>to Wy dopasowujecie się do programu,</b> a nie program do Was. Jeśli Wasz sposób pracy jest nietypowy, pojawiają się obejścia i dodatkowe arkusze,</li>
-      <li><b>płacicie za wiele funkcji, z których nie korzystacie,</b> a tych, których potrzebujecie, czasem brakuje albo są dostępne dopiero w droższym pakiecie,</li>
+      <li><b>to Ty dopasowujesz się do programu,</b> a nie program do Ciebie. Jeśli Twój sposób pracy jest nietypowy, pojawiają się obejścia i dodatkowe arkusze,</li>
+      <li><b>płacisz za wiele funkcji, z których nie korzystasz,</b> a tych, których potrzebujesz, czasem brakuje albo są dostępne dopiero w droższym pakiecie,</li>
       <li><b>koszt może rosnąć z liczbą użytkowników i z czasem,</b> bo abonament to stały, regularny wydatek,</li>
-      <li><b>zależycie od decyzji dostawcy:</b> zmiany cennika, wycofania funkcji albo zakończenia usługi,</li>
+      <li><b>zależysz od decyzji dostawcy:</b> zmiany cennika, wycofania funkcji albo zakończenia usługi,</li>
       <li><b>połączenie z innymi programami</b> bywa możliwe tylko w ograniczonym zakresie.</li>
     </ul>
 
     <h2>Program na zamówienie: zalety i ograniczenia</h2>
     <p>Program na zamówienie powstaje pod konkretny sposób pracy firmy. Jego zalety:</p>
     <ul>
-      <li><b>może być zaprojektowany pod Wasze potrzeby,</b> bez zbędnych funkcji i z mniejszą liczbą obejść; zakres zależy od ustaleń i budżetu,</li>
-      <li><b>rośnie razem z firmą:</b> kolejne funkcje dodajecie wtedy, gdy są potrzebne,</li>
+      <li><b>może być zaprojektowany pod Twoje potrzeby,</b> bez zbędnych funkcji i z mniejszą liczbą obejść; zakres zależy od ustaleń i budżetu,</li>
+      <li><b>rośnie razem z firmą:</b> kolejne funkcje dodajesz wtedy, gdy są potrzebne,</li>
       <li><b>może połączyć sprawy,</b> które dziś są rozproszone w kilku programach i plikach,</li>
-      <li><b>zwykle nie płacicie za każdego kolejnego użytkownika</b> tak jak w typowym abonamencie, choć koszty utrzymania i serwera nadal są,</li>
-      <li><b>warunki korzystania z programu, dostęp do danych i zakres praw do programu</b> ustalacie w umowie z wykonawcą, a nie akceptujecie gotowego regulaminu.</li>
+      <li><b>zwykle nie płacisz za każdego kolejnego użytkownika</b> tak jak w typowym abonamencie, choć koszty utrzymania i serwera nadal są,</li>
+      <li><b>warunki korzystania z programu, dostęp do danych i zakres praw do programu</b> ustalasz w umowie z wykonawcą, a nie akceptujesz gotowego regulaminu.</li>
     </ul>
     <p>I uczciwie o ograniczeniach:</p>
     <ul>
@@ -116,8 +132,8 @@
 
     <h2>Kiedy wybrać gotowy program</h2>
     <ul>
-      <li>gdy Wasz sposób pracy jest typowy i dobrze pasuje do tego, jak działa program,</li>
-      <li>gdy potrzebujecie rozwiązania od razu, a czas jest ważniejszy niż dopasowanie,</li>
+      <li>gdy Twój sposób pracy jest typowy i dobrze pasuje do tego, jak działa program,</li>
+      <li>gdy potrzebujesz rozwiązania od razu, a czas jest ważniejszy niż dopasowanie,</li>
       <li>gdy chodzi o obszar mocno uregulowany przepisami i zmieniający się razem z nimi, np. księgowość, kadry i płace,</li>
       <li>gdy liczba użytkowników jest niewielka, a abonament nie jest dużym kosztem.</li>
     </ul>
@@ -125,11 +141,11 @@
 
     <h2>Kiedy wybrać program na zamówienie</h2>
     <ul>
-      <li>gdy przetestowaliście gotowe programy i żaden nie pasuje bez obejść,</li>
-      <li>gdy praca w Waszej firmie ma własną specyfikę, która daje Wam przewagę i nie chcecie jej zmieniać pod program,</li>
-      <li>gdy dane są rozproszone w kilku programach i arkuszach, a potrzebujecie jednego miejsca,</li>
+      <li>gdy po przetestowaniu gotowych programów żaden nie pasuje bez obejść,</li>
+      <li>gdy praca w Twojej firmie ma własną specyfikę, która daje Ci przewagę i nie chcesz jej zmieniać pod program,</li>
+      <li>gdy dane są rozproszone w kilku programach i arkuszach, a potrzebujesz jednego miejsca,</li>
       <li>gdy z programu ma korzystać wiele osób, a abonament za każdego użytkownika staje się wysokim kosztem,</li>
-      <li>gdy chcecie zacząć od małego narzędzia do jednej sprawy i rozwijać je etapami.</li>
+      <li>gdy chcesz zacząć od małego narzędzia do jednej sprawy i rozwijać je etapami.</li>
     </ul>
 
     <h2>Rozwiązanie pośrednie</h2>
@@ -143,20 +159,20 @@
       <li>koszt stworzenia programu na zamówienie oraz jego utrzymania i rozwoju,</li>
       <li>koszt zmiany, gdyby za kilka lat trzeba było przenieść dane gdzie indziej.</li>
     </ul>
-    <p>Dopiero takie porównanie pokazuje, co naprawdę jest tańsze w Waszej sytuacji.</p>
+    <p>Dopiero takie porównanie pokazuje, co naprawdę jest tańsze w Twojej sytuacji.</p>
 
     <h2>Jak podjąć decyzję</h2>
     <ol>
-      <li><b>Spiszcie, co ma działać,</b> i oznaczcie rzeczy niezbędne oraz te, które byłyby miłym dodatkiem.</li>
-      <li><b>Przetestujcie 2–3 gotowe programy</b> na prawdziwych przykładach z Waszej pracy, nie na danych demonstracyjnych.</li>
-      <li><b>Zapiszcie, czego brakuje</b> i jakie obejścia byłyby potrzebne.</li>
-      <li><b>Porównajcie koszty w perspektywie kilku lat.</b></li>
+      <li><b>Spisz, co ma działać,</b> i oznacz rzeczy niezbędne oraz te, które byłyby miłym dodatkiem.</li>
+      <li><b>Przetestuj 2–3 gotowe programy</b> na prawdziwych przykładach z Twojej pracy, nie na danych demonstracyjnych.</li>
+      <li><b>Zapisz, czego brakuje</b> i jakie obejścia byłyby potrzebne.</li>
+      <li><b>Porównaj koszty w perspektywie kilku lat.</b></li>
     </ol>
-    <p>Jeśli gotowy program spełnia Wasze potrzeby, wybierzcie go. Jeśli lista braków i obejść jest długa, warto porozmawiać o programie na zamówienie. Jeśli nie wiecie, czy problemem jest już sam Excel, zajrzyjcie do artykułu <a href="excel-czy-wlasny-program.html">Excel czy własny program?</a>, a o tym, jak rozwijać program etapami, piszę w artykule <a href="kolejne-moduly-programu.html">Dlaczego kolejne moduły mogą kosztować mniej?</a></p>
+    <p>Jeśli gotowy program spełnia Twoje potrzeby, wybierz go. Jeśli lista braków i obejść jest długa, warto porozmawiać o programie na zamówienie. Jeśli nie wiesz, czy problemem jest już sam Excel, zajrzyj do artykułu <a href="excel-czy-wlasny-program.html">Excel czy własny program?</a>, a o tym, jak rozwijać program etapami, piszę w artykule <a href="kolejne-moduly-programu.html">Dlaczego kolejne moduły mogą kosztować mniej?</a></p>
 
     <section class="cta">
-      <h2>Nie wiecie, co wybrać?</h2>
-      <p>Opiszcie, czego potrzebujecie i jakie programy już sprawdziliście. Powiem uczciwie, czy lepszy będzie gotowy program, czy własny, i od czego zacząć.</p>
+      <h2>Nie wiesz, co wybrać?</h2>
+      <p>Opisz, czego potrzebujesz i jakie gotowe programy już testowano w Twojej firmie. Powiem uczciwie, czy lepszy będzie gotowy program, czy własny, i od czego zacząć.</p>
       <a class="btn" href="../#kontakt">Porozmawiajmy</a>
     </section>
   </article>
