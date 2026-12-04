@@ -73,6 +73,16 @@
   @media (prefers-reduced-motion: reduce) { header.menu-ready nav.open, .menu-backdrop { animation: none; } }
   @media (max-width: 360px) { .menu-txt { display: none; } .menu-btn { padding: 0 12px; } }
   @media (min-width: 901px) and (max-width: 1100px) { nav { gap: 15px; } nav a { font-size: 14px; white-space: nowrap; } nav .btn, nav a.navbtn { padding: 8px 14px; } }
+  nav a.navcta { border: 1.5px solid var(--navy); color: var(--navy); font-weight: 600; padding: 8px 16px; border-radius: 6px; margin-right: -14px; white-space: nowrap; }
+  nav a.navcta:hover, nav a.navcta[aria-current="page"] { background: var(--navy); color: #fff !important; }
+  @media (min-width: 901px) and (max-width: 1100px) { nav a.navcta { padding: 7px 12px; margin-right: -5px; } }
+  @media (max-width: 900px) {
+    nav a.navcta { border: 0; padding: 0; margin: 0; background: none; color: var(--navy) !important; font-weight: 700; }
+    header.menu-ready nav.open a.navcta { justify-content: center; margin-top: 16px; border: 1.5px solid var(--navy); border-radius: 8px; box-shadow: none; background: #fff; }
+    header.menu-ready nav.open a.navcta + a { margin-top: 10px; }
+    nav a.navcta[aria-current="page"] { background: none; color: var(--navy) !important; }
+    header.menu-ready nav.open a.navcta[aria-current="page"] { background: var(--navy); color: #fff !important; }
+  }
   main { flex: 1 0 auto; padding: 64px 0 80px; }
   .eyebrow { font-family: var(--head); font-size: 13px; letter-spacing: 3px; color: var(--red); text-transform: uppercase; margin-bottom: 14px; }
   h1, h2, h3 { font-family: var(--head); color: var(--navy); line-height: 1.25; margin: 0; }
@@ -108,9 +118,9 @@
       <a href="../programy-na-zamowienie/">Programy</a>
       <a href="../infrastruktura-it/">Infrastruktura IT</a>
       <a href="../bezpieczenstwo-it/">Bezpieczeństwo IT</a>
-      <a href="../samoocena-it/">Samoocena IT</a>
       <a href="../o-mnie/">O mnie</a>
       <a href="../artykuly/" class="cur">Artykuły</a>
+      <a class="navcta" href="../samoocena-it/" data-goatcounter-click="menu-samoocena" data-goatcounter-title="Sprawdź swoje IT (menu)">Sprawdź swoje IT</a>
       <a class="navbtn" href="../#kontakt">Kontakt</a>
     </nav>
   </div>
