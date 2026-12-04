@@ -195,6 +195,7 @@
   }
   @media (prefers-reduced-motion: reduce) { header.menu-ready nav.open, .menu-backdrop { animation: none; } }
   @media (max-width: 360px) { .menu-txt { display: none; } .menu-btn { padding: 0 12px; } }
+  @media (min-width: 901px) and (max-width: 1100px) { nav { gap: 15px; } nav a { font-size: 14px; white-space: nowrap; } nav .btn, nav a.navbtn { padding: 8px 14px; } }
 
   @media (max-width: 900px) {
     .hero .wrap { padding-top: 56px; padding-bottom: 64px; }
