@@ -160,6 +160,14 @@
   .ex { background: var(--bg-soft); border-radius: 10px; padding: 22px 24px; border-left: 4px solid var(--navy); }
   .ex h3 { font-size: 18px; margin-bottom: 6px; }
   .ex p { margin: 0; color: var(--muted); font-size: 15.5px; }
+  .ex-more { margin: 14px 0 0; font-size: 16px; }
+  .articles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .art { display: block; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 22px 24px; text-decoration: none; color: var(--ink); transition: border-color .15s, box-shadow .15s; }
+  .art:hover { border-color: var(--navy); box-shadow: 0 6px 18px rgba(0,37,64,.08); }
+  .art .cat { font-family: var(--head); font-size: 12px; letter-spacing: 2px; color: var(--red); text-transform: uppercase; margin-bottom: 8px; }
+  .art h3 { font-size: 19px; margin-bottom: 8px; color: var(--navy); }
+  .art p { margin: 0 0 12px; color: var(--muted); font-size: 15.5px; }
+  .art .go { font-weight: 700; color: var(--navy); }
 
   /* wspolpraca */
   .coop { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
@@ -210,7 +218,7 @@
     .contact .cta .btn { flex: 1 1 100%; text-align: center; }
     .contact .vcf .d { display: none; } .contact .vcf .m { display: inline; }
     .contact .vcf { display: block; text-align: center; border: 1.5px solid rgba(255,255,255,.5); border-radius: 6px; padding: 12px 22px; color: #fff; font-weight: 600; text-decoration: none; }
-    .cards, .examples, .coop { grid-template-columns: 1fr; }
+    .cards, .examples, .coop, .articles { grid-template-columns: 1fr; }
     .steps { grid-template-columns: 1fr 1fr; }
     section { padding: 64px 0; }
   }
@@ -224,6 +232,7 @@
     <a href="#"><img src="assets/gm-net-logo-bez-hasla.svg" alt="GM-NET"></a>
     <nav>
       <a href="#oferta">Oferta</a>
+      <a href="#artykuly">Artykuły</a>
       <a href="#wspolpraca">Współpraca</a>
       <a href="#o-mnie">O mnie</a>
       <a href="#faq">Pytania</a>
@@ -322,6 +331,7 @@
       <div class="eyebrow">Co mogę zbudować</div>
       <h2>Przykłady</h2>
       <p>Tak mogą wyglądać programy, które buduję. To przykłady zastosowań, a nie gotowe produkty ani lista klientów: każdy program dopasowuję do sposobu pracy konkretnej firmy albo organizacji. Nie trzeba od razu zamawiać dużego systemu: możemy zacząć od jednej sprawy i rozwijać program etapami.</p>
+      <p class="ex-more">Nie wiecie, czy Excel nadal wystarcza do Waszej pracy? <a href="artykuly/excel-czy-wlasny-program.html">Kiedy Excel przestaje wystarczać →</a></p>
     </div>
     <div class="examples">
       <div class="ex"><h3>Ewidencja sprzętu</h3><p>Komputery, telefony, wyposażenie i licencje w jednym miejscu. Widać, kto z czego korzysta i kiedy kończy się gwarancja.</p></div>
@@ -330,6 +340,19 @@
       <div class="ex"><h3>Raporty</h3><p>Dane zbierają się same. Zestawienie, które ktoś co tydzień składa ręcznie w Excelu, jest gotowe od razu.</p></div>
       <div class="ex"><h3>Klienci i oferty</h3><p>Kontakty, ustalenia, wysłane oferty i ich status w jednym miejscu, bez szukania po mailach i arkuszach.</p></div>
       <div class="ex"><h3>Przeglądy i terminy</h3><p>Przeglądy maszyn, serwis urządzeń, ważne terminy. Program przypomina o nich z wyprzedzeniem, żeby nic nie umknęło.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="artykuly" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Artykuły</div>
+      <h2>Warto przeczytać</h2>
+      <p>Praktyczne porady i odpowiedzi na pytania związane z programami dla firm, organizacją pracy i IT.</p>
+    </div>
+    <div class="articles">
+      <a class="art" href="artykuly/excel-czy-wlasny-program.html"><div class="cat">Programy dla firm</div><h3>Excel czy własny program? Kiedy arkusz przestaje wystarczać</h3><p>Excel świetnie sprawdza się na początek. Sprawdźcie, po czym poznać, że arkusz zaczyna utrudniać pracę i kiedy warto pomyśleć o własnym programie.</p><span class="go">Czytaj artykuł →</span></a>
     </div>
   </div>
 </section>
