@@ -94,9 +94,10 @@
 
   /* jak pracuje */
   .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; counter-reset: s; }
-  .step { position: relative; padding-top: 18px; border-top: 2px solid var(--line); }
-  .step::before { counter-increment: s; content: "0" counter(s); font-family: var(--head); font-weight: 700; color: var(--red); font-size: 15px; letter-spacing: 1px; }
-  .step h3 { font-size: 19px; margin: 6px 0 8px; }
+  .step { position: relative; padding-top: 22px; border-top: 2px solid var(--line); }
+  .step::before { counter-increment: s; content: "0" counter(s); display: block; font-family: var(--head); font-weight: 700; color: var(--navy); font-size: 34px; line-height: 1; letter-spacing: 0; }
+  .step::after { content: ""; position: absolute; top: -6px; left: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--red); }
+  .step h3 { font-size: 19px; margin: 12px 0 8px; }
   .step p { color: var(--muted); margin: 0; font-size: 15.5px; }
 
   /* kontakt */
@@ -122,6 +123,7 @@
   /* przyklady */
   .examples { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .ex { background: var(--bg-soft); border-radius: 10px; padding: 22px 24px; border-left: 4px solid var(--navy); }
+  .ex-ico { width: 36px; height: 36px; display: block; margin-bottom: 14px; }
   .ex h3 { font-size: 18px; margin-bottom: 6px; }
   .ex p { margin: 0; color: var(--muted); font-size: 15.5px; }
   .ex-more { margin: 14px 0 0; font-size: 16px; }
