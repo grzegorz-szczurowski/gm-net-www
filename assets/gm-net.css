@@ -196,6 +196,7 @@
   .hero.sub .wrap { padding-top: 72px; padding-bottom: 80px; }
   .hero.sub h1 { font-size: clamp(30px, 3.6vw, 42px); }
   .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .cols3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
   .panel { border: 1px solid var(--line); border-radius: 10px; padding: 26px 28px; background: #fff; }
   .panel h3 { font-size: 19px; margin-bottom: 10px; }
   .panel p { margin: 0 0 10px; color: var(--muted); }
@@ -211,4 +212,4 @@
   .note-box p { margin: 0; }
   .more-links { margin: 22px 0 0; font-size: 16px; }
   .more-links a { color: var(--navy); font-weight: 700; }
-  @media (max-width: 900px) { .cols2 { grid-template-columns: 1fr; } .hero.sub .wrap { padding-top: 48px; padding-bottom: 56px; } }
+  @media (max-width: 900px) { .cols2, .cols3 { grid-template-columns: 1fr; } .hero.sub .wrap { padding-top: 48px; padding-bottom: 56px; } }
