@@ -75,7 +75,7 @@
   .about p { margin: 0 0 16px; }
   .facts { display: grid; gap: 14px; }
   .fact { background: #fff; border-radius: 10px; padding: 20px 22px; border-left: 4px solid var(--navy); }
-  .fact b { display: block; font-family: var(--head); font-size: 26px; color: var(--navy); line-height: 1.1; }
+  .fact b { display: block; font-family: var(--head); font-size: 20px; color: var(--navy); line-height: 1.1; }
   .fact span { color: var(--muted); font-size: 15px; }
   .fact.red { border-left-color: var(--red); }
   .portrait { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; object-position: 50% 18%; justify-self: center; margin-bottom: 10px; border: 5px solid #fff; box-shadow: 0 0 0 3px var(--red), 0 12px 30px rgba(0,37,64,.18); }
