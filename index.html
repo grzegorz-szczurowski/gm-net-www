@@ -140,6 +140,8 @@
   .contact p { color: #c9d6e8; margin: 14px 0 0; }
   .contact .lines a { display: block; text-decoration: none; font-family: var(--head); font-size: clamp(20px, 2.4vw, 26px); color: #fff; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.15); }
   .contact .lines a:hover { color: var(--red-light); }
+  .contact .qr { display: flex; align-items: center; gap: 16px; margin-top: 22px; color: #c9d6e8; font-size: 15px; line-height: 1.45; }
+  .contact .qr img { width: 128px; height: 128px; border-radius: 6px; flex: none; }
 
   /* przyklady */
   .examples { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -191,6 +193,7 @@
     .fact b { font-size: 21px; }
     .hero .wrap, .about .wrap, .contact .wrap { grid-template-columns: 1fr; }
     .hero .mark { display: none; }
+    .contact .qr { display: none; }
     .cards, .examples, .coop { grid-template-columns: 1fr; }
     .steps { grid-template-columns: 1fr 1fr; }
     section { padding: 64px 0; }
@@ -405,7 +408,9 @@
       <a href="#kontakt" data-c="tel" data-goatcounter-click="tel-kontakt" data-goatcounter-title="Zadzwoń (Kontakt)"><b class="v" style="font-weight:inherit">numer telefonu</b></a>
       <a href="#kontakt" data-c="mail" data-goatcounter-click="mail-kontakt" data-goatcounter-title="E-mail (Kontakt)"><b class="v" style="font-weight:inherit">adres e-mail</b></a>
       <noscript><p style="font-size:14px">Dane kontaktowe wyświetlają się po włączeniu JavaScript. Możesz też napisać przez LinkedIn.</p></noscript>
+      <a href="#kontakt" data-c="vcf" data-goatcounter-click="vcard-kontakt" data-goatcounter-title="Dodaj do kontaktów (Kontakt)">Dodaj do kontaktów</a>
       <a href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" data-goatcounter-click="linkedin-kontakt" data-goatcounter-title="LinkedIn (Kontakt)" rel="noopener">Profil na LinkedIn</a>
+      <div class="qr"><img src="assets/gm-net-kontakt-qr.svg" alt="Kod QR z danymi kontaktowymi"><span>Zeskanuj kod telefonem, żeby zapisać kontakt.</span></div>
     </div>
   </div>
 </section>
@@ -424,6 +429,13 @@
   var d = function (s) { return decodeURIComponent(escape(atob(s))).split('').reverse().join(''); };
   var K = { tel: 'NTc3MzA0MzY2ODQr', telD: 'NTc3IDMwNCAzNjYgODQr', mail: 'bHAudGVuLW1nQGlrc3dvcnV6Y3pzLnpyb2dlenJn' };
   document.querySelectorAll('[data-c]').forEach(function (a) {
+    if (a.getAttribute('data-c') === 'vcf') {
+      var vcf = ['BEGIN:VCARD', 'VERSION:3.0', 'N:Szczurowski;Grzegorz;;;', 'FN:Grzegorz Szczurowski', 'ORG:GM-NET',
+        'TEL;TYPE=CELL:' + d(K.tel), 'EMAIL:' + d(K.mail), 'URL:https://www.gm-net.pl/', 'END:VCARD'].join('\r\n');
+      a.setAttribute('href', 'data:text/vcard;charset=utf-8,' + encodeURIComponent(vcf));
+      a.setAttribute('download', 'grzegorz-szczurowski-gm-net.vcf');
+      return;
+    }
     var isTel = a.getAttribute('data-c') === 'tel';
     var href = isTel ? 'tel:' + d(K.tel) : 'mailto:' + d(K.mail);
     var shown = isTel ? d(K.telD) : d(K.mail);
