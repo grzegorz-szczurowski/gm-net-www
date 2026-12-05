@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fałszywe faktury i zmiana numeru konta. Jak chronić firmę? – GM-NET</title>
-<meta name="description" content="Jak działają oszustwa na zmianę numeru konta i fałszywe faktury, jakie zasady je utrudniają i co zrobić, gdy przelew już poszedł.">
+<meta name="description" content="Jak działają oszustwa na zmianę numeru konta, polskie przypadki, zasady i procedura płatności, biała lista od 2027 r. i co zrobić, gdy przelew już poszedł.">
 <link rel="canonical" href="https://www.gm-net.pl/artykuly/falszywe-faktury-zmiana-numeru-konta.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="pl_PL">
@@ -20,7 +20,7 @@
 <link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Fałszywe faktury i zmiana numeru konta. Jak chronić firmę przed oszustwem?","inLanguage":"pl","datePublished":"2026-12-04","dateModified":"2026-12-04","author":{"@type":"Person","name":"Grzegorz Szczurowski","url":"https://www.gm-net.pl/"},"publisher":{"@type":"Organization","name":"GM-NET","url":"https://www.gm-net.pl/"},"mainEntityOfPage":"https://www.gm-net.pl/artykuly/falszywe-faktury-zmiana-numeru-konta.html","image":"https://www.gm-net.pl/assets/og-image.png?v=3"}
+{"@context":"https://schema.org","@type":"Article","headline":"Fałszywe faktury i zmiana numeru konta. Jak chronić firmę przed oszustwem?","inLanguage":"pl","datePublished":"2026-12-04","dateModified":"2026-12-05","author":{"@type":"Person","name":"Grzegorz Szczurowski","url":"https://www.gm-net.pl/"},"publisher":{"@type":"Organization","name":"GM-NET","url":"https://www.gm-net.pl/"},"mainEntityOfPage":"https://www.gm-net.pl/artykuly/falszywe-faktury-zmiana-numeru-konta.html","image":"https://www.gm-net.pl/assets/og-image.png?v=3"}
 </script>
 <link rel="stylesheet" href="../assets/gm-net.css?v=20">
 </head>
@@ -48,34 +48,53 @@
     <div class="crumbs"><a href="../">Strona główna</a> › <a href="./">Artykuły</a></div>
     <div class="eyebrow">Bezpieczeństwo IT</div>
     <h1>Fałszywe faktury i zmiana numeru konta. Jak chronić firmę przed oszustwem?</h1>
-    <p class="lead">Jedno z najczęstszych oszustw wobec firm nie wymaga żadnego włamania do systemów. Wystarczy wiarygodny e-mail z informacją o „nowym numerze konta” albo faktura, która wygląda jak prawdziwa. Na szczęście kilka prostych zasad w firmie bardzo je utrudnia.</p>
-    <p class="meta">Grzegorz Szczurowski · 4 grudnia 2026 r. · ok. 4 minuty czytania</p>
+    <p class="lead">To oszustwo nie wymaga włamania do Twoich systemów. Wystarczy wiarygodny e-mail o „nowym numerze konta” albo faktura, która wygląda jak prawdziwa, i ktoś w księgowości, kto chce zapłacić na czas. Kilka prostych zasad w firmie bardzo je utrudnia.</p>
+    <p class="meta">Grzegorz Szczurowski · 4 grudnia 2026 r., aktualizacja 5 grudnia 2026 r. · ok. 8 minut czytania</p>
+
+    <h2>Skala problemu</h2>
+    <p>Na świecie ten typ oszustwa nazywa się BEC (business email compromise). W raporcie FBI za 2025 rok przyniósł <b>ponad 3 mld dolarów strat</b> przy 24 768 zgłoszeniach, co daje mu drugie miejsce wśród wszystkich rodzajów przestępstw internetowych, zaraz po oszustwach inwestycyjnych (<a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf" target="_blank" rel="noopener">FBI IC3, raport za 2025 r.</a>). To dane amerykańskie, ale mechanizm jest wszędzie ten sam.</p>
+    <p>W Polsce nikt nie publikuje łącznej statystyki strat z podmienionych rachunków. CERT Polska odnotował w 2025 roku 78 391 incydentów phishingu i 2519 prób przejęcia skrzynek pocztowych (<a href="https://cert.pl/posts/2026/04/raport-roczny-2025/" target="_blank" rel="noopener">CERT Polska, raport za 2025 r.</a>). A przejęta skrzynka to najczęstszy początek takiego oszustwa. W sierpniu 2026 r. Centralne Biuro Zwalczania Cyberprzestępczości rozbiło grupę, która przejmowała pocztę firm i podmieniała rachunki na fakturach. Straty jej ofiar przekroczyły 4 mln zł, a próby kolejne 5,5 mln zł (<a href="https://cbzc.policja.gov.pl/bzc/aktualnosci/1007,Grupa-przestepcza-odpowiedzialna-za-oszustwa-typu-BEC-w-rekach-CBZC.html" target="_blank" rel="noopener">CBZC</a>).</p>
 
     <h2>Jak wygląda takie oszustwo</h2>
-    <p>Najczęściej wygląda to tak:</p>
+    <p>Najczęściej powtarzają się cztery scenariusze:</p>
     <ul>
-      <li><b>„Zmieniliśmy bank”:</b> e-mail od stałego kontrahenta z prośbą, żeby od teraz płacić na nowe konto. Czasem w załączniku jest pismo z podpisem i pieczątką.</li>
-      <li><b>Podmieniona faktura:</b> prawdziwa faktura od prawdziwego dostawcy, ale z innym numerem rachunku. Bywa wysłana z przejętej skrzynki kontrahenta, w tym samym wątku co wcześniejsza korespondencja.</li>
-      <li><b>„Pilny przelew od szefa”:</b> wiadomość podszywająca się pod właściciela albo prezesa, z prośbą o szybki i poufny przelew.</li>
-      <li><b>Fałszywa faktura za usługę,</b> której firma nie zamawiała, np. za wpis do rejestru, domenę albo ogłoszenie, przygotowana tak, żeby wyglądała urzędowo.</li>
+      <li><b>„Zmieniliśmy bank”.</b> E-mail od stałego kontrahenta z prośbą, żeby od teraz płacić na nowe konto. Czasem w załączniku jest pismo z podpisem i pieczątką.</li>
+      <li><b>Podmieniona faktura.</b> Prawdziwa faktura od prawdziwego dostawcy, tylko z innym numerem rachunku. Często przychodzi z przejętej skrzynki kontrahenta, w tym samym wątku co wcześniejsza korespondencja.</li>
+      <li><b>„Pilny przelew od szefa”.</b> Wiadomość podszywająca się pod właściciela albo prezesa, z prośbą o szybki i poufny przelew.</li>
+      <li><b>Faktura za usługę, której nikt nie zamawiał</b>, np. za wpis do rejestru, domenę albo ogłoszenie, przygotowana tak, żeby wyglądała urzędowo.</li>
     </ul>
     <p>Za każdym razem jest pośpiech, wiadomość wygląda wiarygodnie, a pieniądze mają trafić na nowe konto.</p>
     <figure class="diagram"><a href="../assets/grafiki/falszywe-faktury-weryfikacja.svg" target="_blank" rel="noopener" title="Otwórz schemat w pełnym rozmiarze"><img src="../assets/grafiki/falszywe-faktury-weryfikacja.svg" width="640" height="262" loading="lazy" alt="Schemat: bez weryfikacji e-mail o nowym koncie prowadzi przez fakturę i przelew do utraty pieniędzy; z zasadą weryfikacji telefon na numer z umowy i potwierdzenie kontrahenta prowadzą do bezpiecznego przelewu."></a><figcaption>Zanim przyjmiesz nowy numer konta, zadzwoń do kontrahenta na numer z umowy, nie z e-maila.</figcaption></figure>
 
+    <h2>Polskie przypadki</h2>
+    <ul>
+      <li><b>Podlaski Zarząd Dróg Wojewódzkich</b> (2015): po telefonie od osoby podającej się za pracownika wykonawcy i e-mailu ze skanem „oświadczenia o zmianie konta” zarząd przelał 3 749 598 zł na rachunek oszusta. Według Prokuratury Krajowej danych z oświadczenia nikt nie zweryfikował, a była główna księgowa usłyszała zarzut niedopełnienia obowiązków (<a href="https://www.gov.pl/web/prokuratura-krajowa/akt-oskarzenia-za-przelanie-prawie-4-milionow-zlotych-na-niewlasciwy-rachunek-firmy" target="_blank" rel="noopener">Prokuratura Krajowa</a>).</li>
+      <li><b>Gmina Janowo</b> (lipiec 2025): przelew za inwestycję, który miał trafić do przedsiębiorcy, poszedł na konto oszustów. Według lokalnych mediów przestępcy przełamali zabezpieczenia poczty i przerobili fakturę. Ponad 3 mln zł udało się odzyskać, ok. 1,5 mln zł nie (<a href="https://www.infoprzasnysz.com/falszywa-faktura-i-zmieniony-numer-konta-tak-zniknely-miliony-ktore-mialy-trafic-do-przedsiebiorcy-z-powiatu-przasnyskiego/" target="_blank" rel="noopener">InfoPrzasnysz</a>).</li>
+      <li><b>Firma z Płońska</b> (2026): przestępcy przejęli skrzynkę firmy i wysłali jej zagranicznemu kontrahentowi przypomnienia o płatności z obcym numerem konta. Kontrahent przelał 5 tys. euro (<a href="https://tvn24.pl/tvnwarszawa/okolice/plonsk-falszywe-faktury-z-podmienionym-numerem-konta-st9001563" target="_blank" rel="noopener">TVN24</a>).</li>
+      <li><b>Firma z powiatu zamojskiego</b> (2023): oszuści dostali się do korespondencji między dwiema firmami i zmienili numer konta na fakturze. Strata: ponad 14 tys. zł (<a href="https://lubelska.policja.gov.pl/lub/aktualnosci/132396,Przez-falszywa-fakture-firma-stracila-ponad-14-tysiecy-zlotych.html" target="_blank" rel="noopener">Policja Lubelska</a>).</li>
+    </ul>
+    <p>Przypadek z Płońska pokazuje drugą stronę problemu. Jeśli ktoś przejmie Twoją skrzynkę, to Twoi klienci zapłacą oszustom, a Ty zostaniesz z niezapłaconymi fakturami i trudną rozmową.</p>
 
     <h2>Dlaczego to działa</h2>
-    <p>Oszuści często mają dostęp do prawdziwej korespondencji, bo wcześniej przejęli skrzynkę pocztową kontrahenta albo jednego z pracowników. Znają nazwiska, numery zamówień i terminy płatności. Wiadomość może przyjść z prawdziwego adresu albo z adresu różniącego się jedną literą. Samo „uważne patrzenie” więc nie wystarczy. Firma potrzebuje zasad, które działają bez względu na to, jak przekonujący jest e-mail.</p>
+    <p>Oszuści często mają dostęp do prawdziwej korespondencji, bo wcześniej przejęli skrzynkę kontrahenta albo jednego z pracowników. Znają nazwiska, numery zamówień i terminy płatności. Wiadomość może przyjść z prawdziwego adresu albo z adresu różniącego się jedną literą. Samo „uważne patrzenie” nie wystarczy. Potrzebne są zasady, które działają bez względu na to, jak przekonujący jest e-mail.</p>
 
     <h2>Jakie zasady wprowadzić</h2>
 
     <h3>1. Każdą zmianę numeru konta potwierdzaj telefonicznie</h3>
-    <p>Od tej zasady zacznij. Zmianę rachunku potwierdzasz, dzwoniąc do kontrahenta pod <b>znany wcześniej numer</b>, np. z umowy albo z wcześniejszej korespondencji. Nigdy pod numer podany w wiadomości o zmianie. Nie odpowiadaj też na tego e-maila, bo odpowiedź może trafić do oszusta.</p>
+    <p>Od tego zacznij. Zmianę rachunku potwierdzasz, dzwoniąc do kontrahenta pod znany wcześniej numer, np. z umowy albo ze starszej korespondencji. Nigdy pod numer podany w wiadomości o zmianie. Nie odpowiadaj też na tego e-maila, bo odpowiedź trafi do oszusta. Zanotuj, z kim i kiedy rozmawiałeś.</p>
 
     <h3>2. Sprawdzaj rachunek na białej liście</h3>
-    <p>Przed przelewem sprawdź, czy rachunek jest w wykazie podatników VAT, tzw. białej liście, i czy jest przypisany do właściwego kontrahenta. Ma to też znaczenie podatkowe przy płatnościach powyżej 15 tys. zł na rzecz czynnych podatników VAT. Telefonu biała lista jednak nie zastąpi. To, że rachunek na niej jest, nie oznacza jeszcze, że należy do firmy, od której przyszła faktura.</p>
+    <p>Przed przelewem sprawdź, czy rachunek jest w wykazie podatników VAT, tzw. białej liście, i czy jest przypisany do właściwego kontrahenta. Od 15 października 2026 r. wyszukiwarka działa pod nowym adresem: <a href="https://wykazpodatnikowvat.mf.gov.pl/" target="_blank" rel="noopener">wykazpodatnikowvat.mf.gov.pl</a>.</p>
+    <p>Biała lista ma też znaczenie podatkowe, a od 2027 roku zasady się zmieniają:</p>
+    <ul>
+      <li><b>Faktury wystawione do 31 grudnia 2026 r.</b> Zapłata powyżej 15 tys. zł na rachunek spoza wykazu oznacza brak możliwości zaliczenia wydatku do kosztów i solidarną odpowiedzialność za VAT dostawcy (<a href="https://www.biznes.gov.pl/pl/portal/00226" target="_blank" rel="noopener">biznes.gov.pl</a>).</li>
+      <li><b>Faktury wystawione od 1 stycznia 2027 r.</b> Sankcja w kosztach znika (<a href="https://dziennikustaw.gov.pl/DU/2026/1371" target="_blank" rel="noopener">Dz.U. 2026 poz. 1371</a>), ale solidarna odpowiedzialność za VAT zostaje.</li>
+      <li>W obu przypadkach skutków można uniknąć, składając do urzędu skarbowego zawiadomienie ZAW-NR w ciągu 7 dni od zlecenia przelewu (<a href="https://podatki.gov.pl/e-urzad-skarbowy/konto-organizacji/zawiadomienie-zaw-nr" target="_blank" rel="noopener">podatki.gov.pl</a>).</li>
+    </ul>
+    <p>Szczegóły dla swojej firmy omów z księgową. A pamiętaj, że biała lista nie zastąpi telefonu: to, że rachunek na niej jest, nie znaczy jeszcze, że należy do firmy, od której przyszła faktura.</p>
 
     <h3>3. Wprowadź zasadę dwóch osób</h3>
-    <p>Zmianę danych kontrahenta w systemie albo przelew powyżej ustalonej kwoty powinna zatwierdzić druga osoba. Tak łatwiej wyłapać oszustwo, a przy okazji zwykłą pomyłkę.</p>
+    <p>Zmianę danych kontrahenta w systemie albo przelew powyżej ustalonej kwoty zatwierdza druga osoba. Jeśli Twój bank na to pozwala, ustaw to wprost w bankowości firmowej. Tak łatwiej wyłapać oszustwo, a przy okazji zwykłą pomyłkę.</p>
 
     <h3>4. Nie daj się poganiać „pilnymi” prośbami</h3>
     <p>Ustal w firmie, że nikt nie robi pilnego i poufnego przelewu, dopóki nie potwierdzi go głosowo z osobą, od której prośba rzekomo pochodzi. Pracownika, który sprawdza, pochwal, zamiast mieć do niego pretensje o opóźnienie.</p>
@@ -90,27 +109,60 @@
     </ul>
 
     <h3>6. Zabezpiecz własną pocztę</h3>
-    <p>Oszustwo może zacząć się od przejęcia skrzynki w Twojej firmie. Wtedy to Twoi klienci dostaną fałszywe faktury. Podstawa to logowanie dwuskładnikowe do poczty i ostrożność wobec linków do „logowania” w wiadomościach. Jeśli podejrzewasz przejęcie konta, sama zmiana hasła może nie wystarczyć: trzeba też wylogować aktywne sesje i sprawdzić, czy w skrzynce nie pojawiły się reguły przekazywania wiadomości.</p>
+    <p>Oszustwo może zacząć się od przejęcia skrzynki w Twojej firmie. Podstawa to logowanie dwuskładnikowe do poczty i ostrożność wobec linków do „logowania” w wiadomościach. Jeśli podejrzewasz przejęcie konta, sama zmiana hasła nie wystarczy: trzeba też wylogować aktywne sesje i sprawdzić, czy w skrzynce nie pojawiły się reguły przekazywania wiadomości.</p>
 
-    <div class="box">
-      <b>Uwaga na KSeF:</b> obecność faktury w Krajowym Systemie e-Faktur oznacza, że została do niego przesłana i przyjęta, ale nie potwierdza, że transakcja rzeczywiście miała miejsce ani że rachunek należy do właściwego kontrahenta. Podejrzaną fakturę nabywca może zgłosić w Aplikacji Podatnika KSeF, opcją „Zgłoszenie nadużycia”. Zmianę rachunku i tak potwierdzasz telefonicznie.
+    <div class="box"><b>Uwaga na KSeF.</b> Obecność faktury w Krajowym Systemie e-Faktur oznacza, że została do niego przesłana i przyjęta. Nie potwierdza, że transakcja rzeczywiście miała miejsce ani że rachunek należy do właściwego kontrahenta. Podejrzaną fakturę nabywca może zgłosić w Aplikacji Podatnika KSeF, opcją „Zgłoszenie nadużycia”. Zmianę rachunku i tak potwierdzasz telefonicznie.</div>
+
+    <h2>Procedura płatności na jednej kartce</h2>
+    <p>Tę tabelę możesz wydrukować i dać każdemu, kto w firmie płaci faktury.</p>
+    <div class="tbl-wrap">
+    <table class="tbl">
+      <caption>Kto i co sprawdza przed przelewem</caption>
+      <thead><tr><th scope="col">Kiedy</th><th scope="col">Co zrobić</th><th scope="col">Kto</th></tr></thead>
+      <tbody>
+        <tr><td>Nowy rachunek kontrahenta</td><td>Zadzwoń pod numer z umowy albo starszej korespondencji, nigdy z wiadomości o zmianie. Zapisz, z kim i kiedy rozmawiałeś.</td><td>Osoba, która płaci faktury</td></tr>
+        <tr><td>Każda faktura</td><td>Sprawdź rachunek na białej liście i to, czy jest przypisany do tego kontrahenta.</td><td>Księgowość</td></tr>
+        <tr><td>Duża kwota albo nowy rachunek</td><td>Przelew zatwierdza druga osoba, najlepiej w bankowości firmowej.</td><td>Właściciel albo wyznaczona osoba</td></tr>
+        <tr><td>„Pilna” prośba szefa</td><td>Potwierdź głosowo, nie e-mailem ani SMS-em.</td><td>Każdy</td></tr>
+        <tr><td>Rachunek spoza białej listy</td><td>Przy płatności powyżej 15 tys. zł złóż ZAW-NR w ciągu 7 dni od zlecenia przelewu.</td><td>Księgowość</td></tr>
+        <tr><td>Raz na kwartał</td><td>Sprawdź logowanie dwuskładnikowe do poczty i reguły przekazywania w skrzynkach.</td><td>Osoba od IT</td></tr>
+      </tbody>
+    </table>
     </div>
 
     <h2>Co zrobić, gdy przelew już poszedł</h2>
-    <ol>
-      <li><b>Natychmiast zadzwoń do swojego banku.</b> Liczy się czas. Poproś o próbę wstrzymania lub odzyskania przelewu i kontakt z bankiem odbiorcy. Nie ma gwarancji odzyskania pieniędzy, ale szybka reakcja zwiększa szanse.</li>
-      <li><b>Zachowaj dowody:</b> korespondencję w oryginalnej postaci, potwierdzenie przelewu i fakturę. Następnie zgłoś oszustwo na policję.</li>
-      <li><b>Zgłoś incydent do CERT Polska</b> (incydent.cert.pl).</li>
-      <li><b>Poinformuj kontrahenta,</b> że jego skrzynka mogła zostać przejęta.</li>
-      <li><b>Sprawdź własną pocztę:</b> zmień hasła, włącz logowanie dwuskładnikowe i sprawdź reguły skrzynki.</li>
-    </ol>
+    <p>Policja podkreśla, że liczy się każda minuta (<a href="https://mazowiecka.policja.gov.pl/ra/aktualnosci/aktualnosci/140416,Przelales-pieniadze-oszustowi-Liczy-sie-kazda-minuta.html" target="_blank" rel="noopener">Policja Mazowiecka</a>):</p>
+    <ul>
+      <li>Natychmiast zadzwoń do swojego banku na oficjalny numer. Poproś o wstrzymanie lub odwołanie przelewu i kontakt z bankiem odbiorcy.</li>
+      <li>Zachowaj dowody: korespondencję w oryginalnej postaci, fakturę, potwierdzenie przelewu i numer konta odbiorcy.</li>
+      <li>Złóż zawiadomienie na Policji albo w prokuraturze. Nie czekaj na wynik reklamacji w banku.</li>
+      <li>Zgłoś incydent do <a href="https://incydent.cert.pl/" target="_blank" rel="noopener">CERT Polska</a>.</li>
+      <li>Poinformuj kontrahenta, że jego skrzynka mogła zostać przejęta, i sprawdź własną pocztę.</li>
+      <li>Uważaj na „firmy odzyskujące pieniądze”, które same się odezwą. To często kolejni oszuści.</li>
+    </ul>
+    <p>Zwrotu nikt nie gwarantuje. Szybki zwrot przez bank dotyczy transakcji nieautoryzowanych, a przelew na podmieniony rachunek zwykle zleca sama firma. Dlatego tak dużo zależy od zasad, które zadziałają wcześniej. W Janowie udało się odzyskać większość kwoty, ale nie całość.</p>
 
     <h2>Najprostszy pierwszy krok</h2>
-    <p>Spisz na jednej stronie zasadę: „zmiana numeru konta wymaga potwierdzenia telefonicznego pod znany numer i akceptacji drugiej osoby” i przekaż ją wszystkim osobom, które płacą faktury. Prawie nic to nie kosztuje, a może uchronić firmę przed poważną stratą. Zabezpieczenia poczty i kont sprawdzam także w ramach <a href="../bezpieczenstwo-it/#przeglad-it">Przeglądu IT</a>.</p>
+    <p>Spisz na jednej stronie zasadę: „zmiana numeru konta wymaga potwierdzenia telefonicznego pod znany numer i akceptacji drugiej osoby” i przekaż ją wszystkim, którzy płacą faktury. Prawie nic to nie kosztuje. Zabezpieczenia poczty i kont sprawdzam też w ramach <a href="../bezpieczenstwo-it/#przeglad-it">Przeglądu IT</a>, a o tym, jak przejęta skrzynka bywa początkiem jeszcze groźniejszego ataku, piszę w artykule <a href="ransomware-w-firmie.html">Ransomware w firmie</a>.</p>
+
+    <h2>Źródła</h2>
+    <ul class="sources">
+      <li>FBI IC3: <a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf" target="_blank" rel="noopener">Internet Crime Report 2025</a> (PDF, kwiecień 2026 r.)</li>
+      <li>CERT Polska: <a href="https://cert.pl/posts/2026/04/raport-roczny-2025/" target="_blank" rel="noopener">Raport roczny 2025</a> (kwiecień 2026 r.)</li>
+      <li>CBZC: <a href="https://cbzc.policja.gov.pl/bzc/aktualnosci/1007,Grupa-przestepcza-odpowiedzialna-za-oszustwa-typu-BEC-w-rekach-CBZC.html" target="_blank" rel="noopener">Grupa przestępcza odpowiedzialna za oszustwa typu BEC w rękach CBZC</a> (12 sierpnia 2026 r.)</li>
+      <li>Prokuratura Krajowa: <a href="https://www.gov.pl/web/prokuratura-krajowa/akt-oskarzenia-za-przelanie-prawie-4-milionow-zlotych-na-niewlasciwy-rachunek-firmy" target="_blank" rel="noopener">Akt oskarżenia za przelanie prawie 4 milionów złotych na niewłaściwy rachunek firmy</a> (29 grudnia 2016 r.)</li>
+      <li>InfoPrzasnysz: <a href="https://www.infoprzasnysz.com/falszywa-faktura-i-zmieniony-numer-konta-tak-zniknely-miliony-ktore-mialy-trafic-do-przedsiebiorcy-z-powiatu-przasnyskiego/" target="_blank" rel="noopener">Fałszywa faktura i zmieniony numer konta</a> (8 marca 2026 r.)</li>
+      <li>TVN24: <a href="https://tvn24.pl/tvnwarszawa/okolice/plonsk-falszywe-faktury-z-podmienionym-numerem-konta-st9001563" target="_blank" rel="noopener">Płońsk: fałszywe faktury z podmienionym numerem konta</a> (16 kwietnia 2026 r.)</li>
+      <li>Policja Lubelska: <a href="https://lubelska.policja.gov.pl/lub/aktualnosci/132396,Przez-falszywa-fakture-firma-stracila-ponad-14-tysiecy-zlotych.html" target="_blank" rel="noopener">Przez fałszywą fakturę firma straciła ponad 14 tysięcy złotych</a> (27 lutego 2023 r.)</li>
+      <li>Policja Mazowiecka: <a href="https://mazowiecka.policja.gov.pl/ra/aktualnosci/aktualnosci/140416,Przelales-pieniadze-oszustowi-Liczy-sie-kazda-minuta.html" target="_blank" rel="noopener">Przelałeś pieniądze oszustowi? Liczy się każda minuta!</a> (29 października 2026 r.)</li>
+      <li>biznes.gov.pl: <a href="https://www.biznes.gov.pl/pl/portal/00226" target="_blank" rel="noopener">Biała lista podatników VAT</a></li>
+      <li>Dziennik Ustaw: <a href="https://dziennikustaw.gov.pl/DU/2026/1371" target="_blank" rel="noopener">Dz.U. 2026 poz. 1371</a> (zmiany od 1 stycznia 2027 r.)</li>
+      <li>podatki.gov.pl: <a href="https://podatki.gov.pl/e-urzad-skarbowy/konto-organizacji/zawiadomienie-zaw-nr" target="_blank" rel="noopener">Zawiadomienie ZAW-NR</a></li>
+    </ul>
 
     <section class="cta-box">
       <h2>Chcesz sprawdzić, jak chroniona jest Twoja poczta?</h2>
-      <p>Napisz, z jakiej poczty korzystasz i ile osób obsługuje płatności. Podpowiem, od czego zacząć.</p>
+      <p>Napisz, z jakiej poczty korzystasz i ile osób w firmie płaci faktury. Podpowiem, od czego zacząć.</p>
       <a class="btn btn-red" href="../#kontakt">Porozmawiajmy</a>
     </section>
   </article>
