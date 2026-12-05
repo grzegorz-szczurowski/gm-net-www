@@ -450,3 +450,25 @@
   .hero .shot-nav button:focus-visible { outline: 2px solid var(--red-light); outline-offset: 0; border-radius: 50%; }
   .hero .shot .shot-nav + figcaption { margin-top: 4px; }
   @media (prefers-reduced-motion: reduce) { .hero .shot-stage img { transition: none; } }
+
+  /* Tabele i zrodla w artykulach (v20) */
+  .doc .tbl-wrap { margin: 24px 0 30px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+  .doc table.tbl { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.45; }
+  .doc table.tbl caption { caption-side: top; text-align: left; padding: 16px 18px 12px; font-family: var(--head); font-weight: 700; font-size: 17px; color: var(--navy); background: var(--bg-soft); border-bottom: 1px solid var(--line); }
+  .doc table.tbl th { text-align: left; font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 12px 16px; border-bottom: 1px solid var(--line); background: #fff; }
+  .doc table.tbl td { padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .doc table.tbl tr:last-child td { border-bottom: 0; }
+  .doc table.tbl td:first-child { font-weight: 700; color: var(--navy); white-space: nowrap; }
+  .doc table.tbl td:last-child { color: var(--muted); width: 26%; }
+  .doc ul.sources { font-size: 15px; color: var(--muted); }
+  .doc ul.sources li { margin-bottom: 6px; }
+  @media (max-width: 600px) {
+    .doc table.tbl, .doc table.tbl tbody, .doc table.tbl tr, .doc table.tbl td { display: block; width: auto; }
+    .doc table.tbl thead { display: none; }
+    .doc table.tbl tr { padding: 12px 16px; border-bottom: 1px solid var(--line); }
+    .doc table.tbl tr:last-child { border-bottom: 0; }
+    .doc table.tbl td { padding: 2px 0; border: 0; white-space: normal; }
+    .doc table.tbl td:first-child { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--red); }
+    .doc table.tbl td:last-child { font-size: 14px; width: auto; }
+    .doc table.tbl td:last-child::before { content: "Kto: "; font-weight: 700; }
+  }
