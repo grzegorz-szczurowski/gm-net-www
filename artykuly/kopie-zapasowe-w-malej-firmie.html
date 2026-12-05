@@ -65,7 +65,7 @@
     <p>Przestępcy wiedzą, że kopia zapasowa odbiera im okup, więc atakują ją w pierwszej kolejności. W badaniu Sophos z 2024 roku <b>94% zaatakowanych firm</b> potwierdziło, że przestępcy próbowali przejąć ich kopie, a w 57% przypadków im się to udało (<a href="https://www.sophos.com/en-us/press/press-releases/2024/04/ransomware-payments-increase-500-last-year-finds-sophos-state" target="_blank" rel="noopener">Sophos, 2024</a>).</p>
     <p>Różnica w skutkach jest ogromna. Firmy, których kopie zostały przejęte, częściej miały zaszyfrowane dane (85% wobec 52%), częściej płaciły okup (67% wobec 36%), a odtworzenie kosztowało je ok. 8 razy więcej (mediana 3 mln dolarów wobec 375 tys.) (<a href="https://www.sophos.com/en-us/blog/the-impact-of-compromised-backups-on-ransomware-outcomes" target="_blank" rel="noopener">Sophos</a>).</p>
     <p>Druga rzecz to pewność siebie. W raporcie Veeam z 2026 roku 90% firm deklarowało, że odtworzy dane po incydencie, a wszystkie dane odzyskało tylko 28% tych, które rzeczywiście zostały zaatakowane. Średnio udało się odzyskać 72% danych (<a href="https://www.veeam.com/company/press-release/veeam-report-reveals-a-market-wide-shift-from-recovery-confidence-to-proven-data-resilience-amid-ransomware-threats-and-ai-adoption.html" target="_blank" rel="noopener">Veeam, 2026</a>).</p>
-    <p>Obie firmy badały organizacje większe niż typowa mała firma, ale wniosek pasuje do każdej skali: kopia, której nikt nie chroni i nie sprawdza, zawodzi wtedy, kiedy jest najbardziej potrzebna.</p>
+    <p>Badania objęły głównie organizacje większe niż typowa mała firma, ale wniosek pasuje do każdej skali: kopia, której nikt nie chroni i nie sprawdza, zawodzi wtedy, kiedy jest najbardziej potrzebna.</p>
 
     <h2>Polskie przypadki</h2>
     <ul>
@@ -73,7 +73,7 @@
       <li><b>Starostwo Powiatowe w Jędrzejowie</b> (październik 2024): codzienna nocna kopia została zaszyfrowana razem z danymi. Według CyberDefence24 starostwo najprawdopodobniej odtworzyło dane z pełnej kopii z lipca, a mieszkańców poproszono o sprawdzenie wniosków złożonych po 1 lipca (<a href="https://cyberdefence24.pl/cyberbezpieczenstwo/atak-hakerski-w-jedrzejowie-starostwo-tlumaczy-incydent" target="_blank" rel="noopener">CyberDefence24</a>).</li>
       <li><b>GOPS w Aleksandrowie</b> (2022): kopię robiono na dysku sieciowym, więc atak zaszyfrował ją razem z danymi ok. 1500 klientów ośrodka. Dane trzeba było odtwarzać z pomocą firmy zewnętrznej, a w 2025 r. UODO nałożył kary na ośrodek i na wójta (<a href="https://uodo.gov.pl/pl/138/3793" target="_blank" rel="noopener">UODO</a>).</li>
     </ul>
-    <p>Jędrzejów dobrze pokazuje, co znaczy „jak daleko wstecz”. Kopia była codziennie, ale skoro została zaszyfrowana, pozostała tylko starsza, a z nią utrata kilku miesięcy pracy.</p>
+    <p>Jędrzejów dobrze pokazuje, co znaczy „jak daleko wstecz”. Kopia była codziennie, ale została zaszyfrowana. Starostwo najprawdopodobniej musiało sięgnąć po kopię z lipca, więc dane z ponad trzech miesięcy trzeba było sprawdzać albo odtwarzać.</p>
 
     <h2>7 pytań do osoby od IT</h2>
     <p>Odpowiedzi powinna znać osoba, która zajmuje się IT w firmie. Jeśli słyszysz „nie wiem”, to też coś mówi.</p>
@@ -102,14 +102,14 @@
     <div class="box"><b>Zasada 3-2-1:</b> co najmniej 3 kopie danych, na 2 różnych nośnikach, w tym 1 poza firmą. Tak opisuje ją też Ministerstwo Cyfryzacji (<a href="https://www.gov.pl/web/cyfryzacja/jak-nie-stracic-swoich-danych-czyli-kopie-zapasowe-w-pigulce" target="_blank" rel="noopener">gov.pl</a>). Dziś dodałbym do niej jeszcze dwa elementy: jedną kopię, której nie da się zmienić ani usunąć w razie ataku, i regularne próbne odtwarzanie.</div>
 
     <h2>A co z danymi w chmurze?</h2>
-    <p>Microsoft 365 i Google Workspace dbają o to, żeby ich serwery działały. Usunięte albo zaszyfrowane dane przechowują jednak tylko przez określony czas, a zaszyfrowane pliki z komputera synchronizują się do chmury tak samo jak zwykłe. Za swoje dane odpowiadasz Ty: Google pisze to wprost w swoim przewodniku o ochronie danych, a Microsoft oferuje kopię zapasową Microsoft 365 jako osobną, płatną usługę (<a href="https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview" target="_blank" rel="noopener">Microsoft</a>).</p>
+    <p>Microsoft 365 i Google Workspace dbają o to, żeby ich serwery działały. Usunięte albo zaszyfrowane dane przechowują jednak tylko przez określony czas, a zaszyfrowane pliki z komputera synchronizują się do chmury tak samo jak zwykłe. Google opisuje ochronę danych w chmurze jako odpowiedzialność współdzieloną, w której za treści i dostęp do nich odpowiada klient (<a href="https://services.google.com/fh/files/misc/google_workspace_data_protection_guide_en_dec2020.pdf" target="_blank" rel="noopener">Google</a>), a Microsoft oferuje kopię zapasową Microsoft 365 jako osobną, płatną usługę (<a href="https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview" target="_blank" rel="noopener">Microsoft</a>).</p>
     <div class="tbl-wrap">
     <table class="tbl">
       <caption>Jak długo można odzyskać usunięte dane w standardzie</caption>
       <thead><tr><th scope="col">Usługa</th><th scope="col">Co i jak długo</th><th scope="col">Źródło</th></tr></thead>
       <tbody>
         <tr><td>OneDrive i SharePoint</td><td>Usunięte pliki: 93 dni w koszu. Przywrócenie całego OneDrive do stanu sprzed ataku: do 30 dni wstecz.</td><td data-l="Źródło"><a href="https://learn.microsoft.com/en-us/compliance/assurance/assurance-sharepoint-onedrive-data-resiliency" target="_blank" rel="noopener">Microsoft</a></td></tr>
-        <tr><td>Poczta Exchange Online</td><td>Usunięte wiadomości: domyślnie 14 dni, maksymalnie 30.</td><td data-l="Źródło"><a href="https://learn.microsoft.com/en-us/exchange/security-and-compliance/recoverable-items-folder/recoverable-items-folder" target="_blank" rel="noopener">Microsoft</a></td></tr>
+        <tr><td>Poczta Exchange Online</td><td>Wiadomości usunięte z folderu Elementy usunięte: domyślnie 14 dni, maksymalnie 30.</td><td data-l="Źródło"><a href="https://learn.microsoft.com/en-us/exchange/security-and-compliance/recoverable-items-folder/recoverable-items-folder" target="_blank" rel="noopener">Microsoft</a></td></tr>
         <tr><td>Dysk Google</td><td>Kosz: 30 dni. Po opróżnieniu kosza administrator może przywrócić dane jeszcze przez 25 dni, ale tylko dla wybranego zakresu dat, nie pojedyncze pliki.</td><td data-l="Źródło"><a href="https://knowledge.workspace.google.com/admin/drive/recover-deleted-files-and-folders-for-drive-users?hl=en" target="_blank" rel="noopener">Google</a></td></tr>
       </tbody>
     </table>
