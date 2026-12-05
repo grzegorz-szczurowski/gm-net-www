@@ -24,7 +24,7 @@
   /* naglowek */
   header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
   header .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-  header img { height: 34px; display: block; }
+  header img { height: 44px; display: block; }
   nav { display: flex; gap: 28px; align-items: center; }
   nav a { text-decoration: none; font-size: 15px; color: var(--muted); }
   nav a:hover { color: var(--navy); }
@@ -228,7 +228,7 @@
     .steps { grid-template-columns: 1fr 1fr; }
     section { padding: 64px 0; }
   }
-  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } header img { height: 28px; } }
+  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } header img { height: 36px; } }
 
   /* podstrony uslug */
   .crumbs { font-size: 14px; color: #9fb3cb; margin-bottom: 14px; }
