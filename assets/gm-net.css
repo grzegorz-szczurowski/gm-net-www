@@ -377,14 +377,11 @@
   .stack { font-size: 16.5px; }
   @media (max-width: 600px) { .art-feat h3, .doc main .art-feat h3 { font-size: 21px; } }
 
-  /* Pomoc zdalna w naglowku (2026-12-05, v13): link z ikona monitora przed przyciskami;
-     przy wezszych ekranach komputera sama ikona, w menu na telefonie pelna nazwa. */
-  nav a.navhelp { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
-  nav a.navhelp svg { width: 19px; height: 19px; flex: none; }
-  nav a.navhelp[aria-current="page"] { color: var(--navy); font-weight: 700; }
-  @media (min-width: 901px) and (max-width: 1280px) {
-    nav a.navhelp span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-    nav a.navhelp { padding: 4px; }
-  }
-  @media (max-width: 900px) { header.menu-ready nav.open a.navhelp { gap: 10px; } }
-  @media (min-width: 1101px) { nav { gap: 22px; } }
+
+  /* Pomoc zdalna jako przycisk w stopce (2026-12-05, v14, decyzja wlasciciela; zamiast menu i wizytowki).
+     Krotki adres do podyktowania przez telefon: www.gm-net.pl/pomoc/ (przekierowanie). */
+  footer .wrap > img + span { margin-left: auto; }
+  footer a.foot-help { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1.5px solid rgba(255,255,255,.45); border-radius: 6px; color: #fff; font-weight: 600; text-decoration: none; white-space: nowrap; transition: border-color .15s, background-color .15s; }
+  footer a.foot-help:hover { border-color: #fff; background: rgba(255,255,255,.07); }
+  footer a.foot-help svg { width: 18px; height: 18px; flex: none; }
+  @media (max-width: 900px) { footer .wrap > img + span { margin-left: 0; } footer a.foot-help { width: 100%; justify-content: center; padding: 11px 14px; } }
