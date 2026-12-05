@@ -470,5 +470,7 @@
     .doc table.tbl td { padding: 2px 0; border: 0; white-space: normal; }
     .doc table.tbl td:first-child { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--red); }
     .doc table.tbl td:last-child { font-size: 14px; width: auto; }
-    .doc table.tbl td:last-child::before { content: "Kto: "; font-weight: 700; }
+    .doc table.tbl td:last-child[data-l]::before { content: attr(data-l) ": "; font-weight: 700; }
+    .doc table.tbl caption { display: block; }
+    .doc table.tbl td.mid[data-l]::before { content: attr(data-l) ": "; font-weight: 700; color: var(--navy); }
   }

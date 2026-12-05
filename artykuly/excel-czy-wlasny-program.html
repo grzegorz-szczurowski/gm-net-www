@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Excel czy własny program? Kiedy warto stworzyć aplikację – GM-NET</title>
-<meta name="description" content="Excel sprawdza się na początku, ale z czasem może utrudniać pracę. Po czym poznać, że pora zastąpić arkusz własnym programem, i jak zacząć od małego kroku.">
+<meta name="description" content="Kiedy Excel przestaje wystarczać: 6 sygnałów, dane o błędach w arkuszach, głośne przypadki, porównanie Excela i programu oraz jak zacząć od małego kroku.">
 <link rel="canonical" href="https://www.gm-net.pl/artykuly/excel-czy-wlasny-program.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="pl_PL">
@@ -20,9 +20,9 @@
 <link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Excel czy własny program? Kiedy arkusz przestaje wystarczać","inLanguage":"pl","datePublished":"2026-12-04","dateModified":"2026-12-04","author":{"@type":"Person","name":"Grzegorz Szczurowski","url":"https://www.gm-net.pl/"},"publisher":{"@type":"Organization","name":"GM-NET","url":"https://www.gm-net.pl/"},"mainEntityOfPage":"https://www.gm-net.pl/artykuly/excel-czy-wlasny-program.html","image":"https://www.gm-net.pl/assets/og-image.png?v=3"}
+{"@context":"https://schema.org","@type":"Article","headline":"Excel czy własny program? Kiedy arkusz przestaje wystarczać","inLanguage":"pl","datePublished":"2026-12-04","dateModified":"2026-12-05","author":{"@type":"Person","name":"Grzegorz Szczurowski","url":"https://www.gm-net.pl/"},"publisher":{"@type":"Organization","name":"GM-NET","url":"https://www.gm-net.pl/"},"mainEntityOfPage":"https://www.gm-net.pl/artykuly/excel-czy-wlasny-program.html","image":"https://www.gm-net.pl/assets/og-image.png?v=3"}
 </script>
-<link rel="stylesheet" href="../assets/gm-net.css?v=20">
+<link rel="stylesheet" href="../assets/gm-net.css?v=21">
 </head>
 <body class="doc">
 
@@ -49,13 +49,25 @@
     <div class="eyebrow">Programy dla firm</div>
     <h1>Excel czy własny program? Kiedy arkusz przestaje wystarczać</h1>
     <p class="lead">Excel to dobre narzędzie i w wielu firmach wszystko zaczyna się właśnie od niego. Z czasem jednak arkusz, który miał pomagać, zaczyna spowalniać pracę. Poniżej opisuję, po czym to poznać i jak przejść na program, zaczynając od niewielkiego projektu.</p>
-    <p class="meta">Grzegorz Szczurowski · 4 grudnia 2026 r. · ok. 6 minut czytania</p>
+    <p class="meta">Grzegorz Szczurowski · 4 grudnia 2026 r., aktualizacja 5 grudnia 2026 r. · ok. 10 minut czytania</p>
 
     <h2>Excel to dobry początek</h2>
     <p>Nie trzeba od razu wyrzucać Excela. Jest dostępny niemal na każdym komputerze, większość osób zna jego podstawową obsługę, a prostą tabelę można przygotować w kilkanaście minut. Do obliczeń, jednorazowych zestawień i prostych list sprawdza się znakomicie.</p>
     <p>Kłopot zaczyna się, gdy arkusz staje się głównym miejscem pracy całego zespołu: ewidencją, rejestrem zleceń, kalendarzem i bazą klientów naraz. Excel to arkusz kalkulacyjny. Da się w nim zbudować naprawdę dużo, ale kiedy firma potrzebuje kontroli dostępu, historii działań, przypomnień i kilku spraw prowadzonych równolegle, pilnowanie tego wszystkiego w arkuszach robi się coraz trudniejsze.</p>
 
-    <h2>6 sygnałów, że Excel przestaje wystarczać</h2>
+    <h2>Błędy w arkuszach to nie wyjątek</h2>
+    <p>Arkusze psują się po cichu. Raymond Panko, który od lat zbiera wyniki audytów arkuszy używanych w firmach, podaje, że w pięciu najlepiej udokumentowanych badaniach istotne błędy znaleziono w <b>91% z 55 sprawdzonych arkuszy</b> (<a href="https://panko.com/ssr/Audits.html" target="_blank" rel="noopener">Panko, Audits of Operational Spreadsheets</a>). Zwykle nie są to wielkie pomyłki, tylko źle przeciągnięta formuła albo zakres, który nie objął nowych wierszy. Kłopot w tym, że nikt ich nie widzi, dopóki nie wyjdą w rozliczeniu.</p>
+    <p>Kilka przypadków, które trafiły do mediów i oficjalnych raportów:</p>
+    <ul>
+      <li><b>Anglia, 2020.</b> Public Health England nie uwzględniła w raportach 15 841 dodatnich wyników testów na COVID-19, bo część plików przekroczyła dopuszczalny rozmiar (<a href="https://www.gov.uk/government/news/phe-statement-on-delayed-reporting-of-covid-19-cases" target="_blank" rel="noopener">oświadczenie PHE</a>). Według mediów dane trafiały do starego formatu .xls, który mieści najwyżej 65 536 wierszy (<a href="https://theconversation.com/why-you-should-never-use-excel-to-count-coronavirus-cases-147681" target="_blank" rel="noopener">The Conversation</a>). Obecny format .xlsx ma limit 1 048 576 wierszy (<a href="https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3" target="_blank" rel="noopener">Microsoft</a>). Limit jest większy, ale nadal istnieje.</li>
+      <li><b>JPMorgan, 2012.</b> Wewnętrzny przegląd banku opisywał, że miarę ryzyka liczono ręcznie w arkuszach, a proces był „podatny na błędy”. Arkusze zaniżały ryzyko pozycji, na których bank stracił ostatecznie 6,2 mld dolarów (<a href="https://www.govinfo.gov/content/pkg/CHRG-113shrg80222/html/CHRG-113shrg80222.htm" target="_blank" rel="noopener">przesłuchanie w Senacie USA, 2013</a>).</li>
+      <li><b>Szpital w Edynburgu.</b> Błąd w arkuszu ze specyfikacją wentylacji nowego szpitala dziecięcego kosztował naprawy warte 16 mln funtów. Ten i dziesiątki podobnych przypadków zbiera European Spreadsheet Risks Interest Group (<a href="https://eusprig.org/research-info/horror-stories/" target="_blank" rel="noopener">EuSpRIG</a>).</li>
+    </ul>
+    <p>Polskie przykłady też są, choć dotyczą raczej ręcznego zbierania danych niż samego Excela. NIK opisała szpital w Kielcach, który w codziennych raportach o testach na COVID-19 podawał sumę wszystkich dotychczasowych badań zamiast badań z danego dnia (<a href="https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lka~p_20_062_202101260955111611651311~id1~01,typ,kj.pdf" target="_blank" rel="noopener">NIK, 2021</a>). W rejestrze szczepień błędne nazwy szczepionek pojawiły się w ponad 1,6 mln wpisów, bo system nie sprawdzał danych przy wprowadzaniu, a NIK zaleciła odejście od ręcznego raportowania jako źródła pomyłek (<a href="https://www.nik.gov.pl/aktualnosci/zasoby-informacyjne-epidemia-covid-19.html" target="_blank" rel="noopener">NIK, 2024</a>).</p>
+    <p>W firmie skala jest mniejsza, ale mechanizm ten sam: ręcznie przepisane dane i brak sprawdzania przy wpisywaniu.</p>
+
+    
+<h2>6 sygnałów, że Excel przestaje wystarczać</h2>
 
     <h3>1. Krąży kilka wersji tego samego pliku</h3>
     <p>„Zestawienie_final”, „Zestawienie_final_2”, „Zestawienie_poprawione_Ania”. Plik wysłany mailem żyje własnym życiem i nikt nie ma pewności, która wersja jest aktualna. Zanim ktoś podejmie decyzję, musi najpierw ustalić, z którego pliku są dane.</p>
@@ -94,8 +106,29 @@
     </ul>
     <p>Główna różnica leży w sposobie pracy. Arkusz głównie przechowuje dane. Program może też prowadzić użytkownika przez kolejne etapy sprawy, przypominać o zadaniach i pokazywać, co wymaga działania.</p>
 
-    <h2>Czy własny program zawsze się opłaca?</h2>
+    <h2>Excel i program obok siebie</h2>
+    <p>Porównanie punkt po punkcie. W kilku wierszach Excel wygrywa i to normalne.</p>
+    <div class="tbl-wrap">
+    <table class="tbl">
+      <caption>Excel czy własny program: co jest mocniejsze</caption>
+      <thead><tr><th scope="col">Potrzeba</th><th scope="col">Excel</th><th scope="col">Własny program</th></tr></thead>
+      <tbody>
+        <tr><td>Szybki start</td><td class="mid" data-l="Excel">Gotowy od ręki, każdy go zna.</td><td data-l="Własny program">Trzeba go zaprojektować i wdrożyć.</td></tr>
+        <tr><td>Koszt na początku</td><td class="mid" data-l="Excel">Zwykle już opłacony w pakiecie biurowym.</td><td data-l="Własny program">Koszt stworzenia, potem utrzymania.</td></tr>
+        <tr><td>Obliczenia i jednorazowe analizy</td><td class="mid" data-l="Excel">Bardzo dobry.</td><td data-l="Własny program">Niepotrzebny.</td></tr>
+        <tr><td>Kilka osób na tych samych danych</td><td class="mid" data-l="Excel">Możliwe, ale łatwo o wersje i nadpisania.</td><td data-l="Własny program">Jedna baza, każdy widzi aktualny stan.</td></tr>
+        <tr><td>Kto co widzi i może zmieniać</td><td class="mid" data-l="Excel">Ochrona arkuszy, mało precyzyjna.</td><td data-l="Własny program">Uprawnienia do poszczególnych danych i czynności.</td></tr>
+        <tr><td>Sprawdzanie danych przy wpisywaniu</td><td class="mid" data-l="Excel">Da się ustawić, ale łatwo obejść.</td><td data-l="Własny program">Program nie przyjmie niepełnych albo błędnych danych.</td></tr>
+        <tr><td>Przypomnienia o terminach</td><td class="mid" data-l="Excel">Ktoś musi otworzyć plik.</td><td data-l="Własny program">Program sam powiadamia właściwą osobę.</td></tr>
+        <tr><td>Historia zmian</td><td class="mid" data-l="Excel">Historia wersji pliku, jeśli jest w chmurze.</td><td data-l="Własny program">Kto, co i kiedy zmienił, przy każdym wpisie.</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    
+<h2>Czy własny program zawsze się opłaca?</h2>
     <p>Nie. Jeśli z arkusza korzystają dwie osoby, dane zmieniają się rzadko, a pomyłka nie ma poważnych skutków, Excel w zupełności wystarczy. Czasem lepiej po prostu uporządkować plik, przygotować lepszy szablon albo wykorzystać narzędzia, które firma już ma. Własny program nie ma sensu także wtedy, gdy gotowe narzędzie z rynku robi dokładnie to, czego potrzebujesz, i nie wymaga przestawiania całej firmy pod swoje zasady.</p>
+    <p>Dla porównania: w 2025 roku z systemu do zarządzania firmą (ERP) korzystało 32% polskich firm zatrudniających od 10 do 49 osób, wobec 41% średnio w Unii (<a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260520-1" target="_blank" rel="noopener">Eurostat</a>). W małych firmach w Polsce arkusz wciąż często zastępuje system.</p>
     <p>Program na zamówienie ma sens wtedy, gdy:</p>
     <ul>
       <li>z danych korzysta kilka osób albo kilka działów,</li>
@@ -124,7 +157,21 @@
     </ol>
     <p>Każdy etap planujemy tak, żeby przydawał się od razu po wdrożeniu. O kolejnych decydujesz, kiedy pojawi się potrzeba.</p>
 
-    <section class="cta-box">
+    <h2>Źródła</h2>
+    <ul class="sources">
+      <li>Raymond R. Panko: <a href="https://panko.com/ssr/Audits.html" target="_blank" rel="noopener">Audits of Operational Spreadsheets</a></li>
+      <li>EuSpRIG: <a href="https://eusprig.org/research-info/horror-stories/" target="_blank" rel="noopener">Spreadsheet Horror Stories</a></li>
+      <li>Public Health England: <a href="https://www.gov.uk/government/news/phe-statement-on-delayed-reporting-of-covid-19-cases" target="_blank" rel="noopener">PHE statement on delayed reporting of COVID-19 cases</a> (4 października 2020 r.)</li>
+      <li>The Conversation: <a href="https://theconversation.com/why-you-should-never-use-excel-to-count-coronavirus-cases-147681" target="_blank" rel="noopener">Why you should never use Excel to count coronavirus cases</a> (7 października 2020 r.)</li>
+      <li>Senat USA: <a href="https://www.govinfo.gov/content/pkg/CHRG-113shrg80222/html/CHRG-113shrg80222.htm" target="_blank" rel="noopener">JPMorgan Chase Whale Trades: A Case History of Derivatives Risks and Abuses</a> (15 marca 2013 r.)</li>
+      <li>NIK: <a href="https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lka~p_20_062_202101260955111611651311~id1~01,typ,kj.pdf" target="_blank" rel="noopener">wystąpienie pokontrolne do Głównego Inspektora Sanitarnego</a> (2021 r.)</li>
+      <li>NIK: <a href="https://www.nik.gov.pl/aktualnosci/zasoby-informacyjne-epidemia-covid-19.html" target="_blank" rel="noopener">Wiarygodność informacji w czasie epidemii COVID-19 pod znakiem zapytania</a> (8 lipca 2024 r.)</li>
+      <li>Eurostat: <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260520-1" target="_blank" rel="noopener">komunikat o wykorzystaniu systemów ERP w przedsiębiorstwach</a> (20 maja 2026 r.)</li>
+      <li>Microsoft: <a href="https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3" target="_blank" rel="noopener">Excel specifications and limits</a></li>
+    </ul>
+
+    
+<section class="cta-box">
       <h2>Czy Twój arkusz przestaje wystarczać?</h2>
       <p>Napisz kilka zdań: czego dotyczy plik, ile osób z niego korzysta i co sprawia najwięcej kłopotu. Powiem, czy i jak program może pomóc i od czego warto zacząć.</p>
       <a class="btn btn-red" href="../#kontakt">Porozmawiajmy</a>
