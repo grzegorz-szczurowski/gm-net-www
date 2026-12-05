@@ -48,40 +48,40 @@
     <div class="crumbs"><a href="../">Strona główna</a> › <a href="./">Artykuły</a></div>
     <div class="eyebrow">Bezpieczeństwo IT</div>
     <h1>Ransomware w firmie. Jak się przygotować i co zrobić po ataku?</h1>
-    <p class="lead">Ransomware to atak, w którym przestępcy blokują dostęp do firmowych danych, a coraz częściej także je wykradają, i żądają zapłaty. Pokazuję, jak taki atak przebiega, co może kosztować firmę i co możesz zrobić już teraz, zanim będzie potrzebny plan awaryjny.</p>
+    <p class="lead">Wystarczy jedno przejęte konto, żeby firma straciła dostęp do dokumentów, poczty i programu, w którym pracuje. Ransomware to atak, w którym przestępcy szyfrują firmowe dane, często także je wykradają, i żądają okupu. Poniżej opisuję, jak się do tego przygotować i co robić, kiedy do ataku już dojdzie.</p>
     <p class="meta">Grzegorz Szczurowski · 5 grudnia 2026 r. · ok. 8 minut czytania</p>
 
     <h2>Dlaczego to dotyczy także małych firm</h2>
-    <p>Łatwo uznać, że przestępcy celują w banki i korporacje. Dane pokazują coś innego:</p>
+    <p>Łatwo uznać, że przestępcy celują w banki i korporacje. Dane mówią co innego:</p>
     <ul>
       <li>W 2025 roku CERT Polska odnotował <b>179 incydentów ransomware</b>, czyli średnio jeden co dwa dni (<a href="https://www.nask.pl/aktualnosci/prawie-2-tys-zgloszen-kazdego-dnia-raport-cert-polska-za-2025-rok" target="_blank" rel="noopener">NASK, raport CERT Polska za 2025 r.</a>). To tylko zgłoszone przypadki.</li>
-      <li>Według raportu Verizon DBIR 2025 ransomware był elementem <b>88% naruszeń bezpieczeństwa w małych i średnich firmach</b>, wobec 39% w dużych (<a href="https://www.verizon.com/business/resources/infographics/2025-dbir-smb-snapshot.pdf" target="_blank" rel="noopener">Verizon, DBIR 2025 SMB Snapshot</a>).</li>
+      <li>Według raportu Verizon DBIR 2025 ransomware był elementem <b>88% analizowanych naruszeń bezpieczeństwa w małych i średnich firmach</b>, wobec 39% w dużych (<a href="https://www.verizon.com/business/resources/infographics/2025-dbir-smb-snapshot.pdf" target="_blank" rel="noopener">Verizon, DBIR 2025 SMB Snapshot</a>). To udział wśród analizowanych naruszeń, a nie odsetek firm, które zostały zaatakowane.</li>
     </ul>
-    <p>Mała firma rzadko jest wybranym celem. Częściej jest przypadkową ofiarą: przestępcy masowo szukają słabo zabezpieczonych kont i urządzeń, a potem sprawdzają, do kogo należą.</p>
+    <p>Przestępca nie musi wybrać akurat Twojej firmy. Ataki najczęściej zaczynają się od przejętych kont i niezaktualizowanych urządzeń (więcej o tym niżej). Takie słabe punkty ma wiele firm, niezależnie od wielkości.</p>
 
     <h2>Jak przebiega atak</h2>
-    <p>Zaszyfrowane pliki i komunikat z żądaniem okupu to zwykle ostatni etap. Wcześniej przestępca musi dostać się do firmy, rozpoznać sieć, znaleźć serwery i kopie zapasowe, a często także wynieść dane, którymi potem szantażuje. Każdy z tych etapów to okazja, żeby atak zatrzymać.</p>
-    <figure class="diagram"><a href="../assets/grafiki/ransomware-przebieg-ataku.svg" target="_blank" rel="noopener" title="Otwórz schemat w pełnym rozmiarze"><img src="../assets/grafiki/ransomware-przebieg-ataku.svg" width="640" height="318" loading="lazy" alt="Schemat: przebieg ataku w czterech etapach (wejście do firmy, rozpoznanie sieci, kradzież i szyfrowanie danych, żądanie okupu) i zabezpieczenia, które mogą go zatrzymać na każdym etapie: logowanie dwuskładnikowe, ograniczone uprawnienia, kopia, której atak nie zmieni, odtworzenie bez okupu."></a><figcaption>Skuteczna ochrona to kilka warstw, a nie jeden program antywirusowy.</figcaption></figure>
+    <p>Zaszyfrowane pliki i komunikat z żądaniem okupu to zwykle ostatni etap. Wcześniej przestępca na ogół przejmuje dostęp do firmy, rozpoznaje sieć, szuka serwerów i kopii zapasowych, a często także wykrada dane, którymi potem szantażuje. Nie każdy atak przechodzi wszystkie etapy, ale na każdym z nich jest szansa, żeby go zatrzymać.</p>
+    <figure class="diagram"><a href="../assets/grafiki/ransomware-przebieg-ataku.svg" target="_blank" rel="noopener" title="Otwórz schemat w pełnym rozmiarze"><img src="../assets/grafiki/ransomware-przebieg-ataku.svg" width="640" height="318" loading="lazy" alt="Schemat: przebieg ataku w czterech etapach (wejście do firmy, rozpoznanie sieci, kradzież i szyfrowanie danych, żądanie okupu) i zabezpieczenia, które mogą go zatrzymać na każdym etapie: logowanie dwuskładnikowe, ograniczone uprawnienia, kopia, której atak nie zmieni, odtworzenie bez okupu."></a><figcaption>Ochrona to kilka warstw zabezpieczeń. Sam antywirus nie wystarczy.</figcaption></figure>
 
     <h2>Którędy przestępcy wchodzą do firmy</h2>
-    <p>Przy okazji raportu za 2025 r. szef CERT Polska wskazał trzy główne drogi wejścia (<a href="https://cyberdefence24.pl/cyberbezpieczenstwo/cert-polska-podsumowuje-rekordowy-2025-rok-co-pokazuje-raport" target="_blank" rel="noopener">CyberDefence24</a>):</p>
+    <p>Omawiając raport za 2025 r., przedstawiciele CERT Polska wskazali trzy główne drogi wejścia (<a href="https://cyberdefence24.pl/cyberbezpieczenstwo/cert-polska-podsumowuje-rekordowy-2025-rok-co-pokazuje-raport" target="_blank" rel="noopener">CyberDefence24</a>):</p>
     <ul>
       <li><b>wykradzione dane logowania do VPN</b>, czyli do zdalnego dostępu do firmowej sieci,</li>
       <li><b>pulpit zdalny (RDP) wystawiony bezpośrednio do internetu</b>,</li>
       <li><b>luki w urządzeniach dostępnych z internetu</b>, np. w routerach, zaporach i serwerach, które nie są aktualizowane.</li>
     </ul>
-    <p>Podobnie wygląda to w badaniu Sophos State of Ransomware 2026, obejmującym 2158 firm zatrudniających od 100 do 5000 osób: <b>79% ataków zaczęło się od przejętego konta</b>, a najczęstszą przyczyną były złośliwe e-maile (26%) i phishing (24%) (<a href="https://www.sophos.com/en-us/press/press-releases/2026/07/79-percent-ransomware-attacks-originate-from-compromised-identities" target="_blank" rel="noopener">Sophos, 2026</a>).</p>
-    <p>Wniosek jest prosty: większość ataków nie zaczyna się od wyrafinowanej techniki, tylko od hasła, które ktoś przechwycił, albo od urządzenia, którego nikt nie aktualizował.</p>
+    <p>Podobnie wygląda to w badaniu Sophos State of Ransomware 2026, w którym wzięło udział 2158 organizacji zatrudniających od 100 do 5000 osób, zaatakowanych w ostatnim roku: <b>79% ataków zaczęło się od przejęcia konta lub danych logowania</b>, a wśród przyczyn najczęściej wskazywano złośliwe e-maile (26%) i phishing (24%) (<a href="https://www.sophos.com/en-us/press/press-releases/2026/07/79-percent-ransomware-attacks-originate-from-compromised-identities" target="_blank" rel="noopener">Sophos, 2026</a>).</p>
+    <p>Większość ataków zaczyna się więc od hasła, które ktoś przechwycił, albo od urządzenia, którego nikt nie aktualizował. Nie od wyrafinowanej techniki.</p>
 
     <h2>Polskie przykłady z ostatnich miesięcy</h2>
-    <p>To nie są odległe historie. Kilka przypadków, które firmy same potwierdziły w komunikatach:</p>
+    <p>Kilka przypadków z Polski, które firmy same potwierdziły w komunikatach:</p>
     <ul>
       <li><b>SMYK</b> (marzec 2025): zaszyfrowana część systemów, wyłączone niektóre usługi, m.in. odbiór zamówień w sklepie i program lojalnościowy (<a href="https://sekurak.pl/fala-atakow-hakerskich-na-polskie-firmy-i-instytucje-smyk-wydal-oswiadczenie/" target="_blank" rel="noopener">Sekurak</a>).</li>
-      <li><b>Marma Polskie Folie</b> (sierpień 2025): producent folii i opakowań. Zaszyfrowane systemy, czasowa utrata dostępu do danych pracowników; firma zgłosiła sprawę do UODO, CERT Polska i na Policję (<a href="https://cyberdefence24.pl/cyberbezpieczenstwo/duzy-polski-producent-folii-i-opakowan-ofiara-ransomware" target="_blank" rel="noopener">CyberDefence24</a>).</li>
-      <li><b>Hart sp. z o.o. i Grupa Systherm</b> (przełom 2025 i 2026): firmy produkcyjne. Obie przywróciły zaszyfrowane systemy z kopii zapasowych, ale przestępcy i tak opublikowali część wykradzionych danych (<a href="https://cyberdefence24.pl/cyberbezpieczenstwo/trzy-polskie-firmy-ofiarami-atakow-ransomware" target="_blank" rel="noopener">CyberDefence24</a>).</li>
-      <li><b>Melle sp. z o.o., właściciel marki K2</b> (marzec 2026): zaszyfrowane pliki na serwerach. Wśród danych, których mógł dotyczyć incydent, firma wymieniła m.in. PESEL, numery kont i dane o wynagrodzeniach (<a href="https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-polska-marke-zhakowano-k2" target="_blank" rel="noopener">CyberDefence24</a>).</li>
+      <li><b>Marma Polskie Folie</b> (sierpień 2025): producent folii i opakowań. Firma poinformowała o zaszyfrowaniu systemów i czasowej utracie dostępu do części danych osobowych pracowników; zgłosiła incydent do UODO, CERT Polska i na Policję (<a href="https://cyberdefence24.pl/cyberbezpieczenstwo/duzy-polski-producent-folii-i-opakowan-ofiara-ransomware" target="_blank" rel="noopener">CyberDefence24</a>).</li>
+      <li><b>Hart sp. z o.o. i Grupa Systherm</b> (przełom 2025 i 2026): firmy produkcyjne. Według ich komunikatów obie odtworzyły zaszyfrowane dane z kopii zapasowych. Systherm potwierdził jednak wyciek części plików, a grupa przestępcza zapowiedziała publikację danych obu firm (<a href="https://cyberdefence24.pl/cyberbezpieczenstwo/trzy-polskie-firmy-ofiarami-atakow-ransomware" target="_blank" rel="noopener">CyberDefence24</a>).</li>
+      <li><b>Melle sp. z o.o., właściciel marki K2</b> (marzec 2026): firma poinformowała o zaszyfrowaniu plików na serwerach. Do czasu komunikatu nie stwierdziła kradzieży plików, ale nie mogła jej wykluczyć; wśród danych, których mogło dotyczyć naruszenie, wymieniła m.in. PESEL, numery kont i dane o wynagrodzeniach (<a href="https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-polska-marke-zhakowano-k2" target="_blank" rel="noopener">CyberDefence24</a>).</li>
     </ul>
-    <p>Przykład Hart i Systherm dobrze pokazuje dwie rzeczy naraz. Sprawdzona kopia zapasowa pozwala wrócić do pracy bez płacenia przestępcom. Nie chroni jednak przed wyciekiem, jeśli dane zostały wyniesione wcześniej.</p>
+    <p>Na przykładzie Hart i Systherm dobrze widać, co daje kopia zapasowa, a czego nie. Sprawdzona kopia pozwala wrócić do pracy bez płacenia przestępcom. Przed wyciekiem nie chroni, jeśli dane wyniesiono wcześniej.</p>
 
     <h2>Co firma może stracić</h2>
     <ul>
@@ -90,23 +90,24 @@
       <li><b>Poufność:</b> wykradzione dane mogą zostać opublikowane, a to oznacza obowiązki wobec klientów, pracowników i UODO.</li>
       <li><b>Pieniądze i czas:</b> odtworzenie systemów, przestój, praca specjalistów, obsługa zgłoszeń.</li>
     </ul>
-    <p>Dla skali: w badaniu Sophos 2026 przestępcom udało się zaszyfrować dane u 56% zaatakowanych firm, a u 16% dane zostały zarówno zaszyfrowane, jak i wykradzione. Średni koszt powrotu do działania, bez okupu, wyniósł 1,7 mln dolarów, a w ciągu tygodnia do pracy wróciło 55% firm. To dane dla firm większych niż typowa mała firma, ale proporcje pokazują, że przestój liczy się raczej w dniach niż w godzinach.</p>
+    <p>Dla skali: w badaniu Sophos 2026 przestępcom udało się zaszyfrować dane u 56% zaatakowanych firm, a u 16% dane zostały i zaszyfrowane, i wykradzione. Średni koszt powrotu do działania, bez okupu, wyniósł 1,7 mln dolarów, a w ciągu tygodnia do pracy wróciło 55% firm. To wyniki dla organizacji zatrudniających od 100 do 5000 osób, więc kosztów nie da się wprost przenieść na małą firmę. Pokazują jednak, że nawet przy sprawnym odtwarzaniu powrót do pracy może zająć kilka dni.</p>
 
     <h2>Jak przygotować firmę</h2>
-    <p>Nie trzeba od razu wdrażać rozwiązań dla korporacji. Najwięcej dają podstawy, uporządkowane w czterech obszarach.</p>
+    <p>Nie potrzebujesz od razu narzędzi dla korporacji. Najwięcej dają podstawy. Dzielę je na cztery obszary.</p>
 
     <h3>1. Zabezpiecz dostęp z zewnątrz</h3>
     <ul>
       <li>Włącz logowanie dwuskładnikowe do poczty, VPN i wszystkich usług dostępnych z internetu.</li>
-      <li>Nie wystawiaj pulpitu zdalnego (RDP) bezpośrednio do internetu; dostęp zdalny tylko przez zabezpieczony VPN.</li>
+      <li>Nie udostępniaj pulpitu zdalnego (RDP) bezpośrednio w internecie. Do pracy zdalnej używaj np. VPN z logowaniem dwuskładnikowym i dostępem tylko do potrzebnych zasobów.</li>
       <li>Aktualizuj router, zaporę, serwer NAS i inne urządzenia widoczne z internetu, nie tylko komputery.</li>
     </ul>
 
     <h3>2. Zadbaj o kopie zapasowe</h3>
     <ul>
       <li>Kopiuj wszystkie ważne dane: serwer, komputery, pocztę i bazy programów.</li>
-      <li>Trzymaj co najmniej jedną kopię poza firmą i jedną, której atak nie może zmienić ani usunąć, np. odłączoną albo z blokadą zmian.</li>
-      <li>Regularnie sprawdzaj, czy z kopii da się odtworzyć dane. W badaniu Sophos 2025 tylko 54% firm odzyskało dane z kopii zapasowych (<a href="https://www.sophos.com/en-us/press/press-releases/2025/06/nearly-half-companies-opt-pay-ransom-sophos-report-finds" target="_blank" rel="noopener">Sophos, 2025</a>). Jak to sprawdzić, opisuję w artykule <a href="kopie-zapasowe-w-malej-firmie.html">Kopie zapasowe w małej firmie</a>.</li>
+      <li>Trzymaj kopie w kilku niezależnych miejscach: co najmniej jedną poza firmą i jedną odłączoną od sieci albo zabezpieczoną przed zmianą i usunięciem. Kopia poza firmą nie pomoże, jeśli przestępca przejmie dostęp do jej konta.</li>
+      <li>Synchronizacja plików z chmurą (np. OneDrive, Dysk Google) to nie kopia zapasowa: zaszyfrowane pliki zsynchronizują się tak samo jak zwykłe.</li>
+      <li>Regularnie sprawdzaj, czy z kopii da się odtworzyć dane. W badaniu Sophos 2025 tylko 54% firm, których dane zostały zaszyfrowane, odtworzyło je z kopii zapasowych (<a href="https://www.sophos.com/en-us/press/press-releases/2025/06/nearly-half-companies-opt-pay-ransom-sophos-report-finds" target="_blank" rel="noopener">Sophos, 2025</a>). Jak to sprawdzić, opisuję w artykule <a href="kopie-zapasowe-w-malej-firmie.html">Kopie zapasowe w małej firmie</a>.</li>
     </ul>
 
     <h3>3. Uporządkuj konta i uprawnienia</h3>
@@ -119,38 +120,38 @@
     <h3>4. Przygotuj prosty plan na wypadek ataku</h3>
     <ul>
       <li>Ustal, kto podejmuje decyzje i do kogo dzwonić: osoba od IT, serwis, ewentualnie prawnik.</li>
-      <li>Wypisz najważniejsze systemy i kolejność ich przywracania.</li>
+      <li>Wypisz systemy, bez których firma nie pracuje, i ustal kolejność ich przywracania.</li>
       <li>Zapisz numery telefonów i plan na papierze. W czasie ataku komputery i poczta mogą być niedostępne.</li>
     </ul>
 
     <h2>Co zrobić po wykryciu ataku</h2>
-    <p>Pierwsze godziny decydują o tym, ile danych da się uratować. Poniższą tabelę warto wydrukować i trzymać razem z planem awaryjnym.</p>
+    <p>Pierwsze godziny decydują o tym, ile danych da się uratować. Wydrukuj tę tabelę i trzymaj ją razem z planem awaryjnym.</p>
 
     <div class="tbl-wrap">
     <table class="tbl">
       <caption>Pierwsze działania po wykryciu ransomware</caption>
       <thead><tr><th scope="col">Kiedy</th><th scope="col">Co zrobić</th><th scope="col">Kto</th></tr></thead>
       <tbody>
-        <tr><td>Od razu</td><td>Odłącz podejrzane komputery od sieci (kabel, Wi-Fi). Nie wyłączaj ich i nie kasuj plików ani komunikatu z żądaniem.</td><td>Osoba, która zauważyła problem</td></tr>
+        <tr><td>Od razu</td><td>Odłącz podejrzane komputery od sieci (kabel, Wi-Fi). Nie wyłączaj ich, chyba że zaleci to osoba od IT. Nie kasuj plików ani komunikatu z żądaniem.</td><td>Osoba, która zauważyła problem</td></tr>
         <tr><td>Od razu</td><td>Zadzwoń do osoby odpowiedzialnej za IT i do właściciela lub kierownika.</td><td>Osoba, która zauważyła problem</td></tr>
         <tr><td>Od razu</td><td>Nie podłączaj dysków z kopiami zapasowymi do żadnego komputera w firmie.</td><td>Wszyscy</td></tr>
         <tr><td>W pierwszych godzinach</td><td>Ustal, które komputery, serwery i dane są objęte atakiem. Zapisz godziny, zrób zdjęcia ekranów.</td><td>IT</td></tr>
         <tr><td>W pierwszych godzinach</td><td>Zdecyduj, jak firma pracuje dalej (telefon, papier, które usługi wstrzymać) i co przekazać pracownikom.</td><td>Właściciel lub kierownictwo</td></tr>
-        <tr><td>Do 72 godzin</td><td>Jeśli mogło dojść do naruszenia danych osobowych: zgłoszenie do <a href="https://uodo.gov.pl/" target="_blank" rel="noopener">UODO</a> (art. 33 RODO).</td><td>Właściciel, z pomocą IT</td></tr>
-        <tr><td>Jak najszybciej</td><td>Zgłoszenie incydentu do <a href="https://incydent.cert.pl/" target="_blank" rel="noopener">CERT Polska</a> i zawiadomienie Policji.</td><td>Właściciel lub IT</td></tr>
-        <tr><td>Przed odtworzeniem</td><td>Sprawdź, czy kopie są czyste i czy usunięto przyczynę ataku (przejęte konto, luka).</td><td>IT</td></tr>
-        <tr><td>Odtworzenie</td><td>Przywróć systemy w ustalonej kolejności i zmień hasła do wszystkich kont.</td><td>IT, z decyzjami kierownictwa</td></tr>
+        <tr><td>Do 72 godzin</td><td>Oceń, czy doszło do naruszenia ochrony danych osobowych. Jeśli może ono powodować ryzyko dla osób, zgłoś je do <a href="https://uodo.gov.pl/" target="_blank" rel="noopener">UODO</a> bez zbędnej zwłoki, nie później niż 72 godziny od stwierdzenia naruszenia (art. 33 RODO). Przy wysokim ryzyku zawiadom też osoby, których dane dotyczą (art. 34 RODO). Każde naruszenie zapisz w wewnętrznym rejestrze, nawet jeśli nie wymaga zgłoszenia.</td><td>Właściciel jako administrator danych, z pomocą IT</td></tr>
+        <tr><td>Jak najszybciej</td><td>Zgłoś incydent do <a href="https://incydent.cert.pl/" target="_blank" rel="noopener">CERT Polska</a> i zawiadom Policję.</td><td>Właściciel lub IT</td></tr>
+        <tr><td>Przed odtworzeniem</td><td>Usuń przyczynę ataku (przejęte konto, luka). Z bezpiecznego komputera zmień hasła, zwłaszcza administratorów, i wyloguj wszystkie aktywne sesje. Sprawdź, czy kopie są czyste.</td><td>IT</td></tr>
+        <tr><td>Odtworzenie</td><td>Przywróć systemy z czystych kopii w ustalonej kolejności i sprawdź, czy działają poprawnie.</td><td>IT, z decyzjami kierownictwa</td></tr>
       </tbody>
     </table>
     </div>
 
-    <p>Nie próbuj samodzielnie „czyścić” komputerów ani przywracać serwerów z kopii przed oceną sytuacji. Jeśli przyczyna ataku nie zostanie usunięta, przestępca może zaszyfrować odtworzone dane ponownie.</p>
+    <p>Nie próbuj samodzielnie „czyścić” komputerów ani przywracać serwerów z kopii przed oceną sytuacji. Jeśli nie usuniesz przyczyny ataku, przestępca może zaszyfrować odtworzone dane jeszcze raz.</p>
 
     <h2>Czy płacić okup?</h2>
     <p>W badaniu Sophos 2026 okup zapłaciło 48% firm, których dane zostały zaszyfrowane. Zapłata nie daje jednak gwarancji, że dane da się odszyfrować w całości ani że wykradzione informacje nie zostaną opublikowane lub sprzedane. Finansuje też kolejne ataki.</p>
-    <p>Najlepszą odpowiedzią na to pytanie jest sytuacja, w której nie trzeba go zadawać: działające kopie zapasowe, sprawdzony plan odtworzenia i dane, które przestępcom trudno wynieść. Tak jak w przypadku firm Hart i Systherm, które wróciły do pracy z kopii zapasowych.</p>
+    <p>Najlepiej w ogóle nie stanąć przed tym wyborem. Do tego potrzebne są działające kopie zapasowe, sprawdzony plan odtworzenia i dane, które przestępcom trudno wynieść. Tak było w przypadku firm Hart i Systherm, które odtworzyły dane z kopii zapasowych.</p>
 
-    <div class="box"><b>Sprawdź swoją firmę w pięciu pytaniach.</b> Czy poczta i dostęp zdalny mają logowanie dwuskładnikowe? Czy pulpit zdalny jest niedostępny z internetu? Czy masz kopię, której atak nie może zmienić, i kiedy ostatnio z niej odtwarzano dane? Czy konta byłych pracowników są wyłączone? Czy wiadomo, kto podejmuje decyzje w razie ataku i gdzie są zapisane telefony? Jeśli przy którymś pytaniu odpowiedź brzmi „nie wiem”, od tego warto zacząć.</div>
+    <div class="box"><b>Sprawdź swoją firmę w pięciu pytaniach.</b> Czy poczta i dostęp zdalny mają logowanie dwuskładnikowe? Czy pulpit zdalny jest niedostępny z internetu? Czy masz kopię, której atak nie może zmienić, i kiedy ostatnio z niej odtwarzano dane? Czy konta byłych pracowników są wyłączone? Czy wiadomo, kto podejmuje decyzje w razie ataku i gdzie są zapisane telefony? Jeśli przy którymś pytaniu odpowiedź brzmi „nie wiem”, od tego zacznij.</div>
 
     <h2>Źródła</h2>
     <ul class="sources">
@@ -167,7 +168,7 @@
 
     <section class="cta-box">
       <h2>Chcesz wiedzieć, jak Twoja firma zniosłaby taki atak?</h2>
-      <p>Zacznij od bezpłatnej <a href="../samoocena-it/">samooceny IT online</a> (ok. 5–7 minut). Jeśli wolisz konkretną ocenę, <a href="../bezpieczenstwo-it/#przeglad-it">Przegląd IT</a> obejmuje kopie zapasowe, konta, dostęp zdalny i plan działań w razie awarii.</p>
+      <p>Nie musisz sam sprawdzać każdego ustawienia. Wystarczy wiedzieć, czy firma ma sprawne kopie zapasowe, bezpieczny dostęp do systemów i plan na wypadek ataku. Zacznij od bezpłatnej <a href="../samoocena-it/">samooceny IT online</a> (ok. 5–7 minut). Jeśli chcesz dokładnej oceny, <a href="../bezpieczenstwo-it/#przeglad-it">Przegląd IT</a> kończy się raportem z planem działań. A jeśli masz już konkretny problem, porozmawiajmy.</p>
       <a class="btn btn-red" href="../#kontakt">Porozmawiajmy</a>
     </section>
   </article>
