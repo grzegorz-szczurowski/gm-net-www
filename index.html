@@ -34,7 +34,7 @@
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" href="assets/gm-net-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/gm-net-favicon-180.png">
-<link rel="stylesheet" href="assets/gm-net.css?v=16">
+<link rel="stylesheet" href="assets/gm-net.css?v=17">
 </head>
 <body>
 
@@ -43,7 +43,6 @@
     <a href="./"><img src="assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg class="i-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="i-close" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="menu-txt">Menu</span></button>
     <nav id="menu" aria-label="Menu główne">
-      <a href="./" aria-current="page" style="color:var(--navy);font-weight:700">Start</a>
       <a href="programy-na-zamowienie/">Programy</a>
       <a href="infrastruktura-it/">Infrastruktura IT</a>
       <a href="bezpieczenstwo-it/">Bezpieczeństwo IT</a>
@@ -59,7 +58,7 @@
 <div class="hero">
   <div class="wrap">
     <div>
-      <div class="eyebrow">Programy · Infrastruktura · Bezpieczeństwo IT</div>
+      <div class="eyebrow eb-wide">Programy · Infrastruktura · Bezpieczeństwo IT</div>
       <h1>Programy dopasowane do pracy Twojej firmy</h1>
       <p>Tworzę programy na zamówienie dla małych i średnich firm oraz organizacji. Zajmuję się także infrastrukturą i bezpieczeństwem IT.</p>
       <div class="cta">
@@ -78,10 +77,10 @@
 <section id="oferta">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Programy na zamówienie, infrastruktura i bezpieczeństwo IT</h2>
+      <h2>Czym się zajmuję</h2>
       <p>Przede wszystkim tworzę programy na zamówienie. Dbam też o sieci, serwery i zabezpieczenia, żeby programy działały bez przerw, a dane były bezpieczne.</p>
     </div>
-    <div class="cards">
+    <div class="cards cards-home">
       <div class="card main">
         <svg class="ico" viewBox="0 0 100 100"><polyline points="37,24 13,50 37,76" fill="none" stroke="#002540" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="63,24 87,50 63,76" fill="none" stroke="#002540" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="50" r="8.5" fill="#BF0000"/></svg>
         <h3>Programy na zamówienie</h3>
@@ -103,7 +102,7 @@
           <li>serwer plików z porządkiem w uprawnieniach</li>
           <li>porządek w firmowym sprzęcie</li>
         </ul>
-        <p class="more" style="margin:14px 0 0;font-size:15px"><a href="infrastruktura-it/" style="font-weight:700;color:var(--navy)">Więcej →</a></p>
+        <p class="links"><a href="infrastruktura-it/">Więcej →</a></p>
       </div>
       <div class="card">
         <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linejoin="round"><path d="M24 5 40 11v12c0 10-7 17-16 20C15 40 8 33 8 23V11z"/><path d="m17 24 5 5 9-10" stroke="#BF0000" stroke-linecap="round"/></svg>
@@ -112,16 +111,14 @@
         <ul>
           <li>kopie zapasowe z weryfikacją odtworzenia</li>
           <li>ochrona przed oszustwami, np. fałszywymi fakturami</li>
-          <li>zabezpieczenia, gdy wymaga ich kontrahent</li>
           <li>przegląd IT z raportem i planem działań</li>
-          <li><a href="samoocena-it/" style="font-weight:700;color:var(--navy)">bezpłatna samoocena IT online</a></li>
         </ul>
-        <p class="more" style="margin:14px 0 0;font-size:15px"><a href="bezpieczenstwo-it/" style="font-weight:700;color:var(--navy)">Więcej →</a></p>
+        <p class="links"><a class="btn btn-line" href="samoocena-it/" data-goatcounter-click="oferta-samoocena" data-goatcounter-title="Samoocena IT (karta Bezpieczeństwo)">Bezpłatna samoocena IT</a> <a href="bezpieczenstwo-it/">Więcej →</a></p>
       </div>
     </div>
     <div class="strip">
       <p><b>Potrzebujesz kogoś, kto będzie regularnie dbał o firmowe IT?</b> Na umowę zlecenie mogę zapewnić planową opiekę nad wybranymi obszarami IT. Zakres, godziny dostępności i czas reakcji ustalamy w umowie.</p>
-      <a class="btn btn-red" href="infrastruktura-it/#opieka">Więcej o planowej opiece IT</a>
+      <a class="btn btn-line" href="infrastruktura-it/#opieka">Więcej o planowej opiece IT</a>
     </div>
   </div>
 </section>
@@ -129,7 +126,6 @@
 <section id="przyklady" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">Co mogę zbudować</div>
       <h2>Przykłady</h2>
       <p>Tak mogą wyglądać programy, które buduję. To przykłady zastosowań, a nie gotowe produkty ani lista klientów: każdy program dopasowuję do sposobu pracy konkretnej firmy albo organizacji.</p>
       <p class="ex-more">Nie wiesz, czy Excel nadal wystarcza do Twojej pracy? <a href="artykuly/excel-czy-wlasny-program.html">Kiedy Excel przestaje wystarczać →</a></p>
@@ -151,7 +147,6 @@
 <section id="jak-pracuje" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">Jak pracuję</div>
       <h2>Jak to wygląda w praktyce</h2>
     </div>
     <div class="steps">
@@ -169,10 +164,10 @@
       <div class="role" style="margin-bottom:18px">Grzegorz Szczurowski · twórca oprogramowania i konsultant IT</div>
       <p>Od ponad 20 lat pracuję w IT, a dziś przede wszystkim tworzę programy, które pomagają firmom uporządkować codzienną pracę i ograniczyć ręczne zadania. Znam IT od strony technicznej i od strony użytkowników, dlatego nie zaczynam od pisania kodu, tylko od zrozumienia problemu, który program ma rozwiązać.</p>
       <div class="facts facts-2" style="margin:24px 0">
-      <div class="fact red"><b>Praktyczne doświadczenie</b><span>15 lat dbałem o IT w firmach klientów i znam ich codzienne problemy</span></div>
-      <div class="fact"><b>Najpierw proces, potem program</b><span>rozmawiam z użytkownikami, zanim zaproponuję rozwiązanie</span></div>
-      <div class="fact"><b>Bez pośredników</b><span>rozmawiasz z osobą, która projektuje i tworzy program</span></div>
-      <div class="fact"><b>Odpowiedzialność za całość</b><span>od pierwszej rozmowy po wdrożenie, szkolenie i dalszy rozwój</span></div>
+      <div class="fact red"><b>Praktyczne doświadczenie</b><span>15 lat dbałem o IT w firmach klientów i znam ich codzienne problemy.</span></div>
+      <div class="fact"><b>Najpierw proces, potem program</b><span>Rozmawiam z użytkownikami, zanim zaproponuję rozwiązanie.</span></div>
+      <div class="fact"><b>Bez pośredników</b><span>Rozmawiasz z osobą, która projektuje i tworzy program.</span></div>
+      <div class="fact"><b>Odpowiedzialność za całość</b><span>Od pierwszej rozmowy po wdrożenie, szkolenie i dalszy rozwój.</span></div>
       </div>
       <p><a class="btn btn-li" href="o-mnie/">Więcej o mnie i moim doświadczeniu</a></p>
     </div>

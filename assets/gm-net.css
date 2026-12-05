@@ -395,3 +395,32 @@
     .hero .wrap:has(> .shot) { grid-template-columns: 1fr; gap: 40px; }
     .hero .shot { justify-self: stretch; max-width: 560px; }
   }
+
+  /* Poprawki UX 2026-12-05 (v17) */
+  .btn-line { border: 1.5px solid var(--navy); color: var(--navy); background: #fff; padding: 10.5px 20px; }
+  .btn-line:hover { background: var(--navy); color: #fff; }
+  .strip .btn-line { flex: none; }
+  .cards-home { grid-template-columns: 1fr 1fr; }
+  .cards-home .card.main { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; align-content: start; padding: 34px 36px; }
+  .cards-home .card.main > .ico, .cards-home .card.main > h3, .cards-home .card.main > p:not(.more) { grid-column: 1; }
+  .cards-home .card.main > ul { grid-column: 2; grid-row: 2 / 4; align-self: start; margin-top: 4px; }
+  .cards-home .card.main > .more { grid-column: 1 / -1; }
+  .cards-home .card:not(.main) { display: grid; grid-template-columns: 46px 1fr; column-gap: 20px; align-content: start; padding: 26px 28px; }
+  .cards-home .card:not(.main) .ico { grid-row: span 4; margin: 2px 0 0; }
+  .cards-home .card:not(.main) > :not(.ico) { grid-column: 2; }
+  .cards-home .card:not(.main) h3 { margin-bottom: 6px; }
+  .card .links { margin: 16px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; font-size: 15px; }
+  .card .links a:not(.btn) { font-weight: 700; color: var(--navy); }
+  .card .links .btn { font-size: 15px; }
+  .fact b { margin-bottom: 8px; }
+  .fact span { display: block; line-height: 1.5; }
+  @media (max-width: 900px) {
+    .cards-home { grid-template-columns: 1fr; }
+    .cards-home .card.main { display: block; padding: 30px 28px; }
+  }
+  @media (max-width: 600px) {
+    .hero .eyebrow.eb-wide { display: none; }
+    .cards-home .card:not(.main) { grid-template-columns: 1fr; }
+    .cards-home .card:not(.main) .ico { grid-row: auto; margin-bottom: 14px; }
+    .cards-home .card:not(.main) > :not(.ico) { grid-column: 1; }
+  }
