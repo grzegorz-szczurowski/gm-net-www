@@ -385,3 +385,13 @@
   footer a.foot-help:hover { border-color: #fff; background: rgba(255,255,255,.07); }
   footer a.foot-help svg { width: 18px; height: 18px; flex: none; }
   @media (max-width: 900px) { footer .wrap > img + span { margin-left: 0; } footer a.foot-help { width: 100%; justify-content: center; padding: 11px 14px; } }
+
+  /* Makieta ekranu programu w hero strony glownej (v16) */
+  .hero .wrap:has(> .shot) { grid-template-columns: 1.08fr 1fr; gap: 56px; }
+  .hero .shot { margin: 0; justify-self: end; width: 100%; max-width: 560px; }
+  .hero .shot img { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 30px 60px rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.08); }
+  .hero .shot figcaption { margin-top: 14px; font-size: 14px; color: #9fb3cb; text-align: center; }
+  @media (max-width: 900px) {
+    .hero .wrap:has(> .shot) { grid-template-columns: 1fr; gap: 40px; }
+    .hero .shot { justify-self: stretch; max-width: 560px; }
+  }
