@@ -69,6 +69,63 @@
   .q-bar { position: sticky; bottom: 0; z-index: 5; background: rgba(255,255,255,.97); border-top: 1px solid var(--line); padding: 14px 0; margin-top: 10px; }
   .q-bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
   .q-bar .count { color: var(--muted); font-size: 15px; }
+  /* kreator: jeden obszar na ekran (2026-12-05) */
+  .q-area { display: none; }
+  .q-area.on { display: block; animation: wizIn .2s ease-out; }
+  @keyframes wizIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .q-area > h2 { font-size: 26px; margin-bottom: 18px; }
+  .q { padding: 22px 24px; border-color: transparent; box-shadow: 0 1px 3px rgba(0,37,64,.06); }
+  .q p { font-size: 18px; line-height: 1.45; margin-bottom: 16px; }
+  .q .opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: 10px; }
+  .q .opts label { display: block; }
+  .q .opts span { display: flex; gap: 10px; width: 100%; min-height: 52px; border-radius: 10px; font-size: 16px; font-weight: 600; transition: background-color .15s, border-color .15s, color .15s; }
+  .q .opts span::before { content: ""; width: 18px; height: 18px; flex: none; border-radius: 50%; border: 2px solid #b6c1cd; background: #fff; box-sizing: border-box; }
+  .q .opts label:hover span { border-color: var(--navy); }
+  .q .opts input:checked + span::before { border: 5px solid #fff; background: var(--red); }
+  .wiz-top { position: relative; background: #fff; border-radius: 12px; padding: 20px 24px; margin-bottom: 22px; box-shadow: 0 1px 3px rgba(0,37,64,.06); scroll-margin-top: 90px; }
+  .wiz-line { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 15px; color: var(--muted); margin-bottom: 10px; }
+  .wiz-line b { color: var(--navy); font-family: var(--head); }
+  .wiz-track { height: 8px; background: #E4E9F0; border-radius: 4px; overflow: hidden; }
+  .wiz-fill { height: 100%; background: var(--red); border-radius: 4px; transition: width .25s ease; }
+  .wiz-steps { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+  .wiz-steps button { width: 100%; min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font: inherit; font-size: 13.5px; line-height: 1.2; color: var(--muted); text-align: left; cursor: pointer; }
+  .wiz-steps button i { font-style: normal; flex: none; width: 22px; height: 22px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; background: #E4E9F0; color: var(--navy); }
+  .wiz-steps button.done i { background: #2E7D4F; color: #fff; }
+  .wiz-steps button[aria-current="step"] { border-color: var(--navy); color: var(--navy); font-weight: 700; box-shadow: inset 0 -3px 0 var(--red); }
+  .wiz-steps button[aria-current="step"] i { background: var(--navy); color: #fff; }
+  .wiz-back { background: #fff; border: 1.5px solid var(--line); color: var(--navy); cursor: pointer; font-family: inherit; }
+  .wiz-back:hover { border-color: var(--navy); }
+  .wiz-back:disabled { opacity: .4; cursor: default; transform: none; }
+  .wiz-btn { border: 0; cursor: pointer; font-family: inherit; }
+  .wiz-btn[hidden] { display: none; }
+  .rep-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 26px; padding-bottom: 18px; border-bottom: 2px solid var(--navy); }
+  .rep-head h2 { font-size: clamp(28px, 3.4vw, 40px); margin: 0; }
+  .rep-meta { color: var(--muted); margin: 8px 0 0; font-size: 15px; }
+  .rep-print { background: #fff; border: 1.5px solid var(--navy); color: var(--navy); cursor: pointer; font-family: inherit; }
+  .rep-print:hover { background: var(--navy); color: #fff; }
+  .rep-h { font-size: 24px; margin: 30px 0 14px; }
+  @media (max-width: 900px) {
+    .wiz-steps { grid-template-columns: repeat(6, 1fr); }
+    .wiz-steps button { justify-content: center; padding: 6px 0; }
+    .wiz-steps button span { display: none; }
+  }
+  @media (max-width: 600px) {
+    .q .opts { grid-template-columns: 1fr 1fr; }
+    .q-bar .count { order: -1; flex-basis: 100%; text-align: center; font-size: 14px; }
+    .q-bar .wrap { gap: 10px; }
+    .q-bar .btn { flex: 1 1 0; text-align: center; }
+    .rep-print { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) { .q-area.on { animation: none; } .wiz-fill { transition: none; } }
+  .print-only { display: none; }
+  @media print {
+    .print-only { display: block !important; margin-top: 18px; padding-top: 10px; border-top: 1px solid #ccc; font-size: 10pt; color: #555; }
+    header, .hero, #jak-dziala, #pytania, .q-bar, .contact, footer, .q-cta, .rep-print, .menu-backdrop { display: none !important; }
+    #wynik { padding: 0; }
+    body { font-size: 12pt; }
+    .score, .area, .recs li { box-shadow: none; outline: 1px solid #d5dbe3; break-inside: avoid; }
+    .area, .recs li, .score { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
   .q-msg { color: var(--red); font-weight: 600; margin: 0; flex-basis: 100%; }
   .q-msg:empty { display: none; }
   #wynik[hidden] { display: none; }
@@ -134,10 +191,10 @@
 <section id="pytania" class="soft">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">Pytania</div>
       <h2>Odpowiedz zgodnie z tym, co wiesz dziś</h2>
-      <p>„Nie wiem” to też dobra odpowiedź: pokazuje miejsca, które warto sprawdzić. Odpowiedzi nie są nigdzie wysyłane ani zapisywane.</p>
+      <p>6 krótkich kroków, po jednym dla każdego obszaru. „Nie wiem” to też dobra odpowiedź: pokazuje miejsca, które warto sprawdzić. Odpowiedzi nie są nigdzie wysyłane ani zapisywane.</p>
     </div>
+    <div class="wiz-top" id="wiz-top"></div>
     <form id="quiz" novalidate>
       <div id="q-list"></div>
     </form>
@@ -145,20 +202,28 @@
 </section>
 <div class="q-bar" id="q-bar">
   <div class="wrap">
+    <button type="button" class="btn wiz-back" id="q-back">← Wstecz</button>
     <span class="count" id="q-count">Odpowiedzi: 0 z 18</span>
-    <button type="button" class="btn btn-red" id="q-go" style="border:0;cursor:pointer">Pokaż wynik</button>
+    <button type="button" class="btn btn-red wiz-btn" id="q-next">Dalej →</button>
+    <button type="button" class="btn btn-red wiz-btn" id="q-go" hidden>Pokaż wynik</button>
     <p class="q-msg" id="q-msg" role="alert"></p>
   </div>
 </div>
 
 <section id="wynik" hidden>
   <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Twój wynik</div>
+    <div class="rep-head">
+      <div>
+        <div class="eyebrow">Twój wynik</div>
+        <h2>Raport z samooceny IT</h2>
+        <p class="rep-meta" id="r-date">GM-NET · na podstawie Twoich odpowiedzi</p>
+      </div>
+      <button type="button" class="btn rep-print" id="r-print">Drukuj lub zapisz jako PDF</button>
     </div>
     <div class="score" id="r-score"></div>
+    <h2 class="rep-h">Wyniki w obszarach</h2>
     <div class="areas" id="r-areas"></div>
-    <h2 id="r-recs-h" style="font-size:24px;margin:0 0 14px">Na co zwrócić uwagę</h2>
+    <h2 id="r-recs-h" class="rep-h">Na co zwrócić uwagę</h2>
     <ul class="recs" id="r-recs"></ul>
     <div class="q-cta">
       <h3>Sprawdźmy to dokładnie: przegląd IT z raportem</h3>
@@ -171,6 +236,7 @@
       <p style="margin:16px 0 0;font-size:15px"><a class="small" href="../przyklad-raportu-z-przegladu-it.pdf" target="_blank" rel="noopener">Zobacz przykładowy raport (PDF)</a> · <a class="small" href="../bezpieczenstwo-it/#przeglad-it">Więcej o przeglądzie IT</a> · <a class="small" href="#pytania" id="q-reset">Zacznij od nowa</a></p>
     </div>
     <p class="more-links">Wynik jest orientacyjny: opiera się wyłącznie na Twoich odpowiedziach i nie jest oceną zgodności z przepisami ani normami.</p>
+    <p class="print-only">Samoocena IT: www.gm-net.pl/samoocena-it/ · Przegląd IT z raportem: www.gm-net.pl/bezpieczenstwo-it/#przeglad-it · Grzegorz Szczurowski, GM-NET</p>
   </div>
 </section>
 
@@ -277,10 +343,10 @@
   var ST = { dobry: '#2E7D4F', popr: '#B7791F', spr: '#1F5F8B', pilne: '#BF0000' };
   var LABEL = { dobry: 'DOBRY', popr: 'DO POPRAWY', spr: 'DO SPRAWDZENIA', pilne: 'PILNE' };
   var total = 0, list = document.getElementById('q-list'), n = 0, html = '';
-  AREAS.forEach(function (a) {
-    html += '<div class="q-area"><h2><svg class="ph-ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICO[a.ico] + '</svg>' + a.name + '</h2>';
+  AREAS.forEach(function (a, si) {
+    html += '<div class="q-area" data-step="' + si + '"><h2><svg class="ph-ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICO[a.ico] + '</svg>' + a.name + '</h2>';
     a.q.forEach(function (q) {
-      n++; q.id = 'q' + n; total++;
+      n++; q.id = 'q' + n; q.step = si; total++;
       html += '<div class="q" id="' + q.id + '"><p id="' + q.id + '-t">' + n + '. ' + q.t + '</p><fieldset class="opts" aria-labelledby="' + q.id + '-t"><legend>' + q.t + '</legend>';
       OPTS.forEach(function (o) { if (o[0] === 'nd' && !q.na) return; html += '<label><input type="radio" name="' + q.id + '" value="' + o[0] + '"><span>' + o[1] + '</span></label>'; });
       html += '</fieldset></div>';
@@ -292,9 +358,42 @@
   function val(q) { var r = form.querySelector('input[name="' + q.id + '"]:checked'); return r ? r.value : null; }
   function upd() {
     var k = 0; AREAS.forEach(function (a) { a.q.forEach(function (q) { if (val(q)) { k++; document.getElementById(q.id).classList.remove('missing'); } }); });
-    cnt.textContent = 'Odpowiedzi: ' + k + ' z ' + total; return k;
+    cnt.textContent = 'Odpowiedzi: ' + k + ' z ' + total; drawTop(k); return k;
   }
   form.addEventListener('change', upd);
+  // kreator: jeden obszar na ekran, pasek postepu, Wstecz / Dalej
+  var steps = [].slice.call(list.querySelectorAll('.q-area')), cur = 0, last = steps.length - 1;
+  var wizTop = document.getElementById('wiz-top'), bBack = document.getElementById('q-back'), bNext = document.getElementById('q-next'), bGo = document.getElementById('q-go');
+  function stepDone(i) { return AREAS[i].q.every(function (q) { return !!val(q); }); }
+  function drawTop(k) {
+    var li = '';
+    AREAS.forEach(function (a, i) {
+      li += '<li><button type="button" data-go="' + i + '"' + (i === cur ? ' aria-current="step"' : '') + (stepDone(i) ? ' class="done"' : '') + ' aria-label="Krok ' + (i + 1) + ': ' + a.name + (stepDone(i) ? ' (gotowe)' : '') + '"><i>' + (stepDone(i) && i !== cur ? '✓' : i + 1) + '</i><span>' + a.name + '</span></button></li>';
+    });
+    wizTop.innerHTML = '<div class="wiz-line"><span>Krok <b>' + (cur + 1) + ' z ' + AREAS.length + '</b>: ' + AREAS[cur].name + '</span><span>Odpowiedzi: ' + k + ' z ' + total + '</span></div>' +
+      '<div class="wiz-track" role="progressbar" aria-label="Postęp samooceny" aria-valuemin="0" aria-valuemax="' + total + '" aria-valuenow="' + k + '"><div class="wiz-fill" style="width:' + Math.round(k / total * 100) + '%"></div></div>' +
+      '<ol class="wiz-steps">' + li + '</ol>';
+  }
+  function show(i, scroll) {
+    cur = i;
+    steps.forEach(function (s, j) { s.classList.toggle('on', j === cur); });
+    bBack.disabled = cur === 0; bNext.hidden = cur === last; bGo.hidden = cur !== last;
+    msg.textContent = ''; upd();
+    if (scroll) wizTop.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  wizTop.addEventListener('click', function (e) { var b = e.target.closest('button[data-go]'); if (b) show(+b.getAttribute('data-go'), true); });
+  bBack.addEventListener('click', function () { if (cur > 0) show(cur - 1, true); });
+  bNext.addEventListener('click', function () {
+    var miss = AREAS[cur].q.filter(function (q) { return !val(q); });
+    if (miss.length) {
+      miss.forEach(function (q) { document.getElementById(q.id).classList.add('missing'); });
+      msg.textContent = 'Odpowiedz na wszystkie pytania w tym kroku. Jeśli nie znasz odpowiedzi, wybierz „Nie wiem”.';
+      document.getElementById(miss[0].id).scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    show(cur + 1, true);
+  });
+  show(0, false);
   function level(p, urgent) { if (urgent || p < 50) return 'pilne'; if (p >= 80) return 'dobry'; return 'popr'; }
   var SUMMARY = {
     dobry: ['Podstawowe zabezpieczenia wyglądają dobrze', 'Na podstawie Twoich odpowiedzi najważniejsze zabezpieczenia działają. Warto jednak regularnie sprawdzać ich skuteczność. Samoocena nie sprawdza konfiguracji, więc wynik nie oznacza, że firmowe IT jest całkowicie bezpieczne.'],
@@ -306,6 +405,7 @@
     var missing = [];
     AREAS.forEach(function (a) { a.q.forEach(function (q) { if (!val(q)) { missing.push(q); document.getElementById(q.id).classList.add('missing'); } }); });
     if (missing.length) {
+      if (missing[0].step !== cur) show(missing[0].step, false);
       msg.textContent = 'Brakuje odpowiedzi na ' + missing.length + (missing.length === 1 ? ' pytanie' : (missing.length < 5 ? ' pytania' : ' pytań')) + '. Jeśli nie znasz odpowiedzi, wybierz „Nie wiem”.';
       document.getElementById(missing[0].id).scrollIntoView({ behavior: 'smooth', block: 'center' });
       return;
@@ -353,13 +453,16 @@
       var body = 'Dzień dobry,\n\npo samoocenie IT na www.gm-net.pl chcę zapytać o przegląd IT z raportem.\n\nWynik: ' + LABEL[lv] + pctTxt + ', pilne: ' + cnt.pilne + ', do poprawy: ' + cnt.popr + ', do sprawdzenia: ' + cnt.spr + '\n' + lines.join('\n') + '\n\nFirma: \nLiczba komputerów: \nTelefon: \n';
       m.setAttribute('href', base + '?subject=' + encodeURIComponent('Samoocena IT: ' + LABEL[lv] + pctTxt + ' – pytanie o przegląd IT') + '&body=' + encodeURIComponent(body));
     }
+    var d = new Date(), MON = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
+    document.getElementById('r-date').textContent = 'GM-NET · samoocena z ' + d.getDate() + ' ' + MON[d.getMonth()] + ' ' + d.getFullYear() + ' r. · na podstawie Twoich odpowiedzi';
     var w = document.getElementById('wynik'); w.hidden = false; document.getElementById('q-bar').hidden = true;
     w.scrollIntoView({ behavior: 'smooth', block: 'start' });
     if (window.goatcounter && window.goatcounter.count) { try { window.goatcounter.count({ path: 'samoocena-wynik-' + lv, title: 'Samoocena: wynik ' + LABEL[lv], event: true }); } catch (e) {} }
   });
   document.getElementById('q-reset').addEventListener('click', function () {
-    form.reset(); upd(); document.getElementById('wynik').hidden = true; document.getElementById('q-bar').hidden = false;
+    form.reset(); document.getElementById('wynik').hidden = true; document.getElementById('q-bar').hidden = false; show(0, false);
   });
+  document.getElementById('r-print').addEventListener('click', function () { window.print(); });
 })();
 </script>
 
