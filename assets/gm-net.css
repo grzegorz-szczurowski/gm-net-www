@@ -293,3 +293,86 @@
   .art .go { font-weight: 700; color: var(--navy); font-size: 16px; }
   @media (max-width: 900px) { .articles { grid-template-columns: 1fr; } }
   .doc main .wrap > h2:first-child { margin-top: 0; }
+
+  /* Odswiezenie wizualne 2026-12-05 (v12): czytelniejszy tekst, wieksze naglowki, mniej ramek,
+     subtelne interakcje, prostokatne zdjecie, wyroznione artykuly. Uzgodnione z wlascicielem. */
+  :root { --muted: #4a5664; }
+  section { padding: 104px 0; }
+  h1, h2 { letter-spacing: -0.02em; }
+  .hero h1 { font-size: clamp(34px, 5vw, 58px); line-height: 1.1; }
+  .hero.sub h1 { font-size: clamp(32px, 4.2vw, 50px); }
+  .hero p { font-size: 20px; }
+  .sec-head { max-width: 760px; margin-bottom: 52px; }
+  .sec-head h2, .about h2, .contact h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.12; }
+  .sec-head p { font-size: 18px; }
+  .doc main h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.15; }
+  .doc main h2 { font-size: 25px; }
+
+  /* czytelnosc: wiekszy i ciemniejszy tekst w kartach */
+  .card p, .ex p, .step p, .tl p, .art p, .panel p, .doc main .art p { font-size: 17px; }
+  .card ul, .fact span { font-size: 16.5px; }
+
+  /* mniej ramek i paskow: wyroznienie zostaje tylko na najwazniejszych blokach */
+  .card { background: var(--bg-soft); border-color: transparent; }
+  .card.main { background: #fff; border-color: var(--line); border-top-color: var(--red); }
+  .ex { border-left: 0; padding: 26px; }
+  .fact, .fact.red { border-left: 0; }
+  .coop .box { border: 0; background: var(--bg-soft); }
+  .panel { border: 0; background: var(--bg-soft); }
+  .soft .panel, .about .panel, .faq .panel { background: #fff; }
+  .panel.accent { border-top: 4px solid var(--red); }
+
+  /* zdjecie: prostokatny kadr zamiast awatara w kolku */
+  .portrait { width: 100%; max-width: 360px; height: auto; aspect-ratio: 4 / 5; border-radius: 16px; border: 0; object-position: 50% 22%; box-shadow: 0 18px 40px rgba(0,37,64,.16); }
+
+  /* subtelne interakcje */
+  .card, .art, .btn { transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, background-color .18s ease, color .18s ease; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn:active { transform: none; }
+  .art:hover { transform: translateY(-2px); border-color: var(--navy); box-shadow: 0 12px 30px rgba(0,37,64,.10); }
+  .art:hover .go { color: var(--red); }
+  main a:not(.btn):not(.art), section a:not(.btn):not(.art):not(.vcf):not(.navcta) { text-underline-offset: 3px; text-decoration-thickness: 1px; transition: color .15s, text-underline-offset .15s; }
+  main a:not(.btn):not(.art):hover, section a:not(.btn):not(.art):not(.vcf):not(.navcta):hover { color: var(--red); text-underline-offset: 5px; }
+  .hero .crumbs a:hover { color: #fff; }
+  .btn:focus-visible, button:focus-visible { outline: 3px solid var(--red-light); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .card, .art, .btn, main a, section a { transition: none !important; }
+    .card:hover, .art:hover, .btn:hover { transform: none; }
+  }
+
+  /* artykuly: ikona kategorii i wyroznienie */
+  .art { position: relative; overflow: hidden; }
+  .art .cat { display: flex; align-items: center; gap: 8px; }
+  .art .cat::before { content: ""; width: 22px; height: 22px; flex: none; background: center / contain no-repeat; }
+  .art-prog .cat::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M17 13 6 24l11 11M31 13l11 11-11 11' fill='none' stroke='%23002540' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='24' cy='24' r='5' fill='%23BF0000'/%3E%3C/svg%3E"); }
+  .art-sec .cat::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 5 40 11v12c0 10-7 17-16 20C15 40 8 33 8 23V11z' fill='none' stroke='%23002540' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='m17 24 5 5 9-10' fill='none' stroke='%23BF0000' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+  .art-feat::before { content: ""; display: block; height: 170px; margin: -22px -24px 22px; background: var(--bg-soft) center / auto 84px no-repeat; }
+  .art-feat.art-prog::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M17 13 6 24l11 11M31 13l11 11-11 11' fill='none' stroke='%23002540' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='24' cy='24' r='5' fill='%23BF0000'/%3E%3C/svg%3E"); }
+  .art-feat.art-sec::before { background-color: var(--navy); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 5 40 11v12c0 10-7 17-16 20C15 40 8 33 8 23V11z' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='m17 24 5 5 9-10' fill='none' stroke='%23FF4D4D' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+  .art-feat h3, .doc main .art-feat h3 { font-size: 24px; }
+  .home-art { grid-template-columns: 1.25fr 1fr; }
+  .home-art .art-feat { grid-row: span 2; }
+  .art-feat.wide { display: grid; grid-template-columns: 340px 1fr; column-gap: 32px; align-content: center; padding: 0 32px 0 0; margin-bottom: 8px; }
+  .art-feat.wide::before { grid-row: 1 / span 4; height: auto; min-height: 230px; margin: 0; }
+  .art-feat.wide > * { grid-column: 2; }
+  .art-feat.wide .cat { margin-top: 28px; }
+  .art-feat.wide .go { margin-bottom: 28px; }
+  @media (max-width: 900px) {
+    .home-art { grid-template-columns: 1fr; }
+    .home-art .art-feat { grid-row: auto; }
+    .art-feat.wide { display: block; padding: 22px 24px; }
+    .art-feat.wide::before { min-height: 0; height: 140px; margin: -22px -24px 22px; }
+    .art-feat.wide .cat { margin-top: 0; }
+    .art-feat.wide .go { margin-bottom: 0; }
+  }
+
+  /* ramka z najwazniejsza informacja w artykulach */
+  .doc .box { border-left: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-soft); padding: 22px 26px 22px 66px; position: relative; }
+  .doc .box::before { content: ""; position: absolute; left: 24px; top: 25px; width: 26px; height: 26px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='20' fill='%23002540'/%3E%3Cpath d='M24 21v13' stroke='%23fff' stroke-width='4.5' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='14.5' r='3' fill='%23FF4D4D'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .doc .box b:first-child { color: var(--navy); }
+  @media (max-width: 600px) { .doc .box { padding: 20px 20px 20px 56px; } .doc .box::before { left: 18px; top: 22px; } }
+  /* czerwony pasek tylko na pojedynczym wyroznionym panelu, nie na calej grupie */
+  .panel.accent:has(~ .panel.accent), .panel.accent ~ .panel.accent { border-top: 0; }
+  .stack { font-size: 16.5px; }
+  @media (max-width: 600px) { .art-feat h3, .doc main .art-feat h3 { font-size: 21px; } }

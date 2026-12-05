@@ -30,7 +30,7 @@
 <link rel="icon" href="../assets/favicon.ico" sizes="any">
 <link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
-<link rel="stylesheet" href="../assets/gm-net.css?v=11">
+<link rel="stylesheet" href="../assets/gm-net.css?v=12">
 </head>
 <body>
 
@@ -325,11 +325,12 @@
       got += ag; max += am;
       if (!am) { areasHtml += '<div class="area" style="--st:#9AA5B1"><b>' + a.name + '</b><div class="track"><div class="fill" style="width:0"></div></div><small>nie dotyczy</small></div>'; return; }
       var ap = Math.round(ag / am * 100), al = (!aUrg && aUnk * 2 >= aN) ? 'spr' : level(ap, aUrg);
-      areasHtml += '<div class="area" style="--st:' + ST[al] + '"><b>' + a.name + '</b><div class="track"><div class="fill" style="width:' + Math.max(ap, 3) + '%"></div></div><small>' + LABEL[al] + ' · ' + ap + '%</small></div>';
-      lines.push('- ' + a.name + ': ' + LABEL[al] + ' (' + ap + '%)');
+      areasHtml += '<div class="area" style="--st:' + ST[al] + '"><b>' + a.name + '</b><div class="track"><div class="fill" style="width:' + (al === 'spr' ? 100 : Math.max(ap, 3)) + '%' + (al === 'spr' ? ';opacity:.35' : '') + '"></div></div><small>' + LABEL[al] + (al === 'spr' ? '' : ' · ' + ap + '%') + '</small></div>';
+      lines.push('- ' + a.name + ': ' + LABEL[al] + (al === 'spr' ? '' : ' (' + ap + '%)'));
     });
     recs.forEach(function (r) { cnt[r.tag]++; });
     var pct = max ? Math.round(got / max * 100) : 0, lv = (!anyUrgent && unkAll * 3 >= nAll) ? 'spr' : level(pct, anyUrgent);
+    var pctTxt = lv === 'spr' ? '' : ' (' + pct + '%)';
     var sc = document.getElementById('r-score');
     sc.style.setProperty('--st', ST[lv]);
     var why = (lv === 'pilne' && pct >= 50) ? '<p>Mimo wyniku ' + pct + '% co najmniej jedno kluczowe zabezpieczenie nie działa, dlatego ocena to PILNE.</p>' : '';
@@ -337,7 +338,7 @@
       '<span><b style="color:' + ST.pilne + '">' + cnt.pilne + '</b> pilne</span>' +
       '<span><b style="color:' + ST.popr + '">' + cnt.popr + '</b> do poprawy</span>' +
       '<span><b style="color:' + ST.spr + '">' + cnt.spr + '</b> do sprawdzenia (odpowiedź „Nie wiem”)</span></p>';
-    sc.innerHTML = '<div><div class="pct">' + pct + '<small>%</small></div><span class="badge">' + LABEL[lv] + '</span></div><div><h2>' + SUMMARY[lv][0] + '</h2><p>' + SUMMARY[lv][1] + '</p>' + why + stats + '</div>';
+    sc.innerHTML = '<div><div class="pct">' + (lv === 'spr' ? '–' : pct + '<small>%</small>') + '</div><span class="badge">' + LABEL[lv] + '</span></div><div><h2>' + SUMMARY[lv][0] + '</h2><p>' + SUMMARY[lv][1] + '</p>' + why + stats + '</div>';
     document.getElementById('r-areas').innerHTML = areasHtml;
     recs.sort(function (x, y) { return y.o - x.o; });
     var rh = '';
@@ -349,8 +350,8 @@
     var m = document.getElementById('r-mail');
     var base = (m.getAttribute('href') || '').split('?')[0];
     if (base.indexOf('mailto:') === 0) {
-      var body = 'Dzień dobry,\n\npo samoocenie IT na www.gm-net.pl chcę zapytać o przegląd IT z raportem.\n\nWynik: ' + LABEL[lv] + ' (' + pct + '%), pilne: ' + cnt.pilne + ', do poprawy: ' + cnt.popr + ', do sprawdzenia: ' + cnt.spr + '\n' + lines.join('\n') + '\n\nFirma: \nLiczba komputerów: \nTelefon: \n';
-      m.setAttribute('href', base + '?subject=' + encodeURIComponent('Samoocena IT: ' + LABEL[lv] + ' (' + pct + '%) – pytanie o przegląd IT') + '&body=' + encodeURIComponent(body));
+      var body = 'Dzień dobry,\n\npo samoocenie IT na www.gm-net.pl chcę zapytać o przegląd IT z raportem.\n\nWynik: ' + LABEL[lv] + pctTxt + ', pilne: ' + cnt.pilne + ', do poprawy: ' + cnt.popr + ', do sprawdzenia: ' + cnt.spr + '\n' + lines.join('\n') + '\n\nFirma: \nLiczba komputerów: \nTelefon: \n';
+      m.setAttribute('href', base + '?subject=' + encodeURIComponent('Samoocena IT: ' + LABEL[lv] + pctTxt + ' – pytanie o przegląd IT') + '&body=' + encodeURIComponent(body));
     }
     var w = document.getElementById('wynik'); w.hidden = false; document.getElementById('q-bar').hidden = true;
     w.scrollIntoView({ behavior: 'smooth', block: 'start' });
