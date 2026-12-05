@@ -376,3 +376,15 @@
   .panel.accent:has(~ .panel.accent), .panel.accent ~ .panel.accent { border-top: 0; }
   .stack { font-size: 16.5px; }
   @media (max-width: 600px) { .art-feat h3, .doc main .art-feat h3 { font-size: 21px; } }
+
+  /* Pomoc zdalna w naglowku (2026-12-05, v13): link z ikona monitora przed przyciskami;
+     przy wezszych ekranach komputera sama ikona, w menu na telefonie pelna nazwa. */
+  nav a.navhelp { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  nav a.navhelp svg { width: 19px; height: 19px; flex: none; }
+  nav a.navhelp[aria-current="page"] { color: var(--navy); font-weight: 700; }
+  @media (min-width: 901px) and (max-width: 1280px) {
+    nav a.navhelp span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    nav a.navhelp { padding: 4px; }
+  }
+  @media (max-width: 900px) { header.menu-ready nav.open a.navhelp { gap: 10px; } }
+  @media (min-width: 1101px) { nav { gap: 22px; } }
