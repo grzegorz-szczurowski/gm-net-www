@@ -84,23 +84,25 @@
   .wiz-top { position: relative; background: #fff; border-radius: 12px; padding: 20px 24px; margin-bottom: 22px; box-shadow: 0 1px 3px rgba(0,37,64,.06); scroll-margin-top: 90px; }
   .wiz-line { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 15px; color: var(--muted); margin-bottom: 10px; }
   .wiz-line b { color: var(--navy); font-family: var(--head); }
-  /* kroki: kropki na linii, odpowiedzi: jasne zaznaczenie (2026-12-05, wybor wlasciciela) */
-  .q .opts input:checked + span { background: #EAF1F8; border-color: var(--navy); color: var(--navy); box-shadow: inset 0 0 0 1px var(--navy); }
-  .q .opts input:checked + span::before { border: 6px solid var(--navy); background: #fff; }
-  .wiz-steps { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); }
-  .wiz-steps li { position: relative; }
-  .wiz-steps li + li::before { content: ""; position: absolute; top: 21px; right: 50%; width: 100%; height: 2px; background: var(--line); }
-  .wiz-steps li.seg-on::before { background: var(--navy); }
-  .wiz-steps button { position: relative; z-index: 1; width: 100%; min-height: 44px; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 15px 4px 0; border: 0; background: none; font: inherit; font-size: 13.5px; line-height: 1.25; color: var(--muted); text-align: center; cursor: pointer; }
-  .wiz-steps button i { display: block; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2px solid #C5CFDA; box-sizing: border-box; transition: background-color .15s, border-color .15s, transform .15s; }
-  .wiz-steps button:hover i { border-color: var(--navy); }
-  .wiz-steps button.done i { background: var(--navy); border-color: var(--navy); color: #fff; }
-  .wiz-steps button.done { color: var(--navy); }
-  .wiz-steps button[aria-current="step"] { color: var(--navy); font-weight: 700; }
-  .wiz-steps button[aria-current="step"] i { background: var(--red); border-color: var(--red); transform: scale(1.25); }
-  .wiz-steps button:focus-visible { outline: none; }
-  .wiz-steps button:focus-visible i { outline: 3px solid var(--red-light); outline-offset: 4px; }
-  @media (max-width: 900px) { .wiz-steps button span { display: none; } }
+  /* kroki i odpowiedzi w jezyku strony (2026-12-05, ocena z ChatGPT): jak kroki "Jak pracuje" -
+     linia 2 px nad kazdym krokiem, pelna kropka 10 px na lewym koncu, numer 01-06, wyrownanie do lewej;
+     bez pustych kolek, bez powiekszania, bez kolorow spoza palety */
+  .q .opts input:checked + span { background: var(--bg-soft); border-color: var(--navy); color: var(--navy); }
+  .q .opts input:checked + span::before { border: 5px solid var(--navy); background: #fff; }
+  .wiz-steps { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+  .wiz-steps button { position: relative; width: 100%; min-height: 44px; display: block; padding: 16px 0 0; border: 0; border-top: 2px solid var(--line); background: none; font: inherit; text-align: left; cursor: pointer; color: var(--muted); }
+  .wiz-steps button::after { content: ""; position: absolute; top: -6px; left: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+  .wiz-steps button.done { border-top-color: var(--navy); }
+  .wiz-steps button.done::after { background: var(--navy); }
+  .wiz-steps button[aria-current="step"]::after { background: var(--red); }
+  .wiz-steps button i { display: block; font-style: normal; font-family: var(--head); font-weight: 700; font-size: 20px; line-height: 1; color: #9AA6B4; }
+  .wiz-steps button.done i, .wiz-steps button[aria-current="step"] i { color: var(--navy); }
+  .wiz-steps button span { display: block; margin-top: 6px; font-size: 13.5px; line-height: 1.3; }
+  .wiz-steps button[aria-current="step"] span { color: var(--navy); font-weight: 700; }
+  .wiz-steps button:hover i { color: var(--navy); }
+  .wiz-steps button:focus-visible { outline: 3px solid var(--red-light); outline-offset: 4px; border-radius: 2px; }
+  .wiz-back { border-color: var(--navy) !important; }
+  @media (max-width: 900px) { .wiz-steps { gap: 8px; } .wiz-steps button span { display: none; } .wiz-steps button i { font-size: 15px; } }
   .wiz-back { background: #fff; border: 1.5px solid var(--line); color: var(--navy); cursor: pointer; font-family: inherit; }
   .wiz-back:hover { border-color: var(--navy); }
   .wiz-back:disabled { opacity: .4; cursor: default; transform: none; }
@@ -371,7 +373,7 @@
   function drawTop(k) {
     var li = '';
     AREAS.forEach(function (a, i) {
-      li += '<li' + (i > 0 && stepDone(i - 1) ? ' class="seg-on"' : '') + '><button type="button" data-go="' + i + '"' + (i === cur ? ' aria-current="step"' : '') + (stepDone(i) ? ' class="done"' : '') + ' aria-label="Krok ' + (i + 1) + ': ' + a.name + (stepDone(i) ? ' (gotowe)' : '') + '"><i></i><span>' + a.name + '</span></button></li>';
+      li += '<li><button type="button" data-go="' + i + '"' + (i === cur ? ' aria-current="step"' : '') + (stepDone(i) ? ' class="done"' : '') + ' aria-label="Krok ' + (i + 1) + ': ' + a.name + (stepDone(i) ? ' (gotowe)' : '') + '"><i>0' + (i + 1) + '</i><span>' + a.name + '</span></button></li>';
     });
     wizTop.innerHTML = '<div class="wiz-line"><span>Krok <b>' + (cur + 1) + ' z ' + AREAS.length + '</b>: ' + AREAS[cur].name + '</span><span aria-live="polite">Odpowiedzi: ' + k + ' z ' + total + '</span></div>' +
       '<ol class="wiz-steps">' + li + '</ol>';
