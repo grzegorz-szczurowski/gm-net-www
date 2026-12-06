@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rezerwacja lekcji i konsultacji online – przykład – GM-NET</title>
+<meta name="description" content="Projekt demonstracyjny: rezerwacja lekcji online i stacjonarnych dla lektora lub korepetytora. Bezpłatna konsultacja, pakiety lekcji z saldem, stały termin co tydzień, podsumowanie po lekcji e-mailem.">
+<link rel="canonical" href="https://www.gm-net.pl/system-rezerwacji-lekcji/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://www.gm-net.pl/system-rezerwacji-lekcji/">
+<meta property="og:site_name" content="GM-NET">
+<meta property="og:title" content="Rezerwacja lekcji i konsultacji online – przykład – GM-NET">
+<meta property="og:description" content="Uczeń sam rezerwuje lekcję i dostaje link do zajęć online, a lektor ma tydzień, pakiety lekcji i płatności w jednym miejscu. Projekt demonstracyjny.">
+<meta property="og:image" content="https://www.gm-net.pl/assets/realizacje/lektor-strona.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
+<link rel="stylesheet" href="../assets/gm-net.css?v=21">
+<style>
+  /* Podstrona przykladu: zrzuty ekranu w ramkach przegladarki i telefonu (jak /przyklad-strona-z-rezerwacja/). */
+  .hero.sub .phone-hero { justify-self: center; width: min(260px, 70%); }
+  .browser { border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid var(--line); box-shadow: 0 18px 44px rgba(0,37,64,.12); }
+  .browser .bar { display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; background: #F4F6F9; border-bottom: 1px solid var(--line); }
+  .browser .bar i { width: 9px; height: 9px; border-radius: 50%; background: #DCE2EA; }
+  .browser .bar span { margin-left: 10px; font-size: 12px; color: var(--muted); }
+  .browser img, .phone img { display: block; width: 100%; height: auto; }
+  .phone { border-radius: 26px; overflow: hidden; border: 8px solid #10202e; background: #10202e; box-shadow: 0 18px 40px rgba(0,37,64,.18); }
+  figure { margin: 0; }
+  figcaption { font-size: 14px; color: var(--muted); margin-top: 12px; line-height: 1.45; }
+  figcaption b { color: var(--navy); }
+  .phones { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-top: 40px; max-width: 620px; }
+  .feat { margin-top: 48px; }
+  .steps-list { counter-reset: s; list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; max-width: 860px; }
+  .steps-list li { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px 18px 64px; font-size: 16px; color: var(--ink); }
+  .steps-list li::before { counter-increment: s; content: counter(s); position: absolute; left: 18px; top: 16px; width: 30px; height: 30px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 15px; }
+  .steps-list b { color: var(--navy); }
+  .demo-note { background: var(--bg-soft); border-left: 4px solid var(--red); border-radius: 10px; padding: 16px 20px; font-size: 15px; color: var(--ink); max-width: 860px; margin-top: 28px; }
+  .more-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+  @media (max-width: 860px) {
+    .phones { gap: 18px; }
+    .hero.sub .phone-hero { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg class="i-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="i-close" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="menu-txt">Menu</span></button>
+    <nav id="menu" aria-label="Menu główne">
+      <a href="../programy-na-zamowienie/" style="color:var(--navy);font-weight:700">Programy</a>
+      <a href="../infrastruktura-it/">Infrastruktura IT</a>
+      <a href="../bezpieczenstwo-it/">Bezpieczeństwo IT</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../artykuly/">Artykuły</a>
+      <a class="navcta" href="../samoocena-it/" data-goatcounter-click="menu-samoocena" data-goatcounter-title="Sprawdź swoje IT (menu)">Sprawdź swoje IT</a>
+      <a class="btn btn-red" href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+  <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector(".menu-btn"),n=h.querySelector("nav"),t=b.querySelector(".menu-txt"),bd=null;h.classList.add("menu-ready");function set(o){n.classList.toggle("open",o);h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");t.textContent=o?"Zamknij":"Menu";document.documentElement.style.overflow=o?"hidden":"";if(o&&!bd){bd=document.createElement("div");bd.className="menu-backdrop";bd.addEventListener("click",function(){set(false);});document.body.appendChild(bd);}else if(!o&&bd){bd.remove();bd=null;}}b.addEventListener("click",function(){set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){set(false);b.focus();}});var mq=window.matchMedia("(min-width: 901px)");if(mq.addEventListener)mq.addEventListener("change",function(m){if(m.matches)set(false);});})();</script>
+</header>
+
+<div class="hero sub">
+  <div class="wrap">
+    <div>
+      <div class="crumbs"><a href="../">Strona główna</a> › <a href="../programy-na-zamowienie/">Programy na zamówienie</a> › <a href="../przyklad-strona-z-rezerwacja/">Przykład: strona z rezerwacją</a> › Lekcje</div>
+      <div class="eyebrow">Projekt demonstracyjny</div>
+      <h1>Rezerwacja lekcji i konsultacji online</h1>
+      <p>Dla lektora, korepetytora albo konsultanta, który pracuje sam. Uczeń zaczyna od bezpłatnej konsultacji, potem sam rezerwuje lekcje online albo stacjonarne i dostaje link do zajęć e-mailem. Lektor ma w jednym miejscu tydzień, pakiety lekcji, płatności i podsumowania. Przykład pokazuję na fikcyjnej lektorce angielskiego Hannie Wilk.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="#kontakt" data-c="tel" data-goatcounter-click="tel-lekcje" data-goatcounter-title="Zadzwoń (Lekcje, góra)" data-pre="Zadzwoń: ">Zadzwoń</a>
+        <a class="btn btn-ghost" href="#rezerwacja">Zobacz, jak to działa</a>
+      </div>
+      <p class="note"><b>Projekt demonstracyjny:</b> lektorka, uczniowie i ceny są fikcyjni, a zdjęcia na stronie przykładowej wygenerowano z pomocą AI. To nie gotowy szablon: rozwiązanie dopasowuję do przedmiotu, cennika i zasad konkretnej osoby lub szkoły.</p>
+    </div>
+    <figure class="phone phone-hero"><img src="../assets/realizacje/lektor-uslugi.jpg" width="500" height="820" alt="Wybór usługi na telefonie: bezpłatna konsultacja i lekcje online w trzech długościach"></figure>
+  </div>
+</div>
+
+<section id="rezerwacja">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Dla ucznia</div>
+      <h2>Lekcja zarezerwowana w minutę, link do zajęć w e-mailu</h2>
+      <p>Przycisk „Zarezerwuj lekcję” na stronie lektora prowadzi prosto do wolnych terminów. Uczeń widzi cenę i długość lekcji, a po rezerwacji ma wszystko w jednym miejscu: termin, link do lekcji online i możliwość zmiany terminu.</p>
+    </div>
+    <figure class="browser"><div class="bar"><i></i><i></i><i></i><span>Strona lektorki · Hanna Wilk (projekt demonstracyjny)</span></div>
+      <img src="../assets/realizacje/lektor-strona.jpg" width="1200" height="600" alt="Strona przykładowej lektorki angielskiego z przyciskami Zarezerwuj lekcję i Bezpłatna konsultacja" loading="lazy"></figure>
+    <div class="phones">
+      <figure><div class="phone"><img src="../assets/realizacje/lektor-uslugi.jpg" width="500" height="820" alt="Lista usług: bezpłatna konsultacja, lekcje online i stacjonarne" loading="lazy"></div><figcaption><b>Wybór lekcji.</b> Konsultacja na start, lekcje online i stacjonarne w kilku długościach.</figcaption></figure>
+      <figure><div class="phone"><img src="../assets/realizacje/lektor-lekcja.jpg" width="500" height="820" alt="Strona zarezerwowanej lekcji z terminem i przyciskiem Dołącz do lekcji online" loading="lazy"></div><figcaption><b>Zarezerwowana lekcja.</b> Termin, przycisk „Dołącz do lekcji online” i dodanie do kalendarza.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Jak przebiega rezerwacja</h2>
+    </div>
+    <ol class="steps-list">
+      <li><b>Bezpłatna konsultacja.</b> Krótka rozmowa online na start. Można ją zarezerwować tylko raz, system sprawdza to po telefonie i adresie e-mail.</li>
+      <li><b>Wybór lekcji i terminu.</b> Online albo stacjonarnie, 45, 60 lub 90 minut, w godzinach, które lektor udostępnia. Rodzic może zarezerwować lekcję za ucznia, a firma podać dane do faktury.</li>
+      <li><b>Potwierdzenie.</b> E-mail z terminem, linkiem do lekcji online i plikiem do kalendarza. Przy lekcji wcześniej niż za 14 dni uczeń zaznacza zgodę na rozpoczęcie przed upływem terminu na odstąpienie od umowy.</li>
+      <li><b>Przypomnienie i lekcja.</b> Dzień przed lekcją przypomnienie e-mailem, a przed lekcją online drugie, godzinę wcześniej, z linkiem. Po zajęciach uczeń może dostać krótkie podsumowanie: temat, nowe słowa i zadanie.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="panel">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Dla lektora</div>
+      <h2>Tydzień, pakiety i płatności w jednym miejscu</h2>
+      <p>Widok tygodnia pokazuje wszystkie lekcje. Po kliknięciu lekcji widać ucznia, historię jego lekcji, płatność i saldo pakietu.</p>
+    </div>
+    <figure class="browser"><div class="bar"><i></i><i></i><i></i><span>Panel lektora · widok tygodnia i szczegóły lekcji</span></div>
+      <img src="../assets/realizacje/lektor-panel.jpg" width="1200" height="600" alt="Panel lektora: tydzień z lekcjami i okno lekcji z uczniem, płatnością i saldem pakietu 10 lekcji" loading="lazy"></figure>
+    <div class="cols2 feat">
+      <div class="panel accent">
+        <h3>Dla ucznia</h3>
+        <ul class="checks">
+          <li><b>Rezerwacja bez zakładania konta</b>, także wieczorem i w weekend.</li>
+          <li><b>Link do lekcji online w e-mailu</b> i na stronie lekcji, bez szukania w wiadomościach.</li>
+          <li><b>Zmiana terminu albo odwołanie przez link</b>, w czasie ustalonym przez lektora.</li>
+          <li><b>Podsumowanie po lekcji</b> w skrzynce, gdy lektor je wyśle.</li>
+        </ul>
+      </div>
+      <div class="panel accent">
+        <h3>Dla lektora</h3>
+        <ul class="checks">
+          <li><b>Pakiety lekcji z saldem:</b> odbyta lekcja albo nieobecność schodzi z pakietu, a uczeń dostaje e-mail, gdy zostanie ostatnia lekcja i 14 dni przed końcem ważności.</li>
+          <li><b>Lista pakietów do odnowienia</b> i płatność każdej lekcji: z pakietu, opłacona albo do zapłaty.</li>
+          <li><b>Stały termin co tydzień</b> zapisany jednym ruchem; zajęte tygodnie są pomijane i wypisane.</li>
+          <li><b>Kartoteka uczniów</b> z historią lekcji i nieobecnościami oraz eksport danych do plików otwieranych w Excelu.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="demo-note"><b>Rezerwację można dodać do istniejącej strony.</b> Wystarczy przycisk „Zarezerwuj lekcję”, który prowadzi do rezerwacji w kolorach Twojej strony. Rezerwację utrzymuję na swoim serwerze: dbam o aktualizacje i kopie zapasowe, a Ty zachowujesz dostęp do swoich danych i możliwość ich eksportu. Zakres, koszt i warunki korzystania ustalamy w umowie.</div>
+    <div class="more-links">
+      <a class="btn btn-line" href="../przyklad-strona-z-rezerwacja/">Rezerwacja wizyt: salon i inne branże</a>
+      <a class="btn btn-line" href="../system-rezerwacji-apartamentow/">Rezerwacja apartamentów</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Kontakt</div>
+      <h2>Chcesz podobną rezerwację dla swoich zajęć?</h2>
+      <p>Zadzwoń albo napisz kilka zdań: czego uczysz, czy lekcje są online, stacjonarnie czy w obu formach i jak dziś umawiasz się z uczniami. Odpowiadam zwykle w ciągu jednego dnia roboczego.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="#kontakt" data-c="tel" data-fixed="Zadzwoń" data-goatcounter-click="tel-lekcje-kontakt" data-goatcounter-title="Zadzwoń (Lekcje, kontakt)">Zadzwoń</a>
+        <a class="btn btn-ghost" href="#kontakt" data-c="mail" data-fixed="Napisz e-mail" data-goatcounter-click="mail-lekcje-kontakt" data-goatcounter-title="E-mail (Lekcje, kontakt)">Napisz e-mail</a>
+      </div>
+    </div>
+    <div>
+      <div class="vcard">
+        <div class="who">
+          <img class="mark" src="../assets/gm-net-znak.svg" alt="">
+          <div class="nm">Grzegorz Szczurowski</div>
+          <div class="rl">Twórca oprogramowania i konsultant IT</div>
+          <div class="ln">
+            <a href="#kontakt" data-c="tel"><span class="v">numer telefonu</span></a>
+            <a href="#kontakt" data-c="mail"><span class="v">adres e-mail</span></a>
+            <a href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <noscript><p class="nojs">Telefon i e-mail wyświetlają się po włączeniu JavaScript. Możesz też napisać przez LinkedIn.</p></noscript>
+        </div>
+        <figure class="qr"><img src="../assets/gm-net-kontakt-qr.svg" alt="Kod QR z danymi kontaktowymi"><figcaption>Zapisz kontakt w telefonie</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/gm-net-logo-bez-hasla-ciemne-tlo.svg" alt="GM-NET">
+    <span>© 2026 GM-NET · Grzegorz Szczurowski · <a href="../" style="color:#c9d6e8">Strona główna</a> · <a href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener" style="color:#c9d6e8">LinkedIn</a> · <a href="https://www.facebook.com/gmnetpl" target="_blank" rel="noopener" style="color:#c9d6e8">Facebook</a> · <a href="../prywatnosc.html" style="color:#c9d6e8">Prywatność</a></span>
+    <a class="foot-help" href="../pomoc-zdalna/" data-goatcounter-click="stopka-pomoc-zdalna" data-goatcounter-title="Pomoc zdalna (stopka)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><circle cx="12" cy="10" r="2" fill="#FF4D4D" stroke="none"/></svg>Pomoc zdalna</a>
+  </div>
+</footer>
+
+<script src="../assets/kontakt.js"></script>
+<script data-goatcounter="https://gm-net.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
