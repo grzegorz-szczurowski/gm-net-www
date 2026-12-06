@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Przykład: strona firmy z rezerwacją wizyt online – GM-NET</title>
+<meta name="description" content="Przykładowa realizacja: strona salonu fryzjerskiego z rezerwacją wizyt online oraz ten sam system dla gabinetu fizjoterapii, warsztatu, gabinetu kosmetycznego i weterynarza.">
+<link rel="canonical" href="https://www.gm-net.pl/przyklad-strona-z-rezerwacja/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://www.gm-net.pl/przyklad-strona-z-rezerwacja/">
+<meta property="og:site_name" content="GM-NET">
+<meta property="og:title" content="Przykład: strona firmy z rezerwacją wizyt online – GM-NET">
+<meta property="og:description" content="Strona salonu fryzjerskiego, z której klient sam umawia wizytę, oraz ten sam system w innych branżach. Projekt demonstracyjny.">
+<meta property="og:image" content="https://www.gm-net.pl/assets/realizacje/klos-strona.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="667">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
+<link rel="stylesheet" href="../assets/gm-net.css?v=21">
+<style>
+  /* Strona przykladu realizacji: zrzuty ekranu w ramkach przegladarki i telefonu. */
+  .hero.sub .phone-hero { justify-self: center; width: min(260px, 70%); }
+  .browser { border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid var(--line); box-shadow: 0 18px 44px rgba(0,37,64,.12); }
+  .browser .bar { display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; background: #F4F6F9; border-bottom: 1px solid var(--line); }
+  .browser .bar i { width: 9px; height: 9px; border-radius: 50%; background: #DCE2EA; }
+  .browser .bar span { margin-left: 10px; font-size: 12px; color: var(--muted); }
+  .browser img, .phone img { display: block; width: 100%; height: auto; }
+  .phone { border-radius: 26px; overflow: hidden; border: 8px solid #10202e; background: #10202e; box-shadow: 0 18px 40px rgba(0,37,64,.18); }
+  figure { margin: 0; }
+  figcaption { font-size: 14px; color: var(--muted); margin-top: 12px; line-height: 1.45; }
+  figcaption b { color: var(--navy); }
+  .phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 40px; max-width: 900px; }
+  .feat { margin-top: 48px; }
+  .case { display: grid; grid-template-columns: 1.9fr 1fr; gap: 28px; align-items: start; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 28px; margin-bottom: 24px; }
+  .case h3 { font-size: 22px; margin-bottom: 8px; }
+  .case .lbl { font-family: var(--head); font-size: 12px; letter-spacing: 2px; color: var(--red); text-transform: uppercase; margin-bottom: 8px; }
+  .case p { color: var(--muted); margin: 0 0 18px; font-size: 16px; }
+  .case .phone { max-width: 230px; justify-self: center; }
+  .demo-note { background: var(--bg-soft); border-left: 4px solid var(--red); border-radius: 10px; padding: 16px 20px; font-size: 15px; color: var(--ink); max-width: 860px; margin-top: 28px; }
+  @media (max-width: 860px) {
+    .phones { grid-template-columns: 1fr 1fr; gap: 18px; }
+    .case { grid-template-columns: 1fr; padding: 20px; }
+    .hero.sub .phone-hero { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg class="i-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="i-close" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="menu-txt">Menu</span></button>
+    <nav id="menu" aria-label="Menu główne">
+      <a href="../programy-na-zamowienie/" style="color:var(--navy);font-weight:700">Programy</a>
+      <a href="../infrastruktura-it/">Infrastruktura IT</a>
+      <a href="../bezpieczenstwo-it/">Bezpieczeństwo IT</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a href="../artykuly/">Artykuły</a>
+      <a class="navcta" href="../samoocena-it/" data-goatcounter-click="menu-samoocena" data-goatcounter-title="Sprawdź swoje IT (menu)">Sprawdź swoje IT</a>
+      <a class="btn btn-red" href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+  <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector(".menu-btn"),n=h.querySelector("nav"),t=b.querySelector(".menu-txt"),bd=null;h.classList.add("menu-ready");function set(o){n.classList.toggle("open",o);h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");t.textContent=o?"Zamknij":"Menu";document.documentElement.style.overflow=o?"hidden":"";if(o&&!bd){bd=document.createElement("div");bd.className="menu-backdrop";bd.addEventListener("click",function(){set(false);});document.body.appendChild(bd);}else if(!o&&bd){bd.remove();bd=null;}}b.addEventListener("click",function(){set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){set(false);b.focus();}});var mq=window.matchMedia("(min-width: 901px)");if(mq.addEventListener)mq.addEventListener("change",function(m){if(m.matches)set(false);});})();</script>
+</header>
+
+<div class="hero sub">
+  <div class="wrap">
+    <div>
+      <div class="crumbs"><a href="../">Strona główna</a> › <a href="../programy-na-zamowienie/">Programy na zamówienie</a> › Przykład: strona z rezerwacją</div>
+      <div class="eyebrow">Przykładowa realizacja</div>
+      <h1>Strona firmy z rezerwacją wizyt online</h1>
+      <p>Przykład strony salonu fryzjerskiego z rezerwacją wizyt online. Klient sam wybiera usługę, osobę i dogodny termin, bez dzwonienia. Rezerwacja ma kolory i nazwę firmy, wygląda jak część jej strony i jest wygodna także na telefonie. Ten sam system pokazuję też na przykładach gabinetu fizjoterapii, warsztatu samochodowego, gabinetu kosmetycznego i przychodni weterynaryjnej.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="#kontakt" data-c="tel" data-goatcounter-click="tel-rezerwacje" data-goatcounter-title="Zadzwoń (Przykład rezerwacji, góra)" data-pre="Zadzwoń: ">Zadzwoń</a>
+        <a class="btn btn-ghost" href="#salon">Zobacz przykład</a>
+      </div>
+      <p class="note"><b>Projekt demonstracyjny:</b> firmy, osoby, adresy i ceny są fikcyjne, a zdjęcia na stronach przykładowych firm wygenerowano z pomocą AI. To nie gotowy szablon: podobne rozwiązanie przygotowuję pod usługi, pracowników i zasady konkretnej firmy.</p>
+    </div>
+    <figure class="phone phone-hero"><img src="../assets/realizacje/klos-uslugi.jpg" width="500" height="820" alt="Rezerwacja wizyty na telefonie: lista usług salonu fryzjerskiego z cenami i czasem trwania"></figure>
+  </div>
+</div>
+
+<section id="salon">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Salon fryzjerski · Pracownia Kłos</div>
+      <h2>Strona salonu i rezerwacja w jednym stylu</h2>
+      <p>Klient wchodzi na stronę salonu, przegląda cennik i zespół, a przycisk „Umów wizytę” prowadzi go prosto do wolnych terminów. Po rezerwacji wraca na stronę salonu.</p>
+    </div>
+    <figure class="browser"><div class="bar"><i></i><i></i><i></i><span>Strona salonu · Pracownia Kłos</span></div>
+      <img src="../assets/realizacje/klos-strona.jpg" width="1200" height="667" alt="Strona główna przykładowego salonu fryzjerskiego Pracownia Kłos z przyciskiem Umów wizytę" loading="lazy"></figure>
+    <div class="phones">
+      <figure><div class="phone"><img src="../assets/realizacje/klos-tel.jpg" width="500" height="820" alt="Strona salonu na telefonie" loading="lazy"></div><figcaption><b>Strona na telefonie.</b> Ten sam przycisk „Umów wizytę” na każdym ekranie.</figcaption></figure>
+      <figure><div class="phone"><img src="../assets/realizacje/klos-uslugi.jpg" width="500" height="820" alt="Wybór usługi w rezerwacji" loading="lazy"></div><figcaption><b>Krok 1: usługa.</b> Cena i czas trwania widoczne od razu, warianty np. według długości włosów.</figcaption></figure>
+      <figure><div class="phone"><img src="../assets/realizacje/klos-termin.jpg" width="500" height="820" alt="Kalendarz wolnych terminów w rezerwacji" loading="lazy"></div><figcaption><b>Krok 2: termin.</b> Kalendarz pokazuje dni z wolnymi terminami; można wybrać osobę albo pierwszy wolny termin.</figcaption></figure>
+    </div>
+    <div class="cols2 feat">
+      <div class="panel accent">
+        <h3>Dla klienta</h3>
+        <ul class="checks">
+          <li><b>Rezerwacja bez zakładania konta</b>, także poza godzinami pracy salonu.</li>
+          <li><b>Wybór usługi, osoby i godziny</b>; cena i czas trwania widoczne przed rezerwacją.</li>
+          <li><b>Terminy nawet do 2 lat naprzód</b> tam, gdzie to potrzebne, np. fryzura ślubna.</li>
+          <li><b>Zmiana terminu albo odwołanie wizyty</b> ze strony potwierdzenia rezerwacji, bez logowania i dzwonienia, w czasie ustalonym przez salon.</li>
+        </ul>
+      </div>
+      <div class="panel accent">
+        <h3>Dla firmy</h3>
+        <ul class="checks">
+          <li><b>Panel właściciela:</b> kalendarz wizyt, usługi i cennik, godziny pracy zespołu, ustawienia.</li>
+          <li><b>Konto dla każdego pracownika</b> z jego grafikiem i wizytami.</li>
+          <li><b>Urlopy i przerwy automatycznie wyłączają terminy</b>, a system nie pozwala na nakładanie się rezerwacji.</li>
+          <li><b>Link „Umów się do Anny”</b> ze strony prowadzi prosto do usług wybranej osoby.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="branze" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Ten sam system w innych branżach</h2>
+      <p>Usługi, osoby i godziny pracy ustawia się dla każdej firmy osobno, a rezerwacja przyjmuje kolory jej strony. Poniżej przykładowe firmy: nagłówek strony i lista usług w rezerwacji.</p>
+    </div>
+    <article class="case">
+      <figure class="browser"><div class="bar"><i></i><i></i><i></i><span>Gabinet fizjoterapii · strona demonstracyjna</span></div><img src="../assets/realizacje/gabinet-rownowaga-strona.jpg" width="1200" height="600" alt="Nagłówek strony przykładowego gabinetu fizjoterapii z przyciskiem Umów wizytę online" loading="lazy"></figure>
+      <div>
+        <div class="lbl">Gabinet fizjoterapii</div>
+        <h3>Pacjent wybiera zabieg i fizjoterapeutę</h3>
+        <p>Konsultacja, terapia manualna i masaż. Pacjent umawia się do wybranej osoby albo na pierwszy wolny termin, a system uwzględnia grafik każdego fizjoterapeuty.</p>
+        <figure class="phone"><img src="../assets/realizacje/gabinet-rownowaga-uslugi.jpg" width="500" height="820" alt="Lista usług w rezerwacji: Gabinet fizjoterapii" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="case">
+      <figure class="browser"><div class="bar"><i></i><i></i><i></i><span>Warsztat samochodowy · strona demonstracyjna</span></div><img src="../assets/realizacje/serwis-brzozowski-strona.jpg" width="1200" height="600" alt="Nagłówek strony przykładowego warsztatu samochodowego z przyciskiem Umów wizytę online" loading="lazy"></figure>
+      <div>
+        <div class="lbl">Warsztat samochodowy</div>
+        <h3>Wymiana opon umówiona bez telefonu</h3>
+        <p>Opony, przeglądy, hamulce i klimatyzacja. Każda usługa ma swój czas trwania, a jej warianty, np. koła na felgach albo bez, mają własną cenę i czas.</p>
+        <figure class="phone"><img src="../assets/realizacje/serwis-brzozowski-uslugi.jpg" width="500" height="820" alt="Lista usług w rezerwacji: Warsztat samochodowy" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="case">
+      <figure class="browser"><div class="bar"><i></i><i></i><i></i><span>Gabinet kosmetyczny · strona demonstracyjna</span></div><img src="../assets/realizacje/studio-malwa-strona.jpg" width="1200" height="600" alt="Nagłówek strony przykładowego gabinetu kosmetycznego z przyciskiem Umów wizytę online" loading="lazy"></figure>
+      <div>
+        <div class="lbl">Gabinet kosmetyczny</div>
+        <h3>Wolne terminy także po pracy</h3>
+        <p>Manicure, zabiegi na twarz, brwi i rzęsy. Klientka wybiera wolny termin, także wieczorem lub w sobotę, jeśli gabinet udostępnia takie godziny, bez wymiany wiadomości.</p>
+        <figure class="phone"><img src="../assets/realizacje/studio-malwa-uslugi.jpg" width="500" height="820" alt="Lista usług w rezerwacji: Gabinet kosmetyczny" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="case">
+      <figure class="browser"><div class="bar"><i></i><i></i><i></i><span>Przychodnia weterynaryjna · strona demonstracyjna</span></div><img src="../assets/realizacje/pod-kasztanem-strona.jpg" width="1200" height="600" alt="Nagłówek strony przykładowej przychodni weterynaryjnej z przyciskiem Umów wizytę online" loading="lazy"></figure>
+      <div>
+        <div class="lbl">Przychodnia weterynaryjna</div>
+        <h3>Planowe wizyty online, nagłe przypadki przez telefon</h3>
+        <p>Wizyty, szczepienia, czipowanie i USG. Rezerwacja online porządkuje planowe wizyty, a telefon zostaje dla pilnych spraw.</p>
+        <figure class="phone"><img src="../assets/realizacje/pod-kasztanem-uslugi.jpg" width="500" height="820" alt="Lista usług w rezerwacji: Przychodnia weterynaryjna" loading="lazy"></figure>
+      </div>
+    </article>
+    <div class="demo-note"><b>Rezerwację można dodać także do istniejącej strony.</b> Na stronie wystarczy przycisk „Umów wizytę”, który prowadzi do rezerwacji w kolorach firmy. W tej wersji rezerwacja nie wysyła jeszcze powiadomień SMS ani e-mail; potwierdzenie klient widzi na ekranie. Zakres, koszt i formę współpracy ustalamy w rozmowie, jak przy każdym <a href="../programy-na-zamowienie/">programie na zamówienie</a>.</div>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Kontakt</div>
+      <h2>Chcesz podobną rezerwację dla swojej firmy?</h2>
+      <p>Zadzwoń albo napisz kilka zdań: jaką firmę prowadzisz, które usługi klienci mają rezerwować online i czy masz już stronę internetową. Odpowiadam zwykle w ciągu jednego dnia roboczego.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="#kontakt" data-c="tel" data-fixed="Zadzwoń" data-goatcounter-click="tel-rezerwacje-kontakt" data-goatcounter-title="Zadzwoń (Przykład rezerwacji, kontakt)">Zadzwoń</a>
+        <a class="btn btn-ghost" href="#kontakt" data-c="mail" data-fixed="Napisz e-mail" data-goatcounter-click="mail-rezerwacje-kontakt" data-goatcounter-title="E-mail (Przykład rezerwacji, kontakt)">Napisz e-mail</a>
+      </div>
+    </div>
+    <div>
+      <div class="vcard">
+        <div class="who">
+          <img class="mark" src="../assets/gm-net-znak.svg" alt="">
+          <div class="nm">Grzegorz Szczurowski</div>
+          <div class="rl">Twórca oprogramowania i konsultant IT</div>
+          <div class="ln">
+            <a href="#kontakt" data-c="tel"><span class="v">numer telefonu</span></a>
+            <a href="#kontakt" data-c="mail"><span class="v">adres e-mail</span></a>
+            <a href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <noscript><p class="nojs">Telefon i e-mail wyświetlają się po włączeniu JavaScript. Możesz też napisać przez LinkedIn.</p></noscript>
+        </div>
+        <figure class="qr"><img src="../assets/gm-net-kontakt-qr.svg" alt="Kod QR z danymi kontaktowymi"><figcaption>Zapisz kontakt w telefonie</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/gm-net-logo-bez-hasla-ciemne-tlo.svg" alt="GM-NET">
+    <span>© 2026 GM-NET · Grzegorz Szczurowski · <a href="../" style="color:#c9d6e8">Strona główna</a> · <a href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener" style="color:#c9d6e8">LinkedIn</a> · <a href="https://www.facebook.com/gmnetpl" target="_blank" rel="noopener" style="color:#c9d6e8">Facebook</a> · <a href="../prywatnosc.html" style="color:#c9d6e8">Prywatność</a></span>
+    <a class="foot-help" href="../pomoc-zdalna/" data-goatcounter-click="stopka-pomoc-zdalna" data-goatcounter-title="Pomoc zdalna (stopka)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><circle cx="12" cy="10" r="2" fill="#FF4D4D" stroke="none"/></svg>Pomoc zdalna</a>
+  </div>
+</footer>
+
+<script src="../assets/kontakt.js"></script>
+<script data-goatcounter="https://gm-net.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
