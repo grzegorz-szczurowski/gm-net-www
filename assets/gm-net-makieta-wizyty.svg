@@ -38,7 +38,7 @@
 <text x="20" y="262" font-weight="600" fill="#002540">09:00</text><text x="88" y="256" font-style="italic" fill="#5d6977">Wolny termin</text><text x="88" y="270" font-size="10.5" fill="#8a96a5">można zapisać pacjenta</text><text x="272" y="256" fill="#8a96a5">—</text><text x="272" y="270" font-size="10.5" fill="#8a96a5"></text>
 <rect x="448" y="248" width="92" height="20" rx="10" fill="#E8EEF5"/><text x="494" y="262" font-size="11" font-weight="700" fill="#002540" text-anchor="middle">Wolny</text>
 <line x1="20" y1="276" x2="540" y2="276" stroke="#EEF1F5"/>
-<text x="20" y="299" font-weight="600" fill="#002540">09:30</text><text x="88" y="293" font-weight="600" fill="#002540">Maria N.</text><text x="88" y="307" font-size="10.5" fill="#8a96a5">E-mail wysłany wczoraj</text><text x="272" y="299" >Badanie okresowe</text>
+<text x="20" y="299" font-weight="600" fill="#002540">09:30</text><text x="88" y="293" font-weight="600" fill="#002540">Maria N.</text><text x="88" y="307" font-size="10.5" fill="#8a96a5">SMS wysłany wczoraj</text><text x="272" y="299" >Badanie okresowe</text>
 <rect x="448" y="285" width="92" height="20" rx="10" fill="#FEF3E2"/><text x="494" y="299" font-size="11" font-weight="700" fill="#B45309" text-anchor="middle">Do potwierdz.</text>
 <line x1="20" y1="313" x2="540" y2="313" stroke="#EEF1F5"/>
 <text x="20" y="336" font-weight="600" fill="#002540">10:00</text><text x="88" y="330" font-weight="600" fill="#002540">Jan Z.</text><text x="88" y="344" font-size="10.5" fill="#8a96a5">tel. 512 *** 908</text><text x="272" y="336" >Kontrola</text>
@@ -47,6 +47,6 @@
 <rect x="20" y="362" width="520" height="40" rx="8" fill="#002540"/>
 <g transform="translate(36 372)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h12l-1.6-2.2V8a4.4 4.4 0 0 0-8.8 0v3.8z"/><path d="M8.4 16.8a1.8 1.8 0 0 0 3.2 0"/></g>
 <circle cx="51" cy="373" r="3.5" fill="#FF4D4D"/>
-<text x="64" y="386" font-size="12.5" fill="#fff"><tspan font-weight="700">Przypomnienia e-mail wysłane:</tspan> 8 pacjentów z wizytą jutro</text>
+<text x="64" y="386" font-size="12.5" fill="#fff"><tspan font-weight="700">Przypomnienia SMS wysłane:</tspan> 8 pacjentów z wizytą jutro</text>
 </g>
 </svg>
