@@ -460,6 +460,11 @@
   .doc table.tbl tr:last-child td { border-bottom: 0; }
   .doc table.tbl td:first-child { font-weight: 700; color: var(--navy); white-space: nowrap; }
   .doc table.tbl td:last-child { color: var(--muted); width: 26%; }
+  /* Tabela z dlugimi opisami w 1. kolumnie i krotkim odnosnikiem w ostatniej (v22) */
+  @media (min-width: 601px) {
+    .doc table.tbl-ref td:first-child { white-space: normal; width: 34%; }
+    .doc table.tbl-ref td:last-child { width: 17%; }
+  }
   .doc ul.sources { font-size: 15px; color: var(--muted); }
   .doc ul.sources li { margin-bottom: 6px; }
   @media (max-width: 600px) {
