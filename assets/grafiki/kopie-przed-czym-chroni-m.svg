@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 514" width="340" height="514">
+<title>Przed czym chroni kopia w zależności od tego, gdzie jest (wersja na telefon)</title><style>text{font-family:"Segoe UI",Calibri,Arial,sans-serif;fill:#002540;font-size:14px}.s{fill:#5d6977;font-size:13.5px}.b{font-weight:700}.lab{font-size:12px;font-weight:700;letter-spacing:.08em}</style>
+<defs>
+<g id="ok"><circle r="10" fill="#002540"/><path d="M-4.5 0l3 3 6-6.5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="no"><circle r="9" fill="#fff" stroke="#BF0000" stroke-width="2"/><path d="M-3.5 -3.5l7 7M3.5 -3.5l-7 7" stroke="#BF0000" stroke-width="2" stroke-linecap="round"/></g>
+<g id="pt"><circle r="9" fill="#fff" stroke="#002540" stroke-width="2"/><path d="M0 -9a9 9 0 0 1 0 18z" fill="#002540"/></g>
+</defs>
+<text x="0" y="14" class="lab">PRZED CZYM CHRONI KOPIA</text>
+<g fill="#F4F6F9"><rect x="0" y="26" width="340" height="128" rx="12"/><rect x="0" y="164" width="340" height="128" rx="12"/><rect x="0" y="302" width="340" height="128" rx="12"/></g>
+<text x="16" y="52" class="b" style="font-size:15px">Kopia w firmie</text><text x="16" y="71" class="s" style="font-size:13px">na stale podłączonym dysku</text>
+<text x="16" y="98" class="s">Awaria dysku</text><text x="16" y="120" class="s">Pożar lub kradzież</text><text x="16" y="142" class="s">Ransomware, przejęte konto</text>
+<use href="#ok" x="312" y="93"/><use href="#no" x="312" y="115"/><use href="#no" x="312" y="137"/>
+<text x="16" y="190" class="b" style="font-size:15px">Kopia poza firmą</text><text x="16" y="209" class="s" style="font-size:13px">np. w chmurze albo w innym budynku</text>
+<text x="16" y="236" class="s">Awaria dysku</text><text x="16" y="258" class="s">Pożar lub kradzież</text><text x="16" y="280" class="s">Ransomware, przejęte konto</text>
+<use href="#ok" x="312" y="231"/><use href="#ok" x="312" y="253"/><use href="#pt" x="312" y="275"/>
+<text x="16" y="328" class="b" style="font-size:15px">Kopia odizolowana</text><text x="16" y="347" class="s" style="font-size:13px">odłączona albo niezmienialna</text>
+<text x="16" y="374" class="s">Awaria dysku</text><text x="16" y="396" class="s">Pożar lub kradzież</text><text x="16" y="418" class="s">Ransomware, przejęte konto</text>
+<use href="#ok" x="312" y="369"/><use href="#pt" x="312" y="391"/><use href="#ok" x="312" y="413"/>
+<g transform="translate(8 454) scale(.75)"><use href="#ok"/></g><text x="22" y="459" class="s">chroni</text>
+<g transform="translate(90 454) scale(.75)"><use href="#no"/></g><text x="104" y="459" class="s">nie chroni</text>
+<g transform="translate(196 454) scale(.75)"><use href="#pt"/></g><text x="210" y="459" class="s">nie zawsze:</text>
+<text x="0" y="483" class="s" style="font-size:13px">kopia poza firmą zawodzi po przejęciu konta,</text>
+<text x="0" y="502" class="s" style="font-size:13px">odizolowana w firmie nie przetrwa pożaru.</text>
+</svg>

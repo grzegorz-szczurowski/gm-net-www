@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 440" width="340" height="440">
+<title>Błąd czy nowa potrzeba: jak rozróżnić zgłoszenie (wersja na telefon)</title><style>text{font-family:"Segoe UI",Calibri,Arial,sans-serif;fill:#002540;font-size:14.5px}.s{fill:#5d6977;font-size:13.5px}.b{font-weight:700}.r{fill:#BF0000}.w{fill:#fff}.lw{fill:#C9D6E8;font-size:13.5px}.c{text-anchor:middle}.ln{fill:none;stroke:#002540;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="340" height="52" rx="12" fill="#F4F6F9" stroke="#DCE2EA"/>
+<text x="170" y="31" class="c">Zgłoszenie od użytkownika</text>
+<path class="ln" d="M170 56v18M164 68l6 6 6-6"/>
+<rect x="0" y="78" width="340" height="62" rx="12" fill="#F4F6F9" stroke="#DCE2EA"/>
+<text x="170" y="104" class="c b">Sprawdzenie</text><text x="170" y="125" class="c s">porównanie z ustaleniami</text>
+<path class="ln" d="M170 144v18M164 156l6 6 6-6"/>
+<rect x="0" y="166" width="340" height="52" rx="12" fill="#FDF2F2" stroke="#BF0000" stroke-width="2"/>
+<text x="170" y="197" class="c b r">Działa inaczej, niż ustalono?</text>
+<path class="ln" d="M170 218v14M81 232H259M81 232v18M75 244l6 6 6-6M259 232v18M253 244l6 6 6-6"/>
+<text x="92" y="248" class="s">tak</text><text x="248" y="248" class="s" text-anchor="end">nie</text>
+<rect x="0" y="256" width="162" height="110" rx="12" fill="#fff" stroke="#9AA6B4" stroke-width="1.5"/>
+<text x="81" y="288" class="c b" style="font-size:16px">Błąd</text><text x="81" y="314" class="c s">poprawka w ramach</text><text x="81" y="332" class="c s">ustalonych</text><text x="81" y="350" class="c s">warunków</text>
+<rect x="178" y="256" width="162" height="110" rx="12" fill="#002540"/>
+<text x="259" y="288" class="c b w" style="font-size:16px">Nowa potrzeba</text><text x="259" y="314" class="c lw">osobna wycena</text><text x="259" y="332" class="c lw">i termin</text>
+<text x="0" y="394" class="s">Gdy sprawa jest niejasna, najpierw ustalamy</text><text x="0" y="413" class="s">przyczynę, np. ustawienia albo sposób użycia.</text>
+</svg>

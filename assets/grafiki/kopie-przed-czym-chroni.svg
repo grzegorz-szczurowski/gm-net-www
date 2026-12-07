@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 352" width="640" height="352">
+<title>Przed czym chroni kopia w zależności od tego, gdzie jest</title><style>text{font-family:"Segoe UI",Calibri,Arial,sans-serif;fill:#002540;font-size:14px}.s{fill:#5d6977;font-size:13px}.b{font-weight:700}.lab{font-size:12px;font-weight:700;letter-spacing:.08em}.c{text-anchor:middle}</style>
+<defs>
+<g id="ok"><circle r="11" fill="#002540"/><path d="M-5 0l3.5 3.5 6.5-7" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="no"><circle r="10" fill="#fff" stroke="#BF0000" stroke-width="2"/><path d="M-4 -4l8 8M4 -4l-8 8" stroke="#BF0000" stroke-width="2" stroke-linecap="round"/></g>
+<g id="pt"><circle r="10" fill="#fff" stroke="#002540" stroke-width="2"/><path d="M0 -10a10 10 0 0 1 0 20z" fill="#002540"/></g>
+</defs>
+<text x="0" y="14" class="lab">PRZED CZYM CHRONI KOPIA</text>
+<text x="340" y="44" class="c b">Awaria</text><text x="340" y="62" class="c b">dysku</text>
+<text x="460" y="44" class="c b">Pożar</text><text x="460" y="62" class="c b">lub kradzież</text>
+<text x="580" y="44" class="c b">Ransomware,</text><text x="580" y="62" class="c b">przejęte konto</text>
+<g fill="#F4F6F9"><rect x="0" y="76" width="640" height="62" rx="10"/><rect x="0" y="146" width="640" height="62" rx="10"/><rect x="0" y="216" width="640" height="62" rx="10"/></g>
+<text x="16" y="102" class="b">Kopia w firmie</text><text x="16" y="122" class="s">na stale podłączonym dysku</text>
+<text x="16" y="172" class="b">Kopia poza firmą</text><text x="16" y="192" class="s">np. w chmurze albo w innym budynku</text>
+<text x="16" y="242" class="b">Kopia odizolowana</text><text x="16" y="262" class="s">odłączona albo niezmienialna</text>
+<use href="#ok" x="340" y="107"/><use href="#no" x="460" y="107"/><use href="#no" x="580" y="107"/>
+<use href="#ok" x="340" y="177"/><use href="#ok" x="460" y="177"/><use href="#pt" x="580" y="177"/>
+<use href="#ok" x="340" y="247"/><use href="#pt" x="460" y="247"/><use href="#ok" x="580" y="247"/>
+<g transform="translate(9 300) scale(.7)"><use href="#ok"/></g><text x="24" y="305" class="s">chroni</text>
+<g transform="translate(95 300) scale(.7)"><use href="#no"/></g><text x="110" y="305" class="s">nie chroni</text>
+<g transform="translate(205 300) scale(.7)"><use href="#pt"/></g><text x="220" y="305" class="s">nie zawsze:</text>
+<text x="0" y="327" class="s">kopia poza firmą zawodzi, gdy przestępca przejmie konto do niej,</text>
+<text x="0" y="345" class="s">a kopia odizolowana, ale trzymana w firmie, nie przetrwa pożaru.</text>
+</svg>

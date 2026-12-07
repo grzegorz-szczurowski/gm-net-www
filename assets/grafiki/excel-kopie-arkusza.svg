@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270">
-<title>Kopie arkusza a jeden program</title><style>text{font-family:"Segoe UI",Calibri,Arial,sans-serif;fill:#002540}.s{font-size:13px;fill:#5d6977}.b{font-weight:700}.lab{font-size:12px;font-weight:700;letter-spacing:.08em}.r{fill:#BF0000}.w{fill:#fff}.c{text-anchor:middle}.ic{fill:none;stroke:#002540;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style>
+<title>Kilka wersji pliku a wspólny program</title><style>text{font-family:"Segoe UI",Calibri,Arial,sans-serif;fill:#002540}.s{font-size:13px;fill:#5d6977}.b{font-weight:700}.lab{font-size:12px;font-weight:700;letter-spacing:.08em}.r{fill:#BF0000}.w{fill:#fff}.c{text-anchor:middle}.ic{fill:none;stroke:#002540;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style>
 <rect x="0" y="0" width="290" height="270" rx="14" fill="#F4F6F9"/>
-<text x="20" y="34" class="lab r">DZIŚ: KOPIE PLIKU</text>
+<text x="20" y="34" class="lab r">DZIŚ: KILKA WERSJI PLIKU</text>
 <g font-size="13">
-<rect x="20" y="52" width="250" height="40" rx="8" fill="#fff" stroke="#DCE2EA"/><g class="ic" transform="translate(32 60)" style="stroke-width:1.6"><path d="M3 1h9l4 4v18H3z"/><path d="M12 1v4h4M6 11h7M6 15h7M6 19h7"/></g><text x="58" y="77" style="font-size:13px">zestawienie_v3.xlsx</text>
-<rect x="20" y="100" width="250" height="40" rx="8" fill="#fff" stroke="#DCE2EA"/><g class="ic" transform="translate(32 108)" style="stroke-width:1.6"><path d="M3 1h9l4 4v18H3z"/><path d="M12 1v4h4M6 11h7M6 15h7M6 19h7"/></g><text x="58" y="125" style="font-size:13px">zestawienie_v3_final.xlsx</text>
-<rect x="20" y="148" width="250" height="40" rx="8" fill="#fff" stroke="#DCE2EA"/><g class="ic" transform="translate(32 156)" style="stroke-width:1.6"><path d="M3 1h9l4 4v18H3z"/><path d="M12 1v4h4M6 11h7M6 15h7M6 19h7"/></g><text x="58" y="173" style="font-size:13px">zestawienie_v3_Ania.xlsx</text>
+<rect x="20" y="52" width="250" height="40" rx="8" fill="#fff" stroke="#DCE2EA"/><g class="ic" transform="translate(32 60)" style="stroke-width:1.6"><path d="M3 1h9l4 4v18H3z"/><path d="M12 1v4h4M6 11h7M6 15h7M6 19h7"/></g><text x="58" y="77" style="font-size:13px">Zestawienie_final</text>
+<rect x="20" y="100" width="250" height="40" rx="8" fill="#fff" stroke="#DCE2EA"/><g class="ic" transform="translate(32 108)" style="stroke-width:1.6"><path d="M3 1h9l4 4v18H3z"/><path d="M12 1v4h4M6 11h7M6 15h7M6 19h7"/></g><text x="58" y="125" style="font-size:13px">Zestawienie_final_2</text>
+<rect x="20" y="148" width="250" height="40" rx="8" fill="#fff" stroke="#DCE2EA"/><g class="ic" transform="translate(32 156)" style="stroke-width:1.6"><path d="M3 1h9l4 4v18H3z"/><path d="M12 1v4h4M6 11h7M6 15h7M6 19h7"/></g><text x="58" y="173" style="font-size:13px">Zestawienie_poprawione_Ania</text>
 </g>
 <rect x="20" y="206" width="250" height="40" rx="20" fill="#FDECEC"/>
-<text x="145" y="231" class="c b r" style="font-size:14px">Która wersja jest aktualna?</text>
+<text x="145" y="231" class="c b r" style="font-size:14px">Który plik jest aktualny?</text>
 <path d="M300 135h34" stroke="#002540" stroke-width="2.5" stroke-linecap="round"/><path d="M328 128l8 7-8 7" fill="none" stroke="#002540" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="350" y="0" width="290" height="270" rx="14" fill="#F4F6F9"/>
-<text x="370" y="34" class="lab">Z PROGRAMEM</text>
+<text x="370" y="34" class="lab">WSPÓLNY PROGRAM</text>
 <g stroke="#9AA6B4" stroke-width="1.5"><path d="M415 112 462 150M495 112v36M575 112 528 150"/></g>
 <g><circle cx="415" cy="72" r="20" fill="#fff" stroke="#DCE2EA"/><g class="ic" style="stroke-width:1.8"><circle cx="415" cy="67" r="5"/><path d="M406 82c1.5-5 4.5-7 9-7s7.5 2 9 7"/></g>
 <circle cx="495" cy="72" r="20" fill="#fff" stroke="#DCE2EA"/><g class="ic" style="stroke-width:1.8"><circle cx="495" cy="67" r="5"/><path d="M486 82c1.5-5 4.5-7 9-7s7.5 2 9 7"/></g>

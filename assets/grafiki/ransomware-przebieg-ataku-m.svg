@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 744" width="340" height="744">
+<title>Ransomware: przykładowy przebieg ataku i warstwy ochrony (wersja na telefon)</title><style>text{font-family:"Segoe UI",Calibri,Arial,sans-serif;fill:#002540;font-size:14px}.s{fill:#5d6977;font-size:13.5px}.b{font-weight:700}.lab{font-size:12px;font-weight:700;letter-spacing:.08em}.r{fill:#BF0000}.c{text-anchor:middle}.ic{fill:none;stroke:#002540;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style>
+<text x="0" y="14" class="lab">PRZYKŁADOWY PRZEBIEG ATAKU</text>
+<g fill="#F4F6F9" stroke="#DCE2EA"><circle cx="28" cy="54" r="26"/><circle cx="28" cy="132" r="26"/><circle cx="28" cy="210" r="26"/></g><circle cx="28" cy="288" r="26" fill="#FDF2F2" stroke="#BF0000" stroke-width="2"/>
+<g class="ic" transform="translate(16 42)"><circle cx="7" cy="12" r="5"/><path d="M12 12h11M19 12v4M23 12v3"/></g>
+<g class="ic" transform="translate(16 120)"><circle cx="12" cy="4" r="3"/><circle cx="4" cy="20" r="3"/><circle cx="20" cy="20" r="3"/><path d="M10.5 6.5 5.5 17.5M13.5 6.5l5 11M7 20h10"/></g>
+<g class="ic" transform="translate(16 198)"><path d="M4 1h9l5 5v17H4z"/><path d="M13 1v5h5"/><path d="M8 15h10M15 12l3 3-3 3"/></g>
+<g fill="none" stroke="#BF0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(16 276)"><rect x="3" y="10" width="18" height="13" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/><path d="M12 15v3"/></g>
+<g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M28 82v20M22 96l6 6 6-6M28 160v20M22 174l6 6 6-6" stroke="#002540"/><path d="M28 238v20M22 252l6 6 6-6" stroke="#BF0000"/></g>
+<text x="68" y="51" class="b" style="font-size:15px">Przejęcie dostępu</text><text x="68" y="70" class="s">hasło, VPN, RDP, luka</text>
+<text x="68" y="129" class="b" style="font-size:15px">Rozpoznanie</text><text x="68" y="148" class="s">serwery, dane, kopie</text>
+<text x="68" y="207" class="b" style="font-size:15px">Kradzież danych</text><text x="68" y="226" class="s">wyniesienie plików</text>
+<text x="68" y="285" class="b r" style="font-size:15px">Szyfrowanie i okup</text><text x="68" y="304" class="s">żądanie zapłaty</text>
+<text x="0" y="342" class="s" style="font-size:12.5px">Uproszczony przykład: nie każdy atak ma</text><text x="0" y="359" class="s" style="font-size:12.5px">wszystkie etapy ani tę samą kolejność.</text>
+<text x="0" y="398" class="lab">WARSTWY OCHRONY</text><text x="0" y="416" class="s" style="font-size:12.5px">działają na każdym etapie</text>
+<g fill="#fff" stroke="#DCE2EA"><rect x="0" y="428" width="162" height="150" rx="12"/><rect x="178" y="428" width="162" height="150" rx="12"/><rect x="0" y="594" width="162" height="150" rx="12"/><rect x="178" y="594" width="162" height="150" rx="12"/></g>
+<g class="ic" style="stroke-width:1.8"><path transform="translate(14 442)" d="M10 1 18 4v6c0 4.5-3.4 8-8 9.5C5.4 18 2 14.5 2 10V4z"/><path transform="translate(192 442)" d="M10 1 18 4v6c0 4.5-3.4 8-8 9.5C5.4 18 2 14.5 2 10V4z"/><path transform="translate(14 608)" d="M10 1 18 4v6c0 4.5-3.4 8-8 9.5C5.4 18 2 14.5 2 10V4z"/><path transform="translate(192 608)" d="M10 1 18 4v6c0 4.5-3.4 8-8 9.5C5.4 18 2 14.5 2 10V4z"/></g>
+<text x="14" y="486" class="b" style="font-size:15px">Dostęp</text><text x="14" y="509" class="s">logowanie</text><text x="14" y="526" class="s">dwuskładnikowe,</text><text x="14" y="543" class="s">aktualizacje, bez</text><text x="14" y="560" class="s">RDP z internetu</text>
+<text x="192" y="486" class="b" style="font-size:15px">Uprawnienia</text><text x="192" y="509" class="s">osobne konto</text><text x="192" y="526" class="s">administratora,</text><text x="192" y="543" class="s">wyłączone konta</text><text x="192" y="560" class="s">byłych pracowników</text>
+<text x="14" y="652" class="b" style="font-size:15px">Kopie</text><text x="14" y="675" class="s">poza firmą</text><text x="14" y="692" class="s">i odizolowana,</text><text x="14" y="709" class="s">sprawdzona testem</text><text x="14" y="726" class="s">odtworzenia</text>
+<text x="192" y="652" class="b" style="font-size:15px">Plan na atak</text><text x="192" y="675" class="s">kto decyduje,</text><text x="192" y="692" class="s">telefony na kartce,</text><text x="192" y="709" class="s">co odtwarzać</text><text x="192" y="726" class="s">najpierw</text>
+</svg>
