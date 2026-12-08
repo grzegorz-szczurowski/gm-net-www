@@ -35,7 +35,7 @@
 <link rel="icon" href="assets/gm-net-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/gm-net-favicon-180.png">
 <link rel="stylesheet" href="assets/gm-net.css?v=27">
-<style>.hero .shot.dev { max-width: 600px; } .hero .shot.dev .shot-stage { aspect-ratio: 640 / 470; } .hero .shot.dev img { box-shadow: none; border-radius: 0; }</style>
+<style>.svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; } .svc-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; text-decoration: none; color: var(--ink); transition: transform .18s, box-shadow .18s, border-color .18s; } .svc-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(0,37,64,.12); border-color: #c9d3df; } .svc-img { aspect-ratio: 16 / 10; overflow: hidden; background: var(--bg-soft); display: grid; place-items: center; border-bottom: 1px solid var(--line); } .svc-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; } .svc-img-navy { background: var(--navy); } .svc-img-navy img { object-fit: contain; padding: 14px 10px 0; } .svc-img-soft img { width: 62%; height: auto; margin-top: 18px; box-shadow: 0 10px 28px rgba(0,37,64,.18); border-radius: 3px; align-self: start; } .svc-body { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; } .svc-body h3 { font-size: 21px; margin-bottom: 8px; } .svc-body p { color: var(--muted); font-size: 16px; margin: 0 0 16px; flex: 1; } .svc-price { font-family: var(--head); font-weight: 700; color: var(--navy); font-size: 18px; margin-bottom: 10px; } .svc-go { font-weight: 700; color: var(--red); } @media (max-width: 900px) { .svc { grid-template-columns: 1fr; } } .hero .shot.dev { max-width: 600px; } .hero .shot.dev .shot-stage { aspect-ratio: 640 / 470; } .hero .shot.dev img { box-shadow: none; border-radius: 0; }</style>
 </head>
 <body>
 
@@ -58,14 +58,14 @@
 <div class="hero">
   <div class="wrap">
     <div>
-      <div class="eyebrow eb-wide">Programy · Infrastruktura · Bezpieczeństwo IT</div>
-      <h1>Programy dopasowane do pracy Twojej firmy</h1>
-      <p>Tworzę programy, które porządkują zlecenia, zgłoszenia, ewidencje, rezerwacje i raporty w małych i średnich firmach oraz organizacjach. Zajmuję się także infrastrukturą i bezpieczeństwem IT.</p>
+      <div class="eyebrow eb-wide">Strony internetowe · Programy · IT i bezpieczeństwo</div>
+      <h1>Strony internetowe, programy i IT dla Twojej firmy</h1>
+      <p>Tworzę strony internetowe i programy dopasowane do pracy firmy oraz dbam o IT i bezpieczeństwo danych. Od pierwszej rozmowy do wdrożenia pracujesz bezpośrednio ze mną.</p>
       <div class="cta">
         <a class="btn btn-red" href="#kontakt" data-c="tel" data-goatcounter-click="tel-gora" data-goatcounter-title="Zadzwoń (góra strony)" data-pre="Zadzwoń: ">Zadzwoń</a>
         <a class="btn btn-ghost" href="#kontakt" data-c="mail" data-goatcounter-click="mail-gora" data-goatcounter-title="E-mail (góra strony)" data-fixed="Napisz e-mail">Napisz e-mail</a>
       </div>      <p class="note">Zwykle odpowiadam w ciągu jednego dnia roboczego.</p>
-      <p class="note" style="margin-top:6px"><b>Umowa zlecenie lub o dzieło</b> · Dzierżoniów i okolice, zdalnie w całej Polsce</p>
+      <p class="note" style="margin-top:6px">Dzierżoniów i okolice, zdalnie w całej Polsce</p>
     </div>
     <figure class="shot dev" id="shot" aria-label="Przykładowe ekrany programów na komputerze i telefonie">
       <div class="shot-stage">
@@ -87,165 +87,105 @@
 <section id="oferta">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Czym się zajmuję</h2>
-      <p>Przede wszystkim tworzę programy na zamówienie. Dbam też o sieci, serwery i zabezpieczenia, żeby programy działały stabilnie, a dane były chronione.</p>
+      <h2>W czym mogę Ci pomóc</h2>
+      <p>Trzy usługi, jedna osoba. Kliknij, żeby zobaczyć przykłady i ceny.</p>
     </div>
-    <div class="cards cards-home">
-      <div class="card main">
-        <svg class="ico" viewBox="0 0 100 100"><polyline points="37,24 13,50 37,76" fill="none" stroke="#002540" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><polyline points="63,24 87,50 63,76" fill="none" stroke="#002540" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="50" r="8.5" fill="#BF0000"/></svg>
-        <h3>Programy na zamówienie</h3>
-        <p>Program dopasowany do tego, jak pracuje Twoja firma. Ogranicza ręczną pracę, ułatwia kontrolę nad sprawami i pomaga szybciej podejmować decyzje.</p>
-        <ul>
-          <li>ewidencje, zgłoszenia, zlecenia, rezerwacje i raporty w jednym miejscu</li>
-          <li>koniec z ręcznym przepisywaniem danych między plikami</li>
-          <li>widać, na jakim etapie jest sprawa i kto się nią zajmuje</li>
-          <li>w przeglądarce na komputerze, telefonie i tablecie, bez instalowania</li>
-        </ul>
-        <p class="more"><b>Nie musisz zamawiać wszystkiego od razu.</b> Program możemy przygotować etapami. Po każdym masz działający program, a o rozbudowie decydujesz Ty. <a href="programy-na-zamowienie/">Więcej o programach na zamówienie →</a></p>
-      </div>
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linecap="round"><circle cx="24" cy="10" r="5"/><circle cx="10" cy="36" r="5"/><circle cx="38" cy="36" r="5"/><path d="M21 14 13 31M27 14l8 17M15 36h18"/><circle cx="24" cy="10" r="1.6" fill="#BF0000" stroke="none"/></svg>
-        <h3>Infrastruktura IT</h3>
-        <p>Sprawna sieć w biurze i wygodny dostęp do firmowych plików z domu, w terenie i w podróży, także z telefonu.</p>
-        <ul>
-          <li>Wi-Fi, które działa w całym biurze</li>
-          <li>serwer plików z porządkiem w uprawnieniach</li>
-          <li>porządek w firmowym sprzęcie</li>
-        </ul>
-        <p class="links"><a href="it-i-bezpieczenstwo/">Więcej →</a></p>
-      </div>
-      <div class="card">
-        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linejoin="round"><path d="M24 5 40 11v12c0 10-7 17-16 20C15 40 8 33 8 23V11z"/><path d="m17 24 5 5 9-10" stroke="#BF0000" stroke-linecap="round"/></svg>
-        <h3>Bezpieczeństwo IT</h3>
-        <p>Ochrona firmowych danych przed utratą, wirusami i niepowołanym dostępem, ustawiona tak, żeby nie przeszkadzała w pracy.</p>
-        <ul>
-          <li>kopie zapasowe z weryfikacją odtworzenia</li>
-          <li>ochrona przed oszustwami, np. fałszywymi fakturami</li>
-          <li>przegląd IT z raportem i planem działań</li>
-        </ul>
-        <p class="links"><a class="btn btn-line" href="samoocena-it/" data-goatcounter-click="oferta-samoocena" data-goatcounter-title="Samoocena IT (karta Bezpieczeństwo)">Bezpłatna samoocena IT</a> <a href="it-i-bezpieczenstwo/">Więcej →</a></p>
-      </div>
+    <div class="svc">
+      <a class="svc-card" href="strony-internetowe/" data-goatcounter-click="home-karta-strony" data-goatcounter-title="Karta: Strony internetowe (strona główna)">
+        <div class="svc-img"><img src="assets/realizacje/klos-strona.jpg" width="1200" height="667" alt="Strona przykładowego salonu fryzjerskiego z rezerwacją wizyt" loading="lazy"></div>
+        <div class="svc-body">
+          <h3>Strony internetowe</h3>
+          <p>Strona, na której klienci szybko znajdą Twoją ofertę, ceny i kontakt. Jeśli chcesz, z rezerwacją wizyt, noclegów albo lekcji przez internet.</p>
+          <div class="svc-price">Wycena indywidualna</div>
+          <span class="svc-go">Zobacz projekty demonstracyjne →</span>
+        </div>
+      </a>
+      <a class="svc-card" href="programy-na-zamowienie/" data-goatcounter-click="home-karta-programy" data-goatcounter-title="Karta: Programy (strona główna)">
+        <div class="svc-img svc-img-navy"><img src="assets/gm-net-makieta-przeglady-urzadzenia.svg" width="640" height="470" alt="Program do przeglądów i terminów na komputerze i telefonie" loading="lazy"></div>
+        <div class="svc-body">
+          <h3>Programy dla firm</h3>
+          <p>Program do przeglądów, szkoleń, zleceń albo magazynu, dopasowany do tego, jak pracuje Twoja firma. Dane są w jednym miejscu, a pracownicy mniej przepisują.</p>
+          <div class="svc-price">od 5&nbsp;000&nbsp;zł</div>
+          <span class="svc-go">Zobacz, co może obejmować program →</span>
+        </div>
+      </a>
+      <a class="svc-card" href="it-i-bezpieczenstwo/" data-goatcounter-click="home-karta-it" data-goatcounter-title="Karta: IT i bezpieczeństwo (strona główna)">
+        <div class="svc-img svc-img-soft"><img src="assets/raport-przyklad-s3.jpg" width="600" height="849" alt="Strona przykładowego raportu z przeglądu IT z oceną obszarów" loading="lazy"></div>
+        <div class="svc-body">
+          <h3>IT i bezpieczeństwo</h3>
+          <p>Sprawdzam sieć, komputery, kopie zapasowe i zabezpieczenia. Dostajesz raport z oceną i planem, co poprawić najpierw.</p>
+          <div class="svc-price">Przegląd IT od 1&nbsp;190&nbsp;zł</div>
+          <span class="svc-go">Zobacz, jak wygląda przegląd →</span>
+        </div>
+      </a>
     </div>
-    <div class="strip">
-      <p><b>Utrzymanie programu:</b> po wdrożeniu dbam o program i to, od czego zależy jego działanie: aktualizacje, kopie zapasowe, konta użytkowników i współpracę z urządzeniami przy stanowiskach. Program może działać na moim serwerze, z serwerem i powiadomieniami w cenie, albo na serwerze Twojej firmy. Na umowę zlecenie, z zakresem, godzinami dostępności i czasem reakcji ustalonymi w umowie.</p>
-      <a class="btn btn-line" href="programy-na-zamowienie/#utrzymanie">Więcej o utrzymaniu programu</a>
-    </div>
+    <p class="more-links">Nie wiesz, od czego zacząć w IT? <a href="samoocena-it/" data-goatcounter-click="oferta-samoocena" data-goatcounter-title="Samoocena IT (strona główna)">Zrób bezpłatną samoocenę IT (5–7 minut) →</a></p>
   </div>
 </section>
 
-<section id="przyklady" style="padding-top:0">
+<section id="jak-pracuje" class="soft">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Co może obejmować Twój program</h2>
-      <p>Program projektuję wokół sposobu pracy konkretnej firmy albo organizacji. Oto przykładowe obszary, od których można zacząć.</p>
-      <p class="ex-more">Nie wiesz, czy Excel nadal wystarcza do Twojej pracy? <a href="artykuly/excel-czy-wlasny-program.html">Kiedy Excel przestaje wystarczać →</a></p>
-    </div>
-    <div class="examples">
-      <div class="ex"><svg class="ex-ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="25" r="16"/><path d="M24 14v11l7 5M20 4h8"/><circle cx="24" cy="25" r="2.8" fill="#BF0000" stroke="none"/></svg><h3>Przeglądy maszyn i terminy</h3><p>Każdy przegląd, wzorcowanie i inny ważny termin z aktualnym statusem i dokumentami. Program może przypominać o nich z wyprzedzeniem.</p></div>
-      <div class="ex"><svg class="ex-ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="8" width="28" height="34" rx="3"/><path d="M18 18h14M18 25h14M18 32h8"/><circle cx="32" cy="32" r="2.6" fill="#BF0000" stroke="none"/></svg><h3>Obsługa zleceń i serwisu</h3><p>Zlecenia serwisowe, produkcyjne i usługowe oraz zgłoszenia z hali, biura i od klientów w jednej kolejce. Przy każdym widać osobę odpowiedzialną, etap i historię prac.</p></div>
-      <div class="ex"><svg class="ex-ico" viewBox="0 0 48 48" fill="none" stroke="#002540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="17" cy="15" r="7"/><path d="M4 41c0-8 6-14 13-14s13 6 13 14"/><rect x="31" y="13" width="13" height="18" rx="2"/><circle cx="37.5" cy="20" r="2.4" fill="#BF0000" stroke="none"/></svg><h3>Szkolenia i uprawnienia</h3><p>Szkolenia BHP, badania i uprawnienia pracowników z datami ważności. Widać, komu coś wygasa, zanim stanie się to problemem.</p></div>
-    </div>
-    <div class="strip"><p><b>Projekt demonstracyjny:</b> rezerwacja online na stronie firmy w siedmiu branżach, od salonu fryzjerskiego, gabinetu i warsztatu po apartamenty na wynajem i lekcje angielskiego.</p><a class="btn btn-red" href="przyklad-strona-z-rezerwacja/" style="color:#fff" data-goatcounter-click="home-przyklad-rezerwacji" data-goatcounter-title="Przykład rezerwacji (strona główna)">Zobacz przykład</a></div>
-    <p class="ex-more"><a href="programy-na-zamowienie/#przyklady" style="font-weight:700">Więcej przykładów →</a></p>
-  </div>
-</section>
-
-
-
-
-
-
-<section id="jak-pracuje" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Jak to wygląda w praktyce</h2>
+      <h2>Od rozmowy do wdrożenia</h2>
     </div>
     <div class="steps">
-      <div class="step"><h3>Rozmowa</h3><p>Opowiadasz, co w codziennej pracy zabiera czas albo wymaga przepisywania danych. Poznaję Twój sposób pracy.</p></div>
-      <div class="step"><h3>Zakres i wycena</h3><p>Ustalamy, co obejmie pierwsza wersja programu, ile będzie kosztować i kiedy ją dostaniesz, a także sposób kontaktu.</p></div>
-      <div class="step"><h3>Realizacja i wdrożenie</h3><p>Pokazuję działające wersje, a Ty je sprawdzasz. Uruchamiam program i szkolę osobę, która będzie go obsługiwać.</p></div>
-      <div class="step"><h3>Utrzymanie i rozwój</h3><p>Po wdrożeniu korzystasz z programu samodzielnie. Utrzymanie i dalszy rozwój możemy ustalić osobno, gdy będą potrzebne.</p></div>
+      <div class="step"><h3>Rozmowa</h3><p>Opowiadasz, czym zajmuje się Twoja firma i co chcesz usprawnić.</p></div>
+      <div class="step"><h3>Wycena</h3><p>Ustalamy zakres, termin i cenę. Znasz warunki, zanim zacznę pracę.</p></div>
+      <div class="step"><h3>Realizacja</h3><p>Pokazuję postępy, a Ty sprawdzasz, czy wszystko działa tak, jak trzeba.</p></div>
+      <div class="step"><h3>Wdrożenie</h3><p>Uruchamiam rozwiązanie i pokazuję, jak z niego korzystać. Dalszą opiekę ustalamy osobno, jeśli jej potrzebujesz.</p></div>
     </div>
   </div>
 </section>
+
 <section class="about" id="o-mnie">
   <div class="wrap" style="align-items:center">
     <div>
-      <h2>Za GM-NET stoi człowiek, nie agencja</h2>
-      <div class="role" style="margin-bottom:18px">Grzegorz Szczurowski · twórca oprogramowania i konsultant IT</div>
-      <p>Od ponad 20 lat pracuję w IT, a dziś przede wszystkim tworzę programy, które pomagają uporządkować codzienną pracę i ograniczyć ręczne zadania: na etacie dla biura i produkcji zakładu z branży motoryzacyjnej, a jako GM-NET dla małych i średnich firm. Znam IT od strony technicznej i od strony użytkowników, dlatego zaczynam od zrozumienia problemu, który program ma rozwiązać, a dopiero potem piszę kod.</p>
+      <h2>Za GM-NET stoi Grzegorz Szczurowski</h2>
+      <div class="role" style="margin-bottom:18px">Twórca oprogramowania i konsultant IT</div>
+      <p>Od ponad 20 lat pracuję w IT, w tym 15 lat przy obsłudze informatycznej firm. Dziś tworzę programy dla biura i produkcji zakładu z branży motoryzacyjnej, a jako GM-NET pracuję dla małych firm. Najpierw poznaję, jak działa Twoja firma, a dopiero potem proponuję rozwiązanie.</p>
       <div class="facts facts-2" style="margin:24px 0">
-      <div class="fact red"><b>Praktyczne doświadczenie</b><span>15 lat dbałem o IT w firmach klientów i znam ich codzienne problemy.</span></div>
-      <div class="fact"><b>Najpierw proces, potem program</b><span>Rozmawiam z użytkownikami, zanim zaproponuję rozwiązanie.</span></div>
-      <div class="fact"><b>Bez pośredników</b><span>Rozmawiasz z osobą, która projektuje i tworzy program.</span></div>
-      <div class="fact"><b>Jeden wykonawca od początku</b><span>Od pierwszej rozmowy przez projekt po wdrożenie i szkolenie. Dalszy rozwój ustalamy osobno.</span></div>
+      <div class="fact red"><b>20+ lat w IT</b><span>Znam codzienne problemy firm od strony technicznej i od strony użytkowników.</span></div>
+      <div class="fact"><b>Bez pośredników</b><span>Rozmawiasz z osobą, która projektuje i wykonuje pracę.</span></div>
+      <div class="fact"><b>Jedna osoba od początku</b><span>Od pierwszej rozmowy przez realizację po wdrożenie.</span></div>
+      <div class="fact"><b>Jasne zasady</b><span>Umowa o dzieło albo zlecenie, rachunek bez VAT.</span></div>
       </div>
-      <p><a class="btn btn-li" href="o-mnie/">Więcej o mnie i moim doświadczeniu</a></p>
+      <p><a class="btn btn-li" href="o-mnie/">Więcej o mnie</a></p>
     </div>
     <img class="portrait" src="assets/grzegorz-szczurowski.jpg" alt="Grzegorz Szczurowski" width="600" height="800">
   </div>
 </section>
-<section id="wspolpraca">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Na jakich zasadach</h2>
-      <p>Przyjmuję tyle zleceń, ile mogę rzetelnie zrealizować w uzgodnionym terminie. Zakres, harmonogram i sposób rozliczenia ustalamy przed rozpoczęciem pracy.</p>
-    </div>
-    <div class="coop">
-      <div class="box" style="background:var(--bg-soft); border-color:var(--bg-soft)">
-        <h3>Formy współpracy</h3>
-        <ul>
-          <li><b>Umowa o dzieło:</b> konkretny program albo przegląd IT z raportem, z ustalonym zakresem.</li>
-          <li><b>Umowa zlecenie:</b> utrzymanie i dalszy rozwój programu, który przygotowałem, albo utrzymanie rozwiązania, które prowadzę, np. rezerwacji wizyt online, z miesięcznym wynagrodzeniem. Zakres i czas reakcji ustalamy w umowie.</li>
-          <li><b>Rozliczenie:</b> rachunek do umowy, bez faktury VAT, bo nie prowadzę działalności gospodarczej.</li>
-          <li><b>Prawa do programu:</b> korzystasz z programu na podstawie licencji opisanej w umowie, a dane Twojej firmy pozostają do Twojej dyspozycji. Przekazanie kodu źródłowego i autorskich praw majątkowych jest możliwe jako dodatkowa opcja, po uzgodnieniu warunków.</li>
-        </ul>
-      </div>
-      <div class="box" style="background:var(--bg-soft); border-color:var(--bg-soft)">
-        <h3>Kiedy i gdzie</h3>
-        <ul>
-          <li><b>Terminy:</b> harmonogram ustalamy indywidualnie przed rozpoczęciem.</li>
-          <li><b>Zdalnie:</b> cała Polska.</li>
-          <li><b>Na miejscu:</b> Dzierżoniów i okolice: Bielawa, Pieszyce, Świdnica, Świebodzice, Wałbrzych, Nowa Ruda, Kłodzko, Ząbkowice Śląskie.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+
 <section class="faq" id="faq">
   <div class="wrap">
     <div class="sec-head">
       <h2>Najczęstsze pytania</h2>
     </div>
-    <details><summary>Ile kosztuje program na zamówienie?</summary><p>Koszt zależy od zakresu. Prosty program do jednego zadania, np. pilnowania przeglądów, kosztuje zwykle od 5 000 zł. Przed rozpoczęciem dostajesz wycenę. Jeśli program ma obsługiwać kilka zadań, pracę możemy podzielić na etapy. Po każdym masz działający program. Orientacyjne ceny znajdziesz w <a href="cennik/">cenniku</a>, a więcej w artykule <a href="artykuly/ile-kosztuje-program-na-zamowienie.html">Ile kosztuje program na zamówienie?</a></p></details>
-    <details><summary>Czy to nie za duży wydatek dla takiej firmy jak nasza?</summary><p>Nie musi być. Program często się zwraca, jeśli pracownicy regularnie tracą czas na przepisywanie danych i ręczne raporty. Jeśli w Twoim przypadku nie będzie się opłacał, powiem to wprost. Więcej w artykule <a href="artykuly/excel-czy-wlasny-program.html">Excel czy własny program? Kiedy arkusz przestaje wystarczać</a>.</p></details>
-    <details><summary>Czy wystawiasz fakturę?</summary><p>Nie wystawiam faktur VAT, bo nie prowadzę działalności gospodarczej. Pracujemy na podstawie umowy o dzieło albo umowy zlecenia, a do umowy dostajesz rachunek.</p></details>
-    <details><summary>Czy program i dane będą należeć do naszej firmy?</summary><p>Dane Twojej firmy pozostają do Twojej dyspozycji: zachowujesz do nich dostęp i możliwość eksportu, także po zakończeniu współpracy. Do programu dostajesz licencję na korzystanie z niego w Twojej firmie; jej zakres, czas trwania i zasady utrzymania określamy w umowie. Kod źródłowy i autorskie prawa majątkowe do oprogramowania, które tworzę, standardowo zostają u mnie. Jeśli chcesz rozwijać program samodzielnie albo z innym wykonawcą, możemy uzgodnić ich przekazanie na odrębnych warunkach i za dodatkowym wynagrodzeniem. Więcej w artykule <a href="artykuly/kto-jest-wlascicielem-programu-i-danych.html">Kto jest właścicielem programu i danych?</a></p></details>
-    <details><summary>Czy możemy zobaczyć coś, co już zrobiłeś?</summary><p>Tak. Już teraz możesz zobaczyć <a href="przyklad-strona-z-rezerwacja/">projekt demonstracyjny rezerwacji online (wizyty, noclegi i lekcje)</a> i <a href="przyklad-raportu-z-przegladu-it.pdf" target="_blank" rel="noopener">przykładowy raport z przeglądu IT (PDF)</a>. Na rozmowie pokażę też przykładowe ekrany i opowiem o programach, które tworzę w pracy zawodowej, w zakresie, na jaki pozwala poufność.</p></details>
-    <details><summary>Czy musisz przyjechać do naszej firmy?</summary><p>Nie zawsze. Większość pracy robię zdalnie, a w Dzierżoniowie i okolicy przyjeżdżam, gdy wymaga tego projekt, np. przy przeglądzie IT albo wdrożeniu programu. Na początek wystarczy rozmowa: opisz problem, a ustalimy, czy zacząć od programu, czy od przeglądu IT.</p></details>
-    <p class="ex-more" style="margin-top:18px">Więcej pytań: <a href="programy-na-zamowienie/#faq" style="font-weight:700">o programy</a> · <a href="it-i-bezpieczenstwo/#faq" style="font-weight:700">o infrastrukturę IT</a> · <a href="it-i-bezpieczenstwo/#faq" style="font-weight:700">o bezpieczeństwo IT i przegląd</a></p>
+    <details><summary>Ile kosztują Twoje usługi?</summary><p>Stronę internetową wyceniam indywidualnie. Program do jednego zadania kosztuje zwykle od 5 000 zł, a przegląd IT od 1 190 zł. Przed rozpoczęciem zawsze dostajesz wycenę. Szczegóły znajdziesz w <a href="cennik/">cenniku</a>.</p></details>
+    <details><summary>Czy wystawiasz fakturę?</summary><p>Nie prowadzę działalności gospodarczej, więc pracujemy na umowę o dzieło albo zlecenie, a do umowy dostajesz rachunek bez VAT.</p></details>
+    <details><summary>Czy możemy zobaczyć, co już zrobiłeś?</summary><p>Tak. Możesz zobaczyć <a href="strony-internetowe/#projekty">projekty demonstracyjne stron z rezerwacją</a> i <a href="przyklad-raportu-z-przegladu-it.pdf" target="_blank" rel="noopener">przykładowy raport z przeglądu IT (PDF)</a>. Na rozmowie pokażę też ekrany programów, w zakresie, na jaki pozwala poufność.</p></details>
   </div>
 </section>
+
 <section id="artykuly">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Warto przeczytać</h2>
-      <p>Praktyczne porady o programach dla firm, infrastrukturze i bezpieczeństwie IT.</p>
+      <h2>Poradniki</h2>
+      <p>Praktyczne artykuły dla właścicieli małych firm.</p>
     </div>
     <div class="articles home-art">
       <a class="art art-prog art-feat f-excel" href="artykuly/excel-czy-wlasny-program.html"><div class="cat">Programy dla firm</div><h3>Excel czy własny program? Kiedy arkusz przestaje wystarczać</h3><p>Na początek Excel w zupełności wystarcza. Po czym poznać, że arkusz zaczyna przeszkadzać w pracy, co mówią badania o błędach w arkuszach i kiedy pora na własny program?</p><span class="go">Czytaj artykuł →</span></a>
-      <a class="art art-prog" href="artykuly/gotowy-program-czy-na-zamowienie.html"><div class="cat">Programy dla firm</div><h3>Gotowy program czy program na zamówienie? Co wybrać dla firmy?</h3><span class="go">Czytaj artykuł →</span></a>
       <a class="art art-prog" href="artykuly/ile-kosztuje-program-na-zamowienie.html"><div class="cat">Programy dla firm</div><h3>Ile kosztuje program na zamówienie i od czego zależy cena?</h3><span class="go">Czytaj artykuł →</span></a>
+      <a class="art art-sec" href="artykuly/kopie-zapasowe-w-malej-firmie.html"><div class="cat">Bezpieczeństwo IT</div><h3>Kopie zapasowe w małej firmie. Jak sprawdzić, czy można odzyskać dane?</h3><span class="go">Czytaj artykuł →</span></a>
     </div>
-    <p class="all-art"><a href="artykuly/">Wszystkie artykuły (11) →</a></p>
+    <p class="all-art"><a href="artykuly/">Wszystkie artykuły →</a></p>
   </div>
 </section>
 <section class="contact" id="kontakt">
   <div class="wrap">
     <div>
       <div class="eyebrow">Kontakt</div>
-      <h2>Porozmawiajmy o tym, co chcesz usprawnić</h2>
-      <p>Zadzwoń albo napisz kilka zdań: co chcesz usprawnić, ilu osób to dotyczy i jak dziś wygląda ta praca. Powiem, czy i jak mogę pomóc. Odpowiadam zwykle w ciągu jednego dnia roboczego.</p>
+      <h2>Porozmawiajmy o Twojej firmie</h2>
+      <p>Zadzwoń albo napisz kilka zdań: czym zajmuje się Twoja firma i czego potrzebujesz: strony, programu czy przeglądu IT. Powiem, co mogę zaproponować. Odpowiadam zwykle w ciągu jednego dnia roboczego.</p>
       <div class="cta">
         <a class="btn btn-red" href="#kontakt" data-c="tel" data-fixed="Zadzwoń" data-goatcounter-click="tel-kontakt" data-goatcounter-title="Zadzwoń (Kontakt)">Zadzwoń</a>
         <a class="btn btn-ghost" href="#kontakt" data-c="mail" data-fixed="Napisz e-mail" data-goatcounter-click="mail-kontakt" data-goatcounter-title="E-mail (Kontakt)">Napisz e-mail</a>
