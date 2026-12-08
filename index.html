@@ -69,16 +69,16 @@
     </div>
     <figure class="shot dev" id="shot" aria-label="Przykładowe ekrany programów na komputerze i telefonie">
       <div class="shot-stage">
-        <img class="on" src="assets/gm-net-makieta-przeglady-urzadzenia.svg" width="640" height="470" data-cap="Przykładowy ekran: przeglądy, wzorcowanie i przypomnienia" alt="Program do przeglądów i terminów na komputerze i telefonie: lista urządzeń z numerami seryjnymi, terminami i statusami oraz przypomnienie o zbliżającym się przeglądzie">
-        <img src="assets/gm-net-makieta-wizyty-urzadzenia.svg" width="640" height="470" data-cap="Przykładowy ekran: rezerwacje wizyt z przypomnieniem SMS" alt="Program do rezerwacji wizyt w gabinecie na komputerze i telefonie: plan dnia z godzinami, pacjentami i statusami potwierdzenia oraz informacja o wysłanych przypomnieniach SMS" aria-hidden="true">
-        <img src="assets/gm-net-makieta-delegacje-urzadzenia.svg" width="640" height="470" data-cap="Przykładowy ekran: delegacje pracowników i ich rozliczanie" alt="Program do delegacji pracowników na komputerze i telefonie: lista wyjazdów z celem, terminem i statusem akceptacji lub rozliczenia" aria-hidden="true">
+        <img class="on" src="assets/gm-net-makieta-zlecenia-urzadzenia.svg" width="640" height="470" data-cap="Przykładowy ekran: zlecenia serwisowe i montażowe" alt="Program do obsługi zleceń na komputerze i telefonie: lista zleceń z klientem, terminem i statusem oraz informacja o zdjęciach dodanych z telefonu">
+        <img src="assets/gm-net-makieta-przeglady-urzadzenia.svg" width="640" height="470" data-cap="Przykładowy ekran: przeglądy maszyn, wzorcowanie i UDT" alt="Program do przeglądów i terminów na komputerze i telefonie: lista urządzeń z czynnością, terminem i statusem oraz przypomnienie o zbliżającym się przeglądzie" aria-hidden="true">
+        <img src="assets/gm-net-makieta-uprawnienia-urzadzenia.svg" width="640" height="470" data-cap="Przykładowy ekran: szkolenia BHP, badania i uprawnienia" alt="Program do uprawnień pracowników na komputerze i telefonie: lista pracowników z uprawnieniem, datą ważności i statusem oraz przypomnienie o kończącym się uprawnieniu" aria-hidden="true">
       </div>
       <div class="shot-nav">
-        <button type="button" aria-label="Pokaż: przeglądy i terminy" aria-pressed="true"></button>
-        <button type="button" aria-label="Pokaż: rezerwacje wizyt" aria-pressed="false"></button>
-        <button type="button" aria-label="Pokaż: delegacje pracowników" aria-pressed="false"></button>
+        <button type="button" aria-label="Pokaż: zlecenia i serwis" aria-pressed="true"></button>
+        <button type="button" aria-label="Pokaż: przeglądy i terminy" aria-pressed="false"></button>
+        <button type="button" aria-label="Pokaż: uprawnienia zespołu" aria-pressed="false"></button>
       </div>
-      <figcaption aria-live="polite">Przykładowy ekran: przeglądy, wzorcowanie i przypomnienia</figcaption>
+      <figcaption aria-live="polite">Przykładowy ekran: zlecenia serwisowe i montażowe</figcaption>
       <script>(function(){var f=document.getElementById("shot"),im=f.querySelectorAll(".shot-stage img"),bt=f.querySelectorAll(".shot-nav button"),cp=f.querySelector("figcaption"),i=0,t=null,still=window.matchMedia("(prefers-reduced-motion: reduce)").matches;function go(n){im[i].classList.remove("on");im[i].setAttribute("aria-hidden","true");bt[i].setAttribute("aria-pressed","false");i=(n+im.length)%im.length;im[i].classList.add("on");im[i].removeAttribute("aria-hidden");bt[i].setAttribute("aria-pressed","true");cp.textContent=im[i].getAttribute("data-cap");}function play(){if(still||t)return;t=setInterval(function(){go(i+1);},6000);}function stop(){clearInterval(t);t=null;}bt.forEach(function(b,n){b.addEventListener("click",function(){go(n);stop();play();});});f.addEventListener("mouseenter",stop);f.addEventListener("mouseleave",play);f.addEventListener("focusin",stop);f.addEventListener("focusout",play);document.addEventListener("visibilitychange",function(){document.hidden?stop():play();});play();})();</script>
     </figure>
   </div>

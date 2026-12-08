@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" font-family="Segoe UI, Calibri, Arial, sans-serif">
+<title>Przykładowy ekran programu: szkolenia BHP, badania i uprawnienia</title>
+<defs><clipPath id="w"><rect width="560" height="420" rx="14"/></clipPath></defs>
+<g clip-path="url(#w)">
+<rect width="560" height="420" fill="#fff"/><rect width="560" height="56" fill="#F4F6F9"/><line x1="0" y1="56" x2="560" y2="56" stroke="#DCE2EA"/>
+<g transform="translate(18 16) scale(0.24)"><polyline points="37,24 13,50 37,76" fill="none" stroke="#002540" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><polyline points="63,24 87,50 63,76" fill="none" stroke="#002540" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="50" r="9" fill="#BF0000"/></g><text x="52" y="33" font-size="15" font-weight="700" fill="#002540">Uprawnienia zespołu</text>
+<rect x="290" y="15" width="150" height="26" rx="6" fill="#fff" stroke="#DCE2EA"/><circle cx="305" cy="27" r="4.5" fill="none" stroke="#8a96a5" stroke-width="1.6"/><line x1="308.5" y1="30.5" x2="312" y2="34" stroke="#8a96a5" stroke-width="1.6" stroke-linecap="round"/><text x="320" y="32" font-size="11.5" fill="#8a96a5">Szukaj pracownika</text>
+<rect x="450" y="15" width="92" height="26" rx="6" fill="#002540"/><text x="496" y="32" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">+ Pracownik</text>
+<g font-size="11.5" fill="#5d6977">
+<rect x="20" y="72" width="164" height="58" rx="8" fill="#FDF2F2" stroke="#F3C9C9"/><text x="34" y="94">Wygasłe</text><text x="34" y="120" font-size="22" font-weight="700" fill="#BF0000">1</text>
+<rect x="198" y="72" width="164" height="58" rx="8" fill="#fff" stroke="#DCE2EA"/><text x="212" y="94">W ciągu 30 dni</text><text x="212" y="120" font-size="22" font-weight="700" fill="#B45309">3</text>
+<rect x="376" y="72" width="164" height="58" rx="8" fill="#fff" stroke="#DCE2EA"/><text x="390" y="94">Ważne</text><text x="390" y="120" font-size="22" font-weight="700" fill="#002540">41</text>
+</g>
+<g font-size="10" font-weight="700" fill="#8a96a5" letter-spacing=".8">
+<text x="20" y="156">PRACOWNIK</text><text x="228" y="156">UPRAWNIENIE</text><text x="356" y="156">WAŻNE DO</text><text x="448" y="156">STATUS</text>
+</g>
+<line x1="20" y1="164" x2="540" y2="164" stroke="#DCE2EA"/>
+<g font-size="12.5" fill="#2B2B2B">
+<rect x="20" y="165" width="520" height="37" fill="#FDF7F7"/><text x="20" y="182" font-weight="600" fill="#002540">Jan M.</text><text x="20" y="196" font-size="10.5" fill="#8a96a5">Monter · Brygada 1</text><text x="228" y="188">Badania lekarskie</text><text x="356" y="188">05.12.2026</text>
+<rect x="448" y="174" width="92" height="20" rx="10" fill="#FDECEC"/><text x="494" y="188" font-size="11" font-weight="700" fill="#BF0000" text-anchor="middle">Wygasłe</text>
+<line x1="20" y1="202" x2="540" y2="202" stroke="#EEF1F5"/>
+<text x="20" y="219" font-weight="600" fill="#002540">Piotr S.</text><text x="20" y="233" font-size="10.5" fill="#8a96a5">Magazynier · Magazyn</text><text x="228" y="225">Wózki widłowe UDT</text><text x="356" y="225">19.12.2026</text>
+<rect x="448" y="211" width="92" height="20" rx="10" fill="#FEF3E2"/><text x="494" y="225" font-size="11" font-weight="700" fill="#B45309" text-anchor="middle">Za 11 dni</text>
+<line x1="20" y1="239" x2="540" y2="239" stroke="#EEF1F5"/>
+<text x="20" y="256" font-weight="600" fill="#002540">Ewa L.</text><text x="20" y="270" font-size="10.5" fill="#8a96a5">Księgowa · Biuro</text><text x="228" y="262">Szkolenie BHP</text><text x="356" y="262">31.12.2026</text>
+<rect x="448" y="248" width="92" height="20" rx="10" fill="#FEF3E2"/><text x="494" y="262" font-size="11" font-weight="700" fill="#B45309" text-anchor="middle">Za 23 dni</text>
+<line x1="20" y1="276" x2="540" y2="276" stroke="#EEF1F5"/>
+<text x="20" y="293" font-weight="600" fill="#002540">Krzysztof D.</text><text x="20" y="307" font-size="10.5" fill="#8a96a5">Elektryk · Brygada 2</text><text x="228" y="299">SEP do 1 kV</text><text x="356" y="299">14.01.2027</text>
+<rect x="448" y="285" width="92" height="20" rx="10" fill="#E8EEF5"/><text x="494" y="299" font-size="11" font-weight="700" fill="#002540" text-anchor="middle">Zapisany</text>
+<line x1="20" y1="313" x2="540" y2="313" stroke="#EEF1F5"/>
+<text x="20" y="330" font-weight="600" fill="#002540">Marta B.</text><text x="20" y="344" font-size="10.5" fill="#8a96a5">Spawacz · Hala 1</text><text x="228" y="336">Spawanie MAG</text><text x="356" y="336">18.06.2027</text>
+<rect x="448" y="322" width="92" height="20" rx="10" fill="#E8F3EC"/><text x="494" y="336" font-size="11" font-weight="700" fill="#1F6B45" text-anchor="middle">Ważne</text>
+</g>
+<rect x="20" y="362" width="520" height="40" rx="8" fill="#002540"/>
+<g transform="translate(36 372)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h12l-1.6-2.2V8a4.4 4.4 0 0 0-8.8 0v3.8z"/><path d="M8.4 16.8a1.8 1.8 0 0 0 3.2 0"/></g><circle cx="51" cy="373" r="3.5" fill="#FF4D4D"/>
+<text x="64" y="386" font-size="12.5" fill="#fff"><tspan font-weight="700">Przypomnienie wysłane:</tspan> Piotr S., uprawnienia UDT ważne do 19.12</text>
+</g>
+</svg>
