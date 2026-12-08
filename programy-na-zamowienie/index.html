@@ -44,7 +44,7 @@
 <link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
 <link rel="stylesheet" href="../assets/gm-net.css?v=27">
-<style>@media (max-width: 760px) { a.deploy { grid-template-columns: 1fr !important; padding: 18px !important; } }</style>
+<style>.hero .shot.dev { max-width: 600px; } .hero .shot.dev .shot-stage { aspect-ratio: 640 / 470; } .hero .shot.dev img { box-shadow: none; border-radius: 0; }</style>
 </head>
 <body>
 
@@ -79,7 +79,18 @@
       </div>
       <p class="note"><b>Nie musisz zamawiać wszystkiego od razu.</b> Program możemy przygotować etapami, a po każdym masz działający program.</p>
     </div>
-    <img class="mark" src="../assets/gm-net-znak-ciemne-tlo.svg" alt="">
+    <figure class="shot dev" id="shot" aria-label="Przykładowe ekrany programów na komputerze, tablecie i telefonie">
+      <div class="shot-stage">
+        <img class="on" src="../assets/gm-net-makieta-przeglady-urzadzenia.svg" width="640" height="470" data-cap="Przykładowy ekran: przeglądy, wzorcowanie i przypomnienia" alt="Program do przeglądów i terminów na komputerze, tablecie i telefonie: lista urządzeń z terminami i statusami oraz przypomnienie o zbliżającym się przeglądzie">
+        <img src="../assets/gm-net-makieta-delegacje-urzadzenia.svg" width="640" height="470" data-cap="Przykładowy ekran: delegacje pracowników i ich rozliczanie" alt="Program do delegacji pracowników na komputerze, tablecie i telefonie: lista wyjazdów z celem, terminem i statusem akceptacji lub rozliczenia" aria-hidden="true">
+      </div>
+      <div class="shot-nav">
+        <button type="button" aria-label="Pokaż: przeglądy i terminy" aria-pressed="true"></button>
+        <button type="button" aria-label="Pokaż: delegacje pracowników" aria-pressed="false"></button>
+      </div>
+      <figcaption aria-live="polite">Przykładowy ekran: przeglądy, wzorcowanie i przypomnienia</figcaption>
+      <script>(function(){var f=document.getElementById("shot"),im=f.querySelectorAll(".shot-stage img"),bt=f.querySelectorAll(".shot-nav button"),cp=f.querySelector("figcaption"),i=0,t=null,still=window.matchMedia("(prefers-reduced-motion: reduce)").matches;function go(n){im[i].classList.remove("on");im[i].setAttribute("aria-hidden","true");bt[i].setAttribute("aria-pressed","false");i=(n+im.length)%im.length;im[i].classList.add("on");im[i].removeAttribute("aria-hidden");bt[i].setAttribute("aria-pressed","true");cp.textContent=im[i].getAttribute("data-cap");}function play(){if(still||t)return;t=setInterval(function(){go(i+1);},6000);}function stop(){clearInterval(t);t=null;}bt.forEach(function(b,n){b.addEventListener("click",function(){go(n);stop();play();});});f.addEventListener("mouseenter",stop);f.addEventListener("mouseleave",play);f.addEventListener("focusin",stop);f.addEventListener("focusout",play);document.addEventListener("visibilitychange",function(){document.hidden?stop():play();});play();})();</script>
+    </figure>
   </div>
 </div>
 
