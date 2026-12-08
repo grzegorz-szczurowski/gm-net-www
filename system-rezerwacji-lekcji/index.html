@@ -19,7 +19,7 @@
 <link rel="icon" href="../assets/favicon.ico" sizes="any">
 <link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
-<link rel="stylesheet" href="../assets/gm-net.css?v=24">
+<link rel="stylesheet" href="../assets/gm-net.css?v=25">
 <style>
   /* Podstrona przykladu: zrzuty ekranu w ramkach przegladarki i telefonu (jak /przyklad-strona-z-rezerwacja/). */
   .hero.sub .phone-hero { justify-self: center; width: min(260px, 70%); }
@@ -53,7 +53,8 @@
     <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg class="i-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="i-close" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="menu-txt">Menu</span></button>
     <nav id="menu" aria-label="Menu główne">
-      <a href="../programy-na-zamowienie/" style="color:var(--navy);font-weight:700">Programy</a>
+      <a href="../strony-internetowe/" style="color:var(--navy);font-weight:700">Strony internetowe</a>
+      <a href="../programy-na-zamowienie/">Programy</a>
       <a href="../infrastruktura-it/">Infrastruktura IT</a>
       <a href="../bezpieczenstwo-it/">Bezpieczeństwo IT</a>
       <a href="../cennik/">Cennik</a>
@@ -63,13 +64,13 @@
       <a class="btn btn-red" href="#kontakt">Kontakt</a>
     </nav>
   </div>
-  <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector(".menu-btn"),n=h.querySelector("nav"),t=b.querySelector(".menu-txt"),bd=null;h.classList.add("menu-ready");function set(o){n.classList.toggle("open",o);h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");t.textContent=o?"Zamknij":"Menu";document.documentElement.style.overflow=o?"hidden":"";if(o&&!bd){bd=document.createElement("div");bd.className="menu-backdrop";bd.addEventListener("click",function(){set(false);});document.body.appendChild(bd);}else if(!o&&bd){bd.remove();bd=null;}}b.addEventListener("click",function(){set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){set(false);b.focus();}});var mq=window.matchMedia("(min-width: 901px)");if(mq.addEventListener)mq.addEventListener("change",function(m){if(m.matches)set(false);});})();</script>
+  <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector(".menu-btn"),n=h.querySelector("nav"),t=b.querySelector(".menu-txt"),bd=null;h.classList.add("menu-ready");function set(o){n.classList.toggle("open",o);h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");t.textContent=o?"Zamknij":"Menu";document.documentElement.style.overflow=o?"hidden":"";if(o&&!bd){bd=document.createElement("div");bd.className="menu-backdrop";bd.addEventListener("click",function(){set(false);});document.body.appendChild(bd);}else if(!o&&bd){bd.remove();bd=null;}}b.addEventListener("click",function(){set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){set(false);b.focus();}});var mq=window.matchMedia("(min-width: 1081px)");if(mq.addEventListener)mq.addEventListener("change",function(m){if(m.matches)set(false);});})();</script>
 </header>
 
 <div class="hero sub">
   <div class="wrap">
     <div>
-      <div class="crumbs"><a href="../">Strona główna</a> › <a href="../programy-na-zamowienie/">Programy na zamówienie</a> › <a href="../przyklad-strona-z-rezerwacja/">Przykład: strona z rezerwacją</a> › Lekcje</div>
+      <div class="crumbs"><a href="../">Strona główna</a> › <a href="../strony-internetowe/">Strony internetowe</a> › <a href="../przyklad-strona-z-rezerwacja/">Przykład: strona z rezerwacją</a> › Lekcje</div>
       <div class="eyebrow">Projekt demonstracyjny</div>
       <h1>Rezerwacja lekcji i konsultacji online</h1>
       <p>Dla lektora, korepetytora albo konsultanta, który pracuje sam. Uczeń zaczyna od bezpłatnej konsultacji, potem sam rezerwuje lekcje online albo stacjonarne i dostaje link do zajęć e-mailem. Lektor ma w jednym miejscu tydzień, pakiety lekcji, płatności i podsumowania. Przykład pokazuję na fikcyjnej lektorce angielskiego Hannie Wilk.</p>
