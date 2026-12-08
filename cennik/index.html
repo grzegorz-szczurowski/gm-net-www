@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cennik – GM-NET</title>
-<meta name="description" content="Cennik GM-NET: programy na zamówienie od 5 000 zł, utrzymanie programu z serwerem od 390 zł miesięcznie, przegląd IT od 1 190 zł, prace IT 140 zł za godzinę. Rachunek bez VAT.">
+<meta name="description" content="Cennik GM-NET: programy na zamówienie od 5 000 zł, utrzymanie programu od 290 zł miesięcznie, przegląd IT od 1 190 zł, prace IT 140 zł za godzinę. Rachunek bez VAT.">
 <link rel="canonical" href="https://www.gm-net.pl/cennik/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:url" content="https://www.gm-net.pl/cennik/">
 <meta property="og:site_name" content="GM-NET">
 <meta property="og:title" content="Cennik – GM-NET">
-<meta property="og:description" content="Cennik GM-NET: programy na zamówienie od 5 000 zł, utrzymanie programu z serwerem od 390 zł miesięcznie, przegląd IT od 1 190 zł, prace IT 140 zł za godzinę. Rachunek bez VAT.">
+<meta property="og:description" content="Cennik GM-NET: programy na zamówienie od 5 000 zł, utrzymanie programu od 290 zł miesięcznie, przegląd IT od 1 190 zł, prace IT 140 zł za godzinę. Rachunek bez VAT.">
 <meta property="og:image" content="https://www.gm-net.pl/assets/og-image.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
 <link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Cennik","url":"https://www.gm-net.pl/cennik/","inLanguage":"pl","dateModified":"2026-12-08","description":"Cennik GM-NET: programy na zamówienie od 5 000 zł, utrzymanie programu z serwerem od 390 zł miesięcznie, przegląd IT od 1 190 zł, prace IT 140 zł za godzinę. Rachunek bez VAT.","publisher":{"@type":"Organization","name":"GM-NET","url":"https://www.gm-net.pl/"}}
+{"@context":"https://schema.org","@type":"WebPage","name":"Cennik","url":"https://www.gm-net.pl/cennik/","inLanguage":"pl","dateModified":"2026-12-08","description":"Cennik GM-NET: programy na zamówienie od 5 000 zł, utrzymanie programu od 290 zł miesięcznie, przegląd IT od 1 190 zł, prace IT 140 zł za godzinę. Rachunek bez VAT.","publisher":{"@type":"Organization","name":"GM-NET","url":"https://www.gm-net.pl/"}}
 </script>
 <link rel="stylesheet" href="../assets/gm-net.css?v=24">
 <style>.doc main .faq{background:none}.doc main .faq details p{margin:0}
@@ -50,22 +50,26 @@
 .doc .cmp-opts div:first-child{border-color:var(--navy);box-shadow:inset 0 3px 0 var(--navy)}
 .doc .cmp-opts b{display:block;font-family:var(--head);font-size:22px;color:var(--navy);line-height:1.2}
 .doc .cmp-opts span{font-size:14px;color:var(--muted)}
-.doc .calc{border:1px solid var(--line);border-radius:14px;background:var(--bg-soft);padding:22px 24px;margin:0 0 22px;text-align:center}
-.doc main p.calc-h{margin:0 0 4px;font-family:var(--head);font-weight:700;color:var(--navy);font-size:19px}
-.doc main p.calc-lbl{margin:0 0 12px;font-size:15px;color:var(--muted)}
-.doc .calc-opts{display:inline-flex;gap:6px;background:#fff;border:1px solid var(--line);border-radius:30px;padding:4px;flex-wrap:wrap;justify-content:center}
-.doc .calc-opts label{position:relative;cursor:pointer}
-.doc .calc-opts input{position:absolute;opacity:0;width:1px;height:1px}
-.doc .calc-opts span{display:block;padding:8px 18px;border-radius:24px;font-size:15px;font-weight:600;color:var(--navy);transition:.15s}
-.doc .calc-opts label:hover span{background:var(--bg-soft)}
-.doc .calc-opts input:checked+span{background:var(--navy);color:#fff}
-.doc .calc-opts input:focus-visible+span{outline:3px solid var(--red-light);outline-offset:2px}
-.doc .calc-out{margin:18px 0 6px;color:var(--muted);font-size:16px}
-.doc .calc-out b{display:block;font-family:var(--head);font-size:36px;line-height:1.15;color:var(--navy)}
-.doc .calc-out span{display:block;font-size:14px;margin-top:4px}
-.doc main a.calc-cta{display:inline-block;margin-top:8px;font-weight:700;text-decoration:none}
-.doc main a.calc-cta:hover{text-decoration:underline}
-@media (max-width:600px){.doc .calc{padding:18px 14px}.doc .calc-opts{display:flex}.doc .calc-opts label{flex:1}.doc .calc-opts span{padding:8px 6px;font-size:14px}.doc .calc-out b{font-size:30px}}
+.doc .tabs{display:flex;gap:4px;border-bottom:2px solid var(--line);margin:24px 0 0}
+.doc .tabs[hidden]{display:none}
+.doc .tabs button{font-family:var(--head);font-weight:700;font-size:16px;color:var(--muted);background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:10px 18px;cursor:pointer;line-height:1.3}
+.doc .tabs button:hover{color:var(--navy)}
+.doc .tabs button[aria-selected="true"]{color:var(--navy);border-bottom-color:var(--red)}
+.doc .tabs button:focus-visible{outline:3px solid var(--red-light);outline-offset:2px;border-radius:4px}
+.doc .tabpan .cmp-wrap{margin-top:18px}
+.doc table.cmp3 col.c1{width:37%}
+.doc table.cmp3 .cmp-price{font-size:25px}
+.doc table.cmp3 thead th{padding:20px 10px 18px;font-size:16px}
+@media (max-width:600px){
+.doc .tabs button{flex:1;font-size:14px;padding:10px 6px}
+.doc table.cmp3 col.c1{width:31%}
+.doc table.cmp3 thead th{padding:14px 3px 12px;font-size:13px}
+.doc table.cmp3 .cmp-price{font-size:16px}
+.doc table.cmp3 .cmp-sub{display:none}
+.doc table.cmp3 .cmp-tag{font-size:10px;padding:3px 6px;letter-spacing:.05em}
+.doc table.cmp3 tbody th{padding:9px 8px;font-size:13px}
+.doc table.cmp3 tbody td{padding:9px 3px;font-size:12.5px}
+}
 .doc main p.cmp-note{margin:-8px 0 22px;font-size:15px;color:var(--muted)}
 .doc main p.toc{font-size:15px;color:var(--muted);margin:-18px 0 8px}
 .doc main p.toc a{white-space:nowrap}
@@ -128,42 +132,70 @@
     <p>Zmiany i rozbudowę programu, który już działa, rozliczam według stawki 170&nbsp;zł za godzinę. Od czego zależy cena programu, opisuję w artykule <a href="../artykuly/ile-kosztuje-program-na-zamowienie.html">Ile kosztuje program na zamówienie?</a></p>
 
     <h2 id="utrzymanie">Utrzymanie programu</h2>
-    <p>Po odbiorze program pracuje w Twojej firmie każdego dnia. W ramach utrzymania poprawiam błędy, instaluję aktualizacje, pilnuję kopii zapasowych i odbieram zgłoszenia. W tej samej miesięcznej cenie masz serwer i powiadomienia. Dotyczy tylko programów, które przygotowałem.</p>
+    <p>Po odbiorze program pracuje w Twojej firmie każdego dnia. W ramach utrzymania poprawiam błędy, instaluję aktualizacje, pilnuję kopii zapasowych i odbieram zgłoszenia. Program może działać na moim serwerze albo na serwerze Twojej firmy. Dotyczy tylko programów, które przygotowałem.</p>
+    <div class="tabs" role="tablist" aria-label="Gdzie działa program" hidden>
+      <button type="button" role="tab" id="tab-moj" aria-selected="true" aria-controls="pan-moj">Na moim serwerze</button>
+      <button type="button" role="tab" id="tab-twoj" aria-selected="false" aria-controls="pan-twoj" tabindex="-1">Na serwerze Twojej firmy</button>
+    </div>
+
+    <section class="tabpan" id="pan-moj" role="tabpanel" aria-labelledby="tab-moj">
+    <h3 class="tab-h">Na moim serwerze</h3>
     <div class="cmp-wrap">
-    <table class="cmp">
-      <caption>Porównanie: bez utrzymania i z utrzymaniem</caption>
-      <colgroup><col class="c1"><col><col></colgroup>
+    <table class="cmp cmp3">
+      <caption>Utrzymanie programu na moim serwerze</caption>
+      <colgroup><col class="c1"><col><col><col></colgroup>
       <thead><tr>
         <th scope="col"><span class="sr">Zakres</span></th>
-        <th scope="col">Bez utrzymania<span class="cmp-price">0&nbsp;zł</span><span class="cmp-sub">serwer i pomoc opłacasz osobno</span></th>
-        <th scope="col" class="hl"><span class="cmp-tag">Polecam</span>Utrzymanie<span class="cmp-price">390&nbsp;zł<small> / mies.</small></span><span class="cmp-sub">z serwerem i powiadomieniami</span></th>
+        <th scope="col">Podstawowy<span class="cmp-price">390&nbsp;zł<small> / mies.</small></span><span class="cmp-sub">program działa stabilnie, zmiany rzadko</span></th>
+        <th scope="col" class="hl"><span class="cmp-tag">Polecam</span>Standard<span class="cmp-price">690&nbsp;zł<small> / mies.</small></span><span class="cmp-sub">program rozwija się razem z firmą</span></th>
+        <th scope="col">Pełny<span class="cmp-price">1&nbsp;090&nbsp;zł<small> / mies.</small></span><span class="cmp-sub">program jest kluczowy dla pracy firmy</span></th>
       </tr></thead>
       <tbody>
-        <tr><th scope="row">Usuwanie błędów po okresie rękojmi</th><td>170&nbsp;zł/h</td><td class="hl"><span class="y" aria-hidden="true">✓</span> w cenie</td></tr>
-        <tr><th scope="row">Aktualizacje po zmianach w systemie, przeglądarce albo połączonych programach</th><td>170&nbsp;zł/h</td><td class="hl"><span class="y" aria-hidden="true">✓</span> w cenie</td></tr>
-        <tr><th scope="row">Konta pracowników i współpraca z urządzeniami, np. drukarką etykiet</th><td>170&nbsp;zł/h</td><td class="hl"><span class="y" aria-hidden="true">✓</span> w cenie</td></tr>
-        <tr><th scope="row">Kopie zapasowe danych</th><td>po Twojej stronie</td><td class="hl"><span class="y" aria-hidden="true">✓</span> w cenie</td></tr>
-        <tr><th scope="row">Zgłoszenia w dni robocze, w godzinach z umowy</th><td>brak</td><td class="hl"><span class="y" aria-hidden="true">✓</span> w cenie</td></tr>
-        <tr><th scope="row">Serwer, e-maile i do 200 SMS miesięcznie</th><td>opłacasz sam</td><td class="hl"><span class="y" aria-hidden="true">✓</span> w cenie</td></tr>
-        <tr><th scope="row">Drobne zmiany, np. nowe pole w formularzu albo inny wygląd wydruku</th><td>170&nbsp;zł/h</td><td class="hl">2 albo 4&nbsp;h w pakiecie, po 150&nbsp;zł/h</td></tr>
+        <tr><th scope="row">Serwer i baza danych</th><td><span class="y" aria-label="tak">✓</span></td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">E-maile i do 200 SMS miesięcznie</th><td><span class="y" aria-label="tak">✓</span></td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Kopie zapasowe danych</th><td><span class="y" aria-label="tak">✓</span></td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Usuwanie błędów po okresie rękojmi</th><td><span class="y" aria-label="tak">✓</span></td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Aktualizacje po zmianach w systemie, przeglądarce albo połączonych programach</th><td><span class="y" aria-label="tak">✓</span></td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Zgłoszenia w dni robocze, w godzinach z umowy</th><td><span class="y" aria-label="tak">✓</span></td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Konta pracowników i współpraca z urządzeniami</th><td>170&nbsp;zł/h</td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Godziny na drobne zmiany w miesiącu</th><td>170&nbsp;zł/h</td><td class="hl">2&nbsp;h</td><td>4&nbsp;h</td></tr>
+        <tr><th scope="row">Pierwszeństwo przy zgłoszeniach</th><td><span class="n" aria-label="nie">—</span></td><td class="hl"><span class="n" aria-label="nie">—</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Spotkanie co kwartał: co poprawić, co rozwinąć</th><td><span class="n" aria-label="nie">—</span></td><td class="hl"><span class="n" aria-label="nie">—</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
       </tbody>
     </table>
     </div>
-    <p class="cmp-note">W obu wariantach korzystasz z programu na licencji, dane Twojej firmy pozostają do Twojej dyspozycji, a błędy w okresie rękojmi usuwam bezpłatnie.</p>
-    <div class="calc" hidden>
-      <p class="calc-h">Policz utrzymanie</p>
-      <p class="calc-lbl" id="calc-lbl">Godziny na drobne zmiany w miesiącu</p>
-      <div class="calc-opts" role="radiogroup" aria-labelledby="calc-lbl">
-        <label><input type="radio" name="calc-h" value="0" checked><span>bez godzin</span></label>
-        <label><input type="radio" name="calc-h" value="2"><span>2 godziny</span></label>
-        <label><input type="radio" name="calc-h" value="4"><span>4 godziny</span></label>
-      </div>
-      <div class="calc-out" aria-live="polite"><b id="calc-price">390&nbsp;zł</b> miesięcznie<span id="calc-desc">serwer, powiadomienia i opieka nad programem</span></div>
-      <a class="calc-cta" href="../#kontakt">Zapytaj o wycenę →</a>
+    <p class="cmp-note">Nie musisz zajmować się serwerem ani rachunkami u dostawców. SMS-y ponad 200 w miesiącu rozliczamy według zużycia. Domenę opłacasz sam.</p>
+    </section>
+
+    <section class="tabpan" id="pan-twoj" role="tabpanel" aria-labelledby="tab-twoj">
+    <h3 class="tab-h">Na serwerze Twojej firmy</h3>
+    <div class="cmp-wrap">
+    <table class="cmp cmp3">
+      <caption>Utrzymanie programu na serwerze Twojej firmy</caption>
+      <colgroup><col class="c1"><col><col><col></colgroup>
+      <thead><tr>
+        <th scope="col"><span class="sr">Zakres</span></th>
+        <th scope="col">Podstawowy<span class="cmp-price">290&nbsp;zł<small> / mies.</small></span><span class="cmp-sub">program działa stabilnie, zmiany rzadko</span></th>
+        <th scope="col" class="hl"><span class="cmp-tag">Polecam</span>Standard<span class="cmp-price">590&nbsp;zł<small> / mies.</small></span><span class="cmp-sub">program rozwija się razem z firmą</span></th>
+        <th scope="col">Pełny<span class="cmp-price">990&nbsp;zł<small> / mies.</small></span><span class="cmp-sub">program jest kluczowy dla pracy firmy</span></th>
+      </tr></thead>
+      <tbody>
+        <tr><th scope="row">Kontrola kopii zapasowych</th><td><span class="y" aria-label="tak">✓</span></td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Usuwanie błędów po okresie rękojmi</th><td><span class="y" aria-label="tak">✓</span></td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Aktualizacje po zmianach w systemie, przeglądarce albo połączonych programach</th><td><span class="y" aria-label="tak">✓</span></td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Zgłoszenia w dni robocze, w godzinach z umowy</th><td><span class="y" aria-label="tak">✓</span></td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Konta pracowników i współpraca z urządzeniami</th><td>170&nbsp;zł/h</td><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Godziny na drobne zmiany w miesiącu</th><td>170&nbsp;zł/h</td><td class="hl">2&nbsp;h</td><td>4&nbsp;h</td></tr>
+        <tr><th scope="row">Pierwszeństwo przy zgłoszeniach</th><td><span class="n" aria-label="nie">—</span></td><td class="hl"><span class="n" aria-label="nie">—</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Spotkanie co kwartał: co poprawić, co rozwinąć</th><td><span class="n" aria-label="nie">—</span></td><td class="hl"><span class="n" aria-label="nie">—</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+      </tbody>
+    </table>
     </div>
-    <p class="calc-static">Utrzymanie miesięcznie: 390&nbsp;zł bez godzin na zmiany, 690&nbsp;zł z 2 godzinami, 990&nbsp;zł z 4 godzinami.</p>
-    <script>(function(){var c=document.querySelector(".calc"),s=document.querySelector(".calc-static");if(!c)return;c.hidden=false;s.hidden=true;var p=document.getElementById("calc-price"),d=document.getElementById("calc-desc");c.addEventListener("change",function(e){var h=parseInt(e.target.value,10)||0;p.textContent=String(390+150*h).replace(/\B(?=(\d{3})+(?!\d))/g," ")+" zł";d.textContent=h?"w tym "+h+" godziny na drobne zmiany, po 150 zł":"serwer, powiadomienia i opieka nad programem";});})();</script>
-    <p>Godziny ponad pakiet rozliczam według stawki 170&nbsp;zł za godzinę, a niewykorzystane przepadają z końcem miesiąca. SMS-y ponad 200 w miesiącu rozliczamy według zużycia. Nowe funkcje wyceniam osobno. Jeśli program ma działać na Twoim serwerze, utrzymanie wyceniam indywidualnie.</p>
+    <p class="cmp-note">Program działa na serwerze albo w chmurze Twojej firmy. Serwer, domenę i wiadomości SMS opłacasz bezpośrednio u dostawców, a ja pomagam je wybrać i skonfigurować.</p>
+    </section>
+
+    <p>Godziny ponad pakiet rozliczam według stawki 170&nbsp;zł za godzinę, a niewykorzystane przepadają z końcem miesiąca. Nowe funkcje wyceniam osobno. W każdym pakiecie korzystasz z programu na licencji, dane Twojej firmy pozostają do Twojej dyspozycji, a błędy w okresie rękojmi usuwam bezpłatnie. Bez utrzymania z programu korzystasz dalej, a prace po okresie rękojmi rozliczam według stawki 170&nbsp;zł za godzinę.</p>
+    <script>(function(){var l=document.querySelector(".tabs");if(!l)return;var t=[].slice.call(l.querySelectorAll("[role=tab]"));l.hidden=false;[].forEach.call(document.querySelectorAll(".tab-h"),function(h){h.hidden=true;});function sel(b,f){t.forEach(function(x){var on=x===b;x.setAttribute("aria-selected",on?"true":"false");x.tabIndex=on?0:-1;document.getElementById(x.getAttribute("aria-controls")).hidden=!on;});if(f)b.focus();}t.forEach(function(b,i){b.addEventListener("click",function(){sel(b);});b.addEventListener("keydown",function(e){var k=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(k){e.preventDefault();sel(t[(i+k+t.length)%t.length],true);}});});sel(t[0]);})();</script>
 
     <h2 id="przeglad-it">Przegląd IT z raportem</h2>
     <p>Przegląd to sprawdzenie, w jakim stanie są komputery, sieć i dane w Twojej firmie. Podczas przeglądu niczego nie naprawiam. Dostajesz opis tego, co działa dobrze, co jest ryzykowne i co zrobić najpierw. Stanowisko to jeden komputer, przy którym ktoś pracuje.</p>
