@@ -73,6 +73,9 @@
 .doc table.cmp3 tbody th{padding:9px 8px;font-size:13px}
 .doc table.cmp3 tbody td{padding:9px 3px;font-size:12.5px}
 }
+.doc table.cmp-prog .cmp-price{font-size:21px}
+.doc table.cmp-prog tbody td{font-size:14px}
+@media (max-width:600px){.doc table.cmp-prog .cmp-price{font-size:12px;letter-spacing:-.02em}.doc table.cmp-prog tbody td{font-size:12px}}
 .doc main p.cmp-note{margin:-8px 0 22px;font-size:15px;color:var(--muted)}
 @media (max-width:600px){
 .doc table.cmp{font-size:14px}
@@ -119,17 +122,32 @@
 
     <h2 id="programy">Programy na zamówienie</h2>
     <p>Program przygotowuję pod sposób pracy Twojej firmy, np. do pilnowania przeglądów maszyn albo zleceń w warsztacie. Nie musisz zamawiać wszystkiego od razu. Jeśli chcesz, pracę możemy podzielić na zamknięte etapy. Płacisz wtedy mniej na start i szybciej dostajesz działający program, a o kolejnym etapie decydujesz Ty. Cenę ustalamy przed rozpoczęciem prac.</p>
-    <table class="tbl tbl-ref">
-      <caption>Przykładowe projekty</caption>
-      <thead><tr><th scope="col">Przykład</th><th scope="col">Co dostajesz</th><th scope="col">Cena</th></tr></thead>
+    <div class="cmp-wrap">
+    <table class="cmp cmp3 cmp-prog">
+      <caption>Programy na zamówienie: przykłady</caption>
+      <colgroup><col class="c1"><col><col><col></colgroup>
+      <thead><tr>
+        <th scope="col"><span class="sr">Zakres</span></th>
+        <th scope="col" class="hl"><span class="cmp-tag">Dobry start</span>Ewidencja i terminy<span class="cmp-price">5&nbsp;000–8&nbsp;000&nbsp;zł</span><span class="cmp-sub">np. przeglądy maszyn, szkolenia BHP</span></th>
+        <th scope="col">Obsługa zleceń<span class="cmp-price">12&nbsp;000–18&nbsp;000&nbsp;zł</span><span class="cmp-sub">np. warsztat, stolarnia, serwis</span></th>
+        <th scope="col">Zlecenia i magazyn<span class="cmp-price">15&nbsp;000–25&nbsp;000&nbsp;zł</span><span class="cmp-sub">np. firma, która wydaje materiały do zleceń</span></th>
+      </tr></thead>
       <tbody>
-        <tr><td>Ewidencja i pilnowanie terminów, np. przeglądów maszyn albo szkoleń BHP</td><td>Listę z wyszukiwaniem, formularz do wpisywania danych, przypomnienia o terminach i zapis do pliku Excel. Zwykle 4–6 tygodni.</td><td style="white-space:nowrap" data-l="Cena">5&nbsp;000–8&nbsp;000&nbsp;zł</td></tr>
-        <tr><td>Obsługa zleceń, np. w warsztacie albo stolarni</td><td>Biuro przyjmuje zlecenie i przydziela je osobie, a pracownik widzi swoje zadania i oznacza postęp, np. na telefonie. Do tego historia zmian i zestawienia. Zwykle 8–12 tygodni.</td><td style="white-space:nowrap" data-l="Cena">12&nbsp;000–18&nbsp;000&nbsp;zł</td></tr>
-        <tr><td>Rozbudowa działającego programu</td><td>Np. magazyn dołożony do programu do zleceń. Korzysta z tych samych danych i tych samych kont pracowników.</td><td style="white-space:nowrap" data-l="Cena">3&nbsp;000–7&nbsp;000&nbsp;zł</td></tr>
-        <tr><td>Połączenie z innym programem</td><td>Np. przekazywanie danych do programu księgowego albo zamówień ze sklepu, żeby nie przepisywać ich ręcznie.</td><td style="white-space:nowrap" data-l="Cena">wycena indywidualna</td></tr>
+        <tr><th scope="row">Lista z wyszukiwaniem i formularz do wpisywania danych</th><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Przypomnienia e-mail o terminach</th><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Zapis do pliku Excel</th><td class="hl"><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Konta pracowników</th><td class="hl">wspólny dostęp</td><td>role: biuro i pracownik</td><td>role: biuro, pracownik i magazyn</td></tr>
+        <tr><th scope="row">Przydzielanie zadań i postęp na telefonie</th><td class="hl"><span class="n" aria-label="nie">—</span></td><td><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Historia zmian: kto, co i kiedy zmienił</th><td class="hl"><span class="n" aria-label="nie">—</span></td><td><span class="y" aria-label="tak">✓</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Zestawienia</th><td class="hl">proste</td><td>według pracownika i klienta</td><td>także zużycie materiałów</td></tr>
+        <tr><th scope="row">Magazyn: stany, przyjęcia, wydania do zleceń</th><td class="hl"><span class="n" aria-label="nie">—</span></td><td><span class="n" aria-label="nie">—</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Liczba ekranów (orientacyjnie)</th><td class="hl">3–5</td><td>8–12</td><td>12–20</td></tr>
+        <tr><th scope="row">Czas przygotowania</th><td class="hl">zwykle 4–6 tygodni</td><td>zwykle 8–12 tygodni</td><td>zwykle 12–16 tygodni</td></tr>
       </tbody>
     </table>
-    <p>Zmiany i rozbudowę programu, który już działa, rozliczam według stawki 170&nbsp;zł za godzinę. Od czego zależy cena programu, opisuję w artykule <a href="../artykuly/ile-kosztuje-program-na-zamowienie.html">Ile kosztuje program na zamówienie?</a></p>
+    </div>
+    <p>Każdy kolejny program ma więcej ekranów, więcej ról z różnymi uprawnieniami i więcej powiązań między danymi, np. zlecenia z pracownikiem, klientem i materiałem. Każde takie powiązanie trzeba zaprojektować, zaprogramować i przetestować, dlatego rośnie cena. Cena w widełkach zależy od tego, ile jest rodzajów danych, np. same maszyny albo maszyny i szkolenia razem, czy przenosimy dane z Excela, ile jest ról z różnymi uprawnieniami i czy wydruki mają mieć wzór Twojej firmy. Dokładną kwotę podaję przed rozpoczęciem prac.</p>
+    <p>Drobne zmiany w działającym programie rozliczam według stawki 170&nbsp;zł za godzinę. Rozbudowę, np. magazyn dołożony do programu do zleceń, wyceniam z góry, zwykle na 3&nbsp;000–7&nbsp;000&nbsp;zł. Połączenie z innym programem, np. księgowym, wyceniam indywidualnie. Więcej o cenach w artykule <a href="../artykuly/ile-kosztuje-program-na-zamowienie.html">Ile kosztuje program na zamówienie?</a></p>
 
     <h2 id="utrzymanie">Utrzymanie programu</h2>
     <p>Po odbiorze program pracuje w Twojej firmie każdego dnia. W ramach utrzymania poprawiam błędy, instaluję aktualizacje, pilnuję kopii zapasowych i odbieram zgłoszenia. Program może działać na moim serwerze albo na serwerze Twojej firmy. Dotyczy tylko programów, które przygotowałem.</p>
