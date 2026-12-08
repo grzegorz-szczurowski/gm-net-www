@@ -44,7 +44,7 @@
 <link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
 <link rel="stylesheet" href="../assets/gm-net.css?v=27">
-<style>.hero .wrap:has(> .raport-fan) { grid-template-columns: 1.15fr 1fr; gap: 48px; } .raport-fan { margin: 0; position: relative; justify-self: center; width: 100%; max-width: 440px; } .raport-fan a { position: relative; display: block; aspect-ratio: 600 / 640; } .raport-fan img { position: absolute; width: 64%; height: auto; border-radius: 4px; box-shadow: 0 22px 46px rgba(0,0,0,.45); transition: transform .2s; } .raport-fan .r1 { left: 0; top: 2%; transform: rotate(-5deg); } .raport-fan .r2 { right: 0; top: 9%; transform: rotate(3deg); } .raport-fan a:hover .r2 { transform: rotate(1deg) translateY(-4px); } .raport-fan figcaption { margin-top: 12px; font-size: 13px; color: #c3d1e2; text-align: center; } ul.cols-list { columns: 2; column-gap: 40px; max-width: 980px; } ul.cols-list li { break-inside: avoid; } ol.it-steps { margin: 0; padding-left: 20px; } ol.it-steps li { margin: 0 0 8px; } #kiedy, #poprawki, #przeglad-it, #kontrahenci, #faq { padding: 64px 0; } @media (max-width: 900px) { .hero .wrap:has(> .raport-fan) { grid-template-columns: 1fr; } .raport-fan { max-width: 360px; } ul.cols-list { columns: 1; } #kiedy, #poprawki, #przeglad-it, #kontrahenci, #faq { padding: 44px 0; } }</style>
+<style>.hero .wrap:has(> .raport-fan) { grid-template-columns: 1.15fr 1fr; gap: 48px; } .raport-fan { margin: 0; position: relative; justify-self: center; width: 100%; max-width: 440px; } .raport-fan a { position: relative; display: block; aspect-ratio: 600 / 640; } .raport-fan img { position: absolute; width: 64%; height: auto; border-radius: 4px; box-shadow: 0 22px 46px rgba(0,0,0,.45); transition: transform .2s; } .raport-fan .r1 { left: 0; top: 2%; transform: rotate(-5deg); } .raport-fan .r2 { right: 0; top: 9%; transform: rotate(3deg); } .raport-fan a:hover .r2 { transform: rotate(1deg) translateY(-4px); } .raport-fan figcaption { margin-top: 12px; font-size: 13px; color: #c3d1e2; text-align: center; } ul.cols-list { columns: 2; column-gap: 40px; max-width: 980px; } ul.cols-list li { break-inside: avoid; } .it-ceny { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 22px; } .it-ceny div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; } .it-ceny span { display: block; font-size: 14px; color: var(--muted); } .it-ceny b { display: block; font-family: var(--head); font-size: 24px; color: var(--navy); margin-top: 2px; } .it-cta { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 20px 0 8px; } .it-cta span { font-size: 15px; color: var(--muted); } .raport-fan .r1 { outline: 1px solid rgba(255,255,255,.28); } ol.it-steps { margin: 0; padding-left: 20px; } ol.it-steps li { margin: 0 0 8px; } #kiedy, #poprawki, #przeglad-it, #kontrahenci, #faq { padding: 64px 0; } @media (max-width: 900px) { .hero .wrap:has(> .raport-fan) { grid-template-columns: 1fr; } .raport-fan { max-width: 360px; } ul.cols-list { columns: 1; } .it-ceny { grid-template-columns: 1fr; } #kiedy, #poprawki, #przeglad-it, #kontrahenci, #faq { padding: 44px 0; } }</style>
 </head>
 <body>
 
@@ -141,11 +141,12 @@
         </ol>
       </div>
     </div>
-    <div class="strip" style="margin-top:22px;background:#fff">
-      <p><b>Cena przeglądu:</b> do 5 stanowisk od 1&nbsp;190&nbsp;zł · 6–15 stanowisk 1&nbsp;590–2&nbsp;190&nbsp;zł · 16–50 stanowisk 2&nbsp;500–3&nbsp;700&nbsp;zł. Rachunek bez VAT.</p>
-      <a class="btn btn-red" href="#kontakt" style="color:#fff" data-goatcounter-click="it-zamow-przeglad-cena" data-goatcounter-title="Zamów przegląd IT (IT, cena)">Zamów przegląd IT</a>
+    <div class="it-ceny">
+      <div><span>do 5 stanowisk</span><b>od 1&nbsp;190&nbsp;zł</b></div>
+      <div><span>6–15 stanowisk</span><b>1&nbsp;590–2&nbsp;190&nbsp;zł</b></div>
+      <div><span>16–50 stanowisk</span><b>2&nbsp;500–3&nbsp;700&nbsp;zł</b></div>
     </div>
-    <p class="more-links"><a href="../przyklad-raportu-z-przegladu-it.pdf" target="_blank" rel="noopener">Zobacz przykładowy raport (PDF, firma fikcyjna) →</a> · <a href="../cennik/#przeglad-it">Cennik →</a></p>
+    <p class="it-cta"><a class="btn btn-red" href="#kontakt" style="color:#fff" data-goatcounter-click="it-zamow-przeglad-cena" data-goatcounter-title="Zamów przegląd IT (IT, cena)">Zamów przegląd IT</a> <span>Rachunek bez VAT. Dokładną cenę podaję przed rozpoczęciem. <a href="../przyklad-raportu-z-przegladu-it.pdf" target="_blank" rel="noopener">Przykładowy raport (PDF) →</a></span></p>
     <p class="stack">Przegląd nie jest certyfikacją, formalnym audytem ani testem włamania.</p>
   </div>
 </section>
