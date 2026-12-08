@@ -178,7 +178,7 @@
   .menu-btn:focus-visible, nav a:focus-visible { outline: 3px solid #FF4D4D; outline-offset: 2px; }
   @keyframes menuIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
   @keyframes menuFade { from { opacity: 0; } to { opacity: 1; } }
-  @media (max-width: 1080px) {
+  @media (max-width: 900px) {
     header .wrap { height: auto !important; min-height: 64px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; row-gap: 0; }
     header.menu-ready .menu-btn { display: inline-flex; }
     nav { order: 3; width: 100%; flex-wrap: wrap; gap: 6px 18px; padding: 8px 0 2px; }
@@ -195,11 +195,11 @@
   }
   @media (prefers-reduced-motion: reduce) { header.menu-ready nav.open, .menu-backdrop { animation: none; } }
   @media (max-width: 360px) { .menu-txt { display: none; } .menu-btn { padding: 0 12px; } }
-  @media (min-width: 1081px) { nav { gap: 15px; } nav a { font-size: 14px; white-space: nowrap; } nav .btn, nav a.navbtn { padding: 8px 14px; } }
+  @media (min-width: 901px) and (max-width: 1100px) { nav { gap: 15px; } nav a { font-size: 14px; white-space: nowrap; } nav .btn, nav a.navbtn { padding: 8px 14px; } }
   nav a.navcta { border: 1.5px solid var(--navy); color: var(--navy); font-weight: 600; padding: 8px 16px; border-radius: 6px; margin-right: -14px; white-space: nowrap; }
   nav a.navcta:hover, nav a.navcta[aria-current="page"] { background: var(--navy); color: #fff !important; }
-  @media (min-width: 1081px) { nav a.navcta { padding: 7px 12px; margin-right: -5px; } }
-  @media (max-width: 1080px) {
+  @media (min-width: 901px) and (max-width: 1100px) { nav a.navcta { padding: 7px 12px; margin-right: -5px; } }
+  @media (max-width: 900px) {
     nav a.navcta { border: 0; padding: 0; margin: 0; background: none; color: var(--navy) !important; font-weight: 700; }
     header.menu-ready nav.open a.navcta { justify-content: center; margin-top: 16px; border: 1.5px solid var(--navy); border-radius: 8px; box-shadow: none; background: #fff; }
     header.menu-ready nav.open a.navcta + a { margin-top: 10px; }
