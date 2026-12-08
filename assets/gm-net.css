@@ -195,10 +195,10 @@
   }
   @media (prefers-reduced-motion: reduce) { header.menu-ready nav.open, .menu-backdrop { animation: none; } }
   @media (max-width: 360px) { .menu-txt { display: none; } .menu-btn { padding: 0 12px; } }
-  @media (min-width: 1081px) and (max-width: 1250px) { nav { gap: 15px; } nav a { font-size: 14px; white-space: nowrap; } nav .btn, nav a.navbtn { padding: 8px 14px; } }
+  @media (min-width: 1081px) { nav { gap: 15px; } nav a { font-size: 14px; white-space: nowrap; } nav .btn, nav a.navbtn { padding: 8px 14px; } }
   nav a.navcta { border: 1.5px solid var(--navy); color: var(--navy); font-weight: 600; padding: 8px 16px; border-radius: 6px; margin-right: -14px; white-space: nowrap; }
   nav a.navcta:hover, nav a.navcta[aria-current="page"] { background: var(--navy); color: #fff !important; }
-  @media (min-width: 1081px) and (max-width: 1250px) { nav a.navcta { padding: 7px 12px; margin-right: -5px; } }
+  @media (min-width: 1081px) { nav a.navcta { padding: 7px 12px; margin-right: -5px; } }
   @media (max-width: 1080px) {
     nav a.navcta { border: 0; padding: 0; margin: 0; background: none; color: var(--navy) !important; font-weight: 700; }
     header.menu-ready nav.open a.navcta { justify-content: center; margin-top: 16px; border: 1.5px solid var(--navy); border-radius: 8px; box-shadow: none; background: #fff; }
