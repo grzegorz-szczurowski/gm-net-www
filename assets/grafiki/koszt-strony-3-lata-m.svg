@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 452" width="340" height="452">
+<title>Koszt strony internetowej: budowa raz, opłaty co roku przez 3 lata</title><style>text{font-family:"Segoe UI",Calibri,Arial,sans-serif;fill:#002540;font-size:13.5px}.s{fill:#5d6977;font-size:13.5px}.b{font-weight:700}.w{fill:#fff}.r{fill:#BF0000;font-weight:700}.c{text-anchor:middle}.h{font-size:16px;font-weight:700}.ch{fill:#fff;stroke:#9AA6B4;stroke-width:1.5}.ln{fill:none;stroke:#002540;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style>
+<rect x="0" y="0" width="340" height="132" rx="12" fill="#002540"/>
+<text x="16" y="30" class="h w">Budowa</text>
+<text x="96" y="30" style="fill:#C9D3DF">płacisz raz</text>
+<text x="16" y="64" class="w">rozmowa o firmie</text>
+<text x="16" y="88" class="w">projekt strony</text>
+<text x="16" y="112" class="w">treści i zdjęcia</text>
+<text x="190" y="64" class="w">ustawienia</text>
+<text x="190" y="88" class="w">uruchomienie</text>
+<path class="ln" d="M170 138v14M164 146l6 6 6-6"/>
+<rect x="0" y="158" width="340" height="196" rx="12" fill="#F4F6F9"/>
+<text x="16" y="188" class="h">Co roku przez 3 lata</text>
+<rect x="12" y="202" width="96" height="26" rx="8" class="ch"/><text x="24" y="220">domena</text>
+<rect x="116" y="202" width="120" height="26" rx="8" class="ch"/><text x="128" y="220">hosting i SSL</text>
+<rect x="12" y="234" width="130" height="26" rx="8" class="ch"/><text x="24" y="252">kopie zapasowe</text>
+<rect x="150" y="234" width="112" height="26" rx="8" class="ch"/><text x="162" y="252">aktualizacje</text>
+<rect x="12" y="266" width="140" height="26" rx="8" class="ch"/><text x="24" y="284">zmiany w treści</text>
+<rect x="12" y="304" width="150" height="38" rx="8" fill="#fff"/>
+<text x="24" y="320" class="b" style="font-size:13px">Rok 1</text><text x="24" y="336" class="s" style="font-size:13px">często promocja</text>
+<rect x="170" y="304" width="158" height="38" rx="8" fill="#fff" stroke="#BF0000" stroke-width="1.5"/>
+<text x="182" y="320" class="b" style="font-size:13px">Rok 2 i 3</text><text x="182" y="336" class="r" style="font-size:13px">cena odnowienia</text>
+<path class="ln" d="M170 360v14M164 368l6 6 6-6"/>
+<rect x="0" y="380" width="340" height="72" rx="12" fill="#F4F6F9" stroke="#002540" stroke-width="1.5"/>
+<text x="170" y="410" class="c b" style="font-size:15px">Porównuj oferty po sumie:</text>
+<text x="170" y="434" class="c b" style="font-size:15px">budowa + opłaty przez 36 miesięcy</text>
+</svg>
