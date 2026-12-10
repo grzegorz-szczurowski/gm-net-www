@@ -1,8 +1,8 @@
 /* GM-NET - wspolne style strony (strona glowna i podstrony uslug). */
   /* Kroj zastepczy dla Century Gothic (TeX Gyre Adventor, GUST Font License) - pobierany tylko,
      gdy w systemie nie ma Century Gothic (Mac, iPhone, Android, Linux). */
-  @font-face { font-family: "GM Adventor"; src: url("fonts/texgyreadventor-regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
-  @font-face { font-family: "GM Adventor"; src: url("fonts/texgyreadventor-bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
+  @font-face { font-family: "GM Adventor"; src: url("fonts/texgyreadventor-regular.woff2") format("woff2"), url("fonts/texgyreadventor-regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "GM Adventor"; src: url("fonts/texgyreadventor-bold.woff2") format("woff2"), url("fonts/texgyreadventor-bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
   :root {
     /* Paleta i kroje zgodne z Księgą znaku GM-NET */
     --navy: #002540; --red: #BF0000; --red-light: #FF4D4D;
@@ -421,7 +421,7 @@
     .cards-home .card.main { display: block; padding: 30px 28px; }
   }
   @media (max-width: 600px) {
-    .hero .eyebrow.eb-wide { display: none; }
+    .hero .eyebrow.eb-wide { font-size: 11px; letter-spacing: 2px; margin-bottom: 12px; }
     .cards-home .card:not(.main) { grid-template-columns: 1fr; }
     .cards-home .card:not(.main) .ico { grid-row: auto; margin-bottom: 14px; }
     .cards-home .card:not(.main) > :not(.ico) { grid-column: 1; }
