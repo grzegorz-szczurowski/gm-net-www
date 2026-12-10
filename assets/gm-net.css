@@ -99,6 +99,7 @@
 
   /* jak pracuje */
   .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; counter-reset: s; }
+  .steps.s5 { grid-template-columns: repeat(5, 1fr); }
   .step { position: relative; padding-top: 22px; border-top: 2px solid var(--line); }
   .step::before { counter-increment: s; content: "0" counter(s); display: block; font-family: var(--head); font-weight: 700; color: var(--navy); font-size: 34px; line-height: 1; letter-spacing: 0; }
   .step::after { content: ""; position: absolute; top: -6px; left: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--red); }
@@ -226,9 +227,10 @@
     .contact .vcf { display: block; text-align: center; border: 1.5px solid rgba(255,255,255,.5); border-radius: 6px; padding: 12px 22px; color: #fff; font-weight: 600; text-decoration: none; }
     .cards, .examples, .coop, .articles { grid-template-columns: 1fr; }
     .steps { grid-template-columns: 1fr 1fr; }
+    .steps.s5 .step:last-child { grid-column: 1 / -1; }
     section { padding: 64px 0; }
   }
-  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } header img { height: 36px; } }
+  @media (max-width: 520px) { .steps, .steps.s5 { grid-template-columns: 1fr; } .steps.s5 .step:last-child { grid-column: auto; } header img { height: 36px; } }
 
   /* podstrony uslug */
   .crumbs { font-size: 14px; color: #9fb3cb; margin-bottom: 14px; }
