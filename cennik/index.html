@@ -115,14 +115,24 @@
   <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector(".menu-btn"),n=h.querySelector("nav"),t=b.querySelector(".menu-txt"),bd=null;h.classList.add("menu-ready");function set(o){n.classList.toggle("open",o);h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");t.textContent=o?"Zamknij":"Menu";document.documentElement.style.overflow=o?"hidden":"";if(o&&!bd){bd=document.createElement("div");bd.className="menu-backdrop";bd.addEventListener("click",function(){set(false);});document.body.appendChild(bd);}else if(!o&&bd){bd.remove();bd=null;}}b.addEventListener("click",function(){set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){set(false);b.focus();}});var mq=window.matchMedia("(min-width: 901px)");if(mq.addEventListener)mq.addEventListener("change",function(m){if(m.matches)set(false);});})();</script>
 </header>
 
+<div class="hero sub">
+  <div class="wrap">
+    <div>
+      <div class="crumbs"><a href="../">Strona główna</a> › Cennik</div>
+      <div class="eyebrow">Ceny i zasady współpracy</div>
+      <h1>Cennik</h1>
+      <p>Orientacyjne ceny trzech przykładowych programów o różnym poziomie zaawansowania. Cenę Twojego programu podaję po rozmowie, przed rozpoczęciem prac.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="../#kontakt" data-goatcounter-click="cennik-hero-wycena" data-goatcounter-title="Zapytaj o wycenę (Cennik, góra)">Zapytaj o wycenę</a>
+      </div>
+      <p class="note">Ceny aktualne od grudnia 2026 r.</p>
+    </div>
+    <img class="mark" src="../assets/gm-net-znak-ciemne-tlo.svg" alt="">
+  </div>
+</div>
+
 <main>
   <article class="wrap">
-    <div class="crumbs"><a href="../">Strona główna</a> › Cennik</div>
-    <div class="eyebrow">Ceny i zasady współpracy</div>
-    <h1>Cennik</h1>
-    <p class="lead">Orientacyjne ceny trzech przykładowych programów o różnym poziomie zaawansowania. Cenę Twojego programu podaję po rozmowie, przed rozpoczęciem prac.</p>
-    <p class="skrot"><span><b>Program</b> od 6&nbsp;000&nbsp;zł</span><span><b>Utrzymanie</b> od 200&nbsp;zł miesięcznie</span><span><b>Płatność</b> po odbiorze</span></p>
-    <p class="meta">Ceny aktualne od grudnia 2026 r. <a href="../#kontakt">Zapytaj o wycenę →</a></p>
 
     <h2 id="programy">Orientacyjne ceny: trzy przykłady</h2>
     <p>To nie są pakiety do wyboru. Przykłady pokazują, ile kosztuje program prosty, średnio zaawansowany i zaawansowany. Twój program powstanie pod sposób pracy Twojej firmy, więc jego zakres i cena mogą być inne.</p>
