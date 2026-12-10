@@ -486,3 +486,91 @@
     .doc table.tbl caption { display: block; }
     .doc table.tbl td.mid[data-l]::before { content: attr(data-l) ": "; font-weight: 700; color: var(--navy); }
   }
+
+  /* Dopracowanie graficzne 2026-12-11 (v30): jeden rytm odstepow na komputerze i telefonie
+     (wczesniej padding 104px z v12 nadpisywal regule mobilna 64px), nowoczesne efekty
+     z poszanowaniem prefers-reduced-motion. Efekty przewijania wlacza assets/fx.js. */
+  :root {
+    --sec-y: clamp(64px, 8vw, 112px);
+    --radius: 14px;
+    --ease: cubic-bezier(.2, .7, .2, 1);
+    --shadow-lg: 0 20px 48px -12px rgba(0,37,64,.22), 0 4px 12px rgba(0,37,64,.05);
+    interpolate-size: allow-keywords;
+  }
+  ::selection { background: var(--navy); color: #fff; }
+  section { padding: var(--sec-y) 0; }
+  .sec-head { margin-bottom: clamp(32px, 4vw, 52px); }
+  .hero .wrap { padding-top: clamp(56px, 7vw, 104px); padding-bottom: clamp(64px, 8vw, 112px); }
+  .hero.sub .wrap { padding-top: clamp(44px, 5.5vw, 80px); padding-bottom: clamp(52px, 6.5vw, 88px); }
+  .doc .hero + main { padding-top: clamp(40px, 5vw, 64px); }
+  .doc main { padding-bottom: clamp(56px, 7vw, 96px); }
+  @media (max-width: 600px) { .wrap { padding: 0 20px; } }
+
+  /* naglowek: po przewinieciu mocniejsze rozmycie tla i cien */
+  header { transition: box-shadow .3s var(--ease), background-color .3s var(--ease); }
+  header.scrolled { background: rgba(255,255,255,.8); -webkit-backdrop-filter: saturate(1.8) blur(14px); backdrop-filter: saturate(1.8) blur(14px); box-shadow: 0 8px 28px -12px rgba(0,37,64,.25); border-bottom-color: transparent; }
+  @media (min-width: 901px) {
+    nav a:not(.btn) { position: relative; padding: 6px 0; }
+    nav a:not(.btn)::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; border-radius: 2px; background: var(--red); transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ease); }
+    nav a:not(.btn):hover::after, nav a.cur::after, nav a[aria-current="page"]:not(.btn)::after { transform: scaleX(1); }
+  }
+
+  /* sekcje granatowe: delikatna poswiata i siatka w tle */
+  .hero, .contact { background:
+      radial-gradient(900px 520px at 88% -10%, rgba(255,77,77,.16), transparent 62%),
+      radial-gradient(760px 460px at -5% 110%, rgba(70,130,200,.24), transparent 60%),
+      var(--navy); position: relative; overflow: hidden; }
+  .hero::before, .contact::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+      background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+      background-size: 56px 56px;
+      -webkit-mask-image: radial-gradient(ellipse 70% 80% at 70% 30%, #000 10%, transparent 72%); mask-image: radial-gradient(ellipse 70% 80% at 70% 30%, #000 10%, transparent 72%); }
+  .hero > .wrap, .contact > .wrap { position: relative; z-index: 1; }
+  .hero .wrap > div:first-child > * { animation: heroIn .8s var(--ease) both; }
+  .hero .wrap > div:first-child > :nth-child(2) { animation-delay: .06s; }
+  .hero .wrap > div:first-child > :nth-child(3) { animation-delay: .12s; }
+  .hero .wrap > div:first-child > :nth-child(4) { animation-delay: .18s; }
+  .hero .wrap > div:first-child > :nth-child(n+5) { animation-delay: .24s; }
+  .hero .wrap > :not(:first-child) { animation: heroIn 1s .2s var(--ease) both; }
+  .hero .mark { animation: heroIn 1s .2s var(--ease) both, markFloat 7s 1.2s ease-in-out infinite; }
+  @keyframes heroIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  @keyframes markFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+
+  /* przyciski */
+  .btn { border-radius: 8px; }
+  .btn-red { box-shadow: 0 8px 20px -8px rgba(191,0,0,.6); }
+  .btn-red:hover { box-shadow: 0 14px 28px -10px rgba(191,0,0,.7); transform: translateY(-2px); }
+  .btn-ghost:hover { background: rgba(255,255,255,.08); transform: translateY(-2px); }
+
+  /* karty i bloki: wspolny promien, uniesienie z cieniem */
+  .card, .ex, .panel, .fact, .art, .faq details, .contact .vcard { border-radius: var(--radius); }
+  .card { transition: transform .35s var(--ease), box-shadow .35s var(--ease), background-color .35s var(--ease), border-color .35s var(--ease); }
+  .card:hover { background: #fff; border-color: var(--line); box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+  .card .ico { transition: transform .4s var(--ease); }
+  .card:hover .ico { transform: translateY(-2px) scale(1.08); }
+  .art { transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s var(--ease); }
+  .art:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: transparent; }
+  .art .go { display: inline-block; transition: transform .3s var(--ease), color .2s; }
+  .art:hover .go { transform: translateX(4px); }
+  .step::after { box-shadow: 0 0 0 4px rgba(191,0,0,.12); }
+  .step { transition: border-color .3s var(--ease); }
+  .step:hover { border-top-color: var(--red); }
+
+  /* pytania: plynne rozwijanie (Chrome, Edge; inne przegladarki bez animacji) */
+  .faq details { transition: box-shadow .3s var(--ease), border-color .3s var(--ease); }
+  .faq details:hover { border-color: #c6d0dc; }
+  .faq details[open] { box-shadow: 0 12px 32px -16px rgba(0,37,64,.25); }
+  .faq summary::after { transition: transform .3s var(--ease); }
+  .faq details[open] summary::after { content: "+"; transform: rotate(45deg); }
+  details::details-content { block-size: 0; overflow: hidden; transition: block-size .35s var(--ease), content-visibility .35s allow-discrete; }
+  details[open]::details-content { block-size: auto; }
+
+  /* pojawianie sie przy przewijaniu (klasa fx na <html> dodawana przez fx.js) */
+  .fx .rv { opacity: 0; translate: 0 22px; transition: opacity .7s var(--ease) var(--d, 0s), translate .7s var(--ease) var(--d, 0s) !important; }
+  .fx .rv.in { opacity: 1; translate: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero .wrap > *, .hero .wrap > div:first-child > *, .hero .mark { animation: none !important; }
+    .card:hover, .art:hover, .art:hover .go, .btn-red:hover, .btn-ghost:hover, .card:hover .ico { transform: none; }
+    details::details-content { transition: none; }
+    .fx .rv { opacity: 1; translate: none; transition: none !important; }
+  }
