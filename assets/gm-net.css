@@ -574,3 +574,62 @@
     details::details-content { transition: none; }
     .fx .rv { opacity: 1; translate: none; transition: none !important; }
   }
+
+  /* Dopracowanie 2026-12-11 (v31), po przegladzie trendow UI/UX z ChatGPT, Gemini i Perplexity:
+     pasek faktow w hero, oferta w ukladzie bento, typografia (zwarte naglowki, rowne cyfry,
+     wywazone lamanie wierszy) i spokojniejsze efekty najechania. */
+  h1, h2 { letter-spacing: -.02em; text-wrap: balance; }
+  h3 { text-wrap: balance; }
+  p, li { text-wrap: pretty; }
+  .sec-head p { max-width: 65ch; }
+  .cmp-price, .proof b, .ex-price b, .step b, .cmp-opts b, td.cena { font-variant-numeric: lining-nums tabular-nums; }
+
+  /* Pasek faktow pod przyciskami w hero */
+  .hero .proof { list-style: none; margin: 34px 0 0; padding: 24px 0 0; border-top: 1px solid rgba(255,255,255,.14);
+    display: grid; grid-template-columns: repeat(4, max-content); gap: 18px 26px; justify-content: start; }
+  .hero .proof b { white-space: nowrap; -webkit-hyphens: none; hyphens: none; }
+  @media (max-width: 1100px) and (min-width: 601px) { .hero .proof { grid-template-columns: repeat(2, max-content); gap: 18px 40px; } }
+  .hero .proof li { margin: 0; padding: 0; min-width: 0; }
+  .hero .proof b { display: block; font-family: var(--head); font-weight: 700; font-size: 22px; line-height: 1.1; color: #fff; letter-spacing: -.01em; }
+  .hero .proof span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.35; color: #9fb3cb; max-width: 14ch; }
+  @media (max-width: 600px) {
+    .hero .proof { grid-template-columns: 1fr 1fr; gap: 20px 18px; margin-top: 28px; }
+    .hero .proof b { font-size: 20px; }
+  }
+
+  /* Oferta w ukladzie bento: najwazniejszy program na dwie kolumny, kafel z cena */
+  .examples.bento { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .bento .ex { background: #fff; border: 1px solid var(--line); display: flex; flex-direction: column;
+    transition: border-color .25s var(--ease), box-shadow .25s var(--ease), transform .25s var(--ease); }
+  .bento .ex:hover { border-color: #b8c5d4; box-shadow: 0 14px 32px -18px rgba(0,37,64,.28); transform: translateY(-2px); }
+  .bento .ex-wide { grid-column: span 2; background: #fff linear-gradient(135deg, rgba(0,37,64,.035), rgba(0,37,64,0) 60%); }
+  .bento .st { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: auto 0 0; padding: 20px 0 0; }
+  .bento .st li { margin: 0; font-size: 13px; font-weight: 600; line-height: 1.3; padding: 5px 12px; border-radius: 20px; background: #eef2f7; color: var(--navy); }
+  .bento .st li:nth-child(2) { background: #fff3dc; color: #7a4d00; }
+  .bento .st li:nth-child(3) { background: #e4eefa; color: #0b4a85; }
+  .bento .st li:nth-child(4) { background: #e3f3e8; color: #1c6131; }
+  .bento .ex-price { background: var(--navy); border-color: var(--navy); color: #fff; text-decoration: none; justify-content: space-between; gap: 10px; position: relative; overflow: hidden; }
+  .bento .ex-price::after { content: ""; position: absolute; right: -40px; top: -40px; width: 140px; height: 140px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,77,77,.35), rgba(255,77,77,0) 70%); pointer-events: none; }
+  .bento .ex-price .k { font-size: 15px; color: #c3d1e2; }
+  .bento .ex-price b { font-family: var(--head); font-size: clamp(28px, 3vw, 36px); line-height: 1.05; letter-spacing: -.02em; color: #fff; }
+  .bento .ex-price .go { font-weight: 700; font-size: 15px; color: #fff; }
+  .bento .ex-price:hover { background: #00335a; border-color: #00335a; }
+  .bento .ex-price:hover .go { text-decoration: underline; text-underline-offset: 4px; }
+  @media (max-width: 900px) {
+    .examples.bento { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 600px) {
+    .examples.bento { grid-template-columns: 1fr; }
+    .bento .ex-wide { grid-column: auto; }
+  }
+
+  /* Spokojniejsze efekty: mniejsze uniesienie kart i lzejsze cienie przyciskow */
+  .card:hover { transform: translateY(-2px); }
+  .btn-red { box-shadow: 0 6px 16px -8px rgba(191,0,0,.5); }
+  .btn-red:hover { box-shadow: 0 10px 22px -10px rgba(191,0,0,.6); transform: translateY(-1px); }
+  .more-links a, .doc main p a { text-underline-offset: 3px; text-decoration-thickness: 1px; transition: text-decoration-thickness .15s; }
+  .more-links a:hover, .doc main p a:hover { text-decoration-thickness: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    .bento .ex, .bento .ex:hover, .btn-red:hover { transition: none; transform: none; }
+  }
