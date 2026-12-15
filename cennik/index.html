@@ -97,7 +97,7 @@
 .doc .cmp-opts div{text-align:left}
 }
 .doc table.cmp-pak4 col.c1{width:32%}.doc table.cmp-pak4 .cmp-name{min-height:0}.doc table.cmp-pak4 thead th{vertical-align:top}
-@media (max-width:600px){.doc table.cmp-pak4 tr{grid-template-columns:repeat(4,1fr)}.doc table.cmp-pak4 thead th{font-size:12px;padding:12px 2px 10px}.doc table.cmp-pak4 tbody td{font-size:12px;padding:8px 3px}.doc table.cmp-pak4 .cmp-sub{display:block;font-size:10px}}
+@media (max-width:600px){.doc table.cmp-pak4 tr{grid-template-columns:repeat(4,1fr)}.doc table.cmp-pak4 thead th{font-size:12px;padding:12px 2px 10px}.doc table.cmp-pak4 tbody td{font-size:12px;padding:8px 3px}.doc table.cmp-pak4 .cmp-sub{display:block;font-size:10px}.doc table.cmp-pak4 tbody td[colspan="3"]{grid-column:2/-1}}
 </style>
 </head>
 <body class="doc">
@@ -148,6 +148,9 @@
         <th scope="col"><span class="cmp-lvl">Proces i magazyn</span><span class="cmp-name">Serwis z magazynem części</span><span class="cmp-sub">np. serwis z własnym magazynem</span></th>
       </tr></thead>
       <tbody>
+        <tr class="cmp-grp"><th scope="rowgroup" colspan="4">Ile zapłacisz</th></tr>
+        <tr><th scope="row">Budowa programu – płacisz raz</th><td class="hl">od 7&nbsp;500&nbsp;zł</td><td class="hl">od 19&nbsp;500&nbsp;zł</td><td class="hl">od 36&nbsp;000&nbsp;zł</td></tr>
+        <tr><th scope="row">Utrzymanie i opieka – co miesiąc</th><td class="hl">od 240&nbsp;zł</td><td class="hl">od 450&nbsp;zł</td><td class="hl">od 450&nbsp;zł</td></tr>
         <tr class="cmp-grp"><th scope="rowgroup" colspan="4">Funkcje</th></tr>
         <tr><th scope="row">Co prowadzi program</th><td>maszyny, wózki i urządzenia UDT z terminami</td><td>zlecenia, klienci, urządzenia i historia napraw</td><td>także części i materiały</td></tr>
         <tr><th scope="row">Przypomnienia</th><td>e-mail przed przeglądem, konserwacją i badaniem UDT</td><td>e-mail i SMS o wizycie i kolejnym przeglądzie</td><td>także o częściach poniżej minimum</td></tr>
@@ -162,10 +165,7 @@
         <tr><th scope="row">Program księgowy albo sprzedażowy</th><td><span class="n" aria-label="nie">—</span></td><td colspan="2">wycena indywidualna, od 4&nbsp;500&nbsp;zł</td></tr>
         <tr><th scope="row">KSeF, np. faktury zakupowe do przyjęć magazynowych</th><td><span class="n" aria-label="nie">—</span></td><td colspan="2">wycena indywidualna, od 5&nbsp;500&nbsp;zł</td></tr>
         <tr class="cmp-grp"><th scope="rowgroup" colspan="4">Realizacja</th></tr>
-        <tr><th scope="row">Czas przygotowania</th><td>3–4 tygodnie</td><td>8–12 tygodni</td><td>12–16 tygodni</td></tr>
-        <tr class="cmp-grp"><th scope="rowgroup" colspan="4">Ile zapłacisz</th></tr>
-        <tr><th scope="row">Budowa programu – płacisz raz</th><td class="hl">od 7&nbsp;500&nbsp;zł</td><td class="hl">od 19&nbsp;500&nbsp;zł</td><td class="hl">od 36&nbsp;000&nbsp;zł</td></tr>
-        <tr><th scope="row">Utrzymanie i opieka – co miesiąc</th><td class="hl">od 240&nbsp;zł</td><td class="hl">od 450&nbsp;zł</td><td class="hl">od 450&nbsp;zł</td></tr>
+        <tr><th scope="row">Czas przygotowania</th><td>3–4 tygodnie</td><td>8–12 tygodni</td><td>14–18 tygodni</td></tr>
       </tbody>
     </table>
     </div>
@@ -195,19 +195,20 @@
         <th scope="col"><span class="cmp-name">Rozszerzony</span></th>
       </tr></thead>
       <tbody>
+        <tr class="cmp-grp"><th scope="rowgroup" colspan="5">Ile zapłacisz</th></tr>
+        <tr><th scope="row">Opłata – co miesiąc</th><td class="hl">240&nbsp;zł</td><td class="hl">450&nbsp;zł</td><td class="hl">790&nbsp;zł</td><td class="hl">1&nbsp;290&nbsp;zł</td></tr>
         <tr class="cmp-grp"><th scope="rowgroup" colspan="5">Różnice</th></tr>
         <tr><th scope="row">Użytkownicy</th><td>do 3</td><td>do 5</td><td>do 10</td><td>do 20</td></tr>
         <tr><th scope="row">Pomoc dla pracowników i zmiany ustawień</th><td>płatna osobno</td><td>1 godzina w miesiącu</td><td>2 godziny</td><td>4 godziny</td></tr>
         <tr><th scope="row">Czas reakcji w dni robocze</th><td>do 3 dni</td><td>do 2 dni</td><td>do 1 dnia</td><td>do 1 dnia</td></tr>
         <tr><th scope="row">Awarie w pierwszej kolejności</th><td><span class="n" aria-label="nie">—</span></td><td><span class="n" aria-label="nie">—</span></td><td><span class="n" aria-label="nie">—</span></td><td><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Powiadomienia SMS</th><td><span class="n" aria-label="nie">—</span></td><td colspan="3">według zużycia</td></tr>
         <tr class="cmp-grp"><th scope="rowgroup" colspan="5">W każdym pakiecie</th></tr>
-        <tr><th scope="row">Serwer, adres programu i szyfrowane połączenie</th><td colspan="4"><span class="y" aria-label="tak">✓</span></td></tr>
-        <tr><th scope="row">Codzienne kopie zapasowe ze sprawdzaniem odtwarzania</th><td colspan="4"><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Serwer i szyfrowane połączenie</th><td colspan="4"><span class="y" aria-label="tak">✓</span></td></tr>
+        <tr><th scope="row">Kopie zapasowe</th><td colspan="4"><span class="y" aria-label="tak">✓</span></td></tr>
         <tr><th scope="row">Aktualizacje, monitorowanie i reakcja na awarie</th><td colspan="4"><span class="y" aria-label="tak">✓</span></td></tr>
         <tr><th scope="row">Usuwanie błędów, czyli niezgodności z odebranym zakresem</th><td colspan="4"><span class="y" aria-label="tak">✓</span></td></tr>
-        <tr><th scope="row">Powiadomienia</th><td colspan="4">e-mail w cenie, SMS-y według zużycia</td></tr>
-        <tr class="cmp-grp"><th scope="rowgroup" colspan="5">Ile zapłacisz</th></tr>
-        <tr><th scope="row">Opłata – co miesiąc</th><td class="hl">240&nbsp;zł</td><td class="hl">450&nbsp;zł</td><td class="hl">790&nbsp;zł</td><td class="hl">1&nbsp;290&nbsp;zł</td></tr>
+        <tr><th scope="row">Powiadomienia e-mail</th><td colspan="4"><span class="y" aria-label="tak">✓</span></td></tr>
       </tbody>
     </table>
     </div>
