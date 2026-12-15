@@ -77,6 +77,7 @@
 .doc table.cmp3 tbody td{padding:9px 3px;font-size:12.5px}
 }
 .doc table.cmp-prog .cmp-price{font-size:21px}
+.doc table.cmp-prog thead th{vertical-align:top}.doc table.cmp-prog .cmp-name{display:block;min-height:2.6em}
 .doc table.cmp-prog tbody td{font-size:14px}
 @media (max-width:600px){.doc table.cmp-prog,.doc table.cmp-prog thead,.doc table.cmp-prog tbody{display:block}.doc table.cmp-prog colgroup{display:none}.doc table.cmp-prog tr{display:grid;grid-template-columns:repeat(3,1fr)}.doc table.cmp-prog thead th:first-child{display:none}.doc table.cmp-prog thead th{font-size:12.5px;padding:14px 4px 12px}.doc table.cmp-prog .cmp-tag{white-space:nowrap;font-size:9.5px;padding:3px 7px;letter-spacing:.03em}.doc table.cmp-prog .cmp-price{font-size:14px;letter-spacing:-.01em}.doc table.cmp-prog tbody th{grid-column:1/-1;background:var(--bg-soft);font-weight:700;color:var(--navy);font-size:12.5px;padding:7px 10px}.doc table.cmp-prog tbody td{border-top:0;padding:8px 5px;font-size:12.5px}.doc table.cmp-prog tbody td[colspan]{grid-column:1/-1}}
 .doc main ul.zasady{list-style:none;padding:16px 20px;margin:4px 0 18px;background:var(--bg-soft);border-radius:12px;display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;font-size:15.5px}.doc main ul.zasady li{margin:0;padding-left:18px;position:relative}.doc main ul.zasady li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--red)}@media (max-width:600px){.doc main ul.zasady{grid-template-columns:1fr}}
@@ -142,9 +143,9 @@
       <colgroup><col class="c1"><col><col><col></colgroup>
       <thead><tr>
         <th scope="col"><span class="sr">Zakres</span></th>
-        <th scope="col"><span class="cmp-lvl">Jedno zadanie</span>Przeglądy maszyn i UDT<span class="cmp-sub">np. zakład produkcyjny; podobnie szkolenia BHP i uprawnienia</span></th>
-        <th scope="col"><span class="cmp-lvl">Pełny proces</span>Zlecenia serwisowe<span class="cmp-sub">np. serwis urządzeń, klimatyzacji, firma montażowa</span></th>
-        <th scope="col"><span class="cmp-lvl">Proces i magazyn</span>Serwis z magazynem części<span class="cmp-sub">np. serwis z własnym magazynem</span></th>
+        <th scope="col"><span class="cmp-lvl">Jedno zadanie</span><span class="cmp-name">Przeglądy maszyn i UDT</span><span class="cmp-sub">np. zakład produkcyjny; podobnie szkolenia BHP i uprawnienia</span></th>
+        <th scope="col"><span class="cmp-lvl">Pełny proces</span><span class="cmp-name">Zlecenia serwisowe</span><span class="cmp-sub">np. serwis urządzeń, klimatyzacji, firma montażowa</span></th>
+        <th scope="col"><span class="cmp-lvl">Proces i magazyn</span><span class="cmp-name">Serwis z magazynem części</span><span class="cmp-sub">np. serwis z własnym magazynem</span></th>
       </tr></thead>
       <tbody>
         <tr class="cmp-grp"><th scope="rowgroup" colspan="4">Funkcje</th></tr>
