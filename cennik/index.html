@@ -80,6 +80,7 @@
 .doc table.cmp-prog thead th{vertical-align:top}.doc table.cmp-prog .cmp-name{display:block;min-height:2.6em}
 .doc table.cmp-prog tbody td{font-size:14px}
 @media (max-width:600px){.doc table.cmp-prog,.doc table.cmp-prog thead,.doc table.cmp-prog tbody{display:block}.doc table.cmp-prog colgroup{display:none}.doc table.cmp-prog tr{display:grid;grid-template-columns:repeat(3,1fr)}.doc table.cmp-prog thead th:first-child{display:none}.doc table.cmp-prog thead th{font-size:12.5px;padding:14px 4px 12px}.doc table.cmp-prog .cmp-tag{white-space:nowrap;font-size:9.5px;padding:3px 7px;letter-spacing:.03em}.doc table.cmp-prog .cmp-price{font-size:14px;letter-spacing:-.01em}.doc table.cmp-prog tbody th{grid-column:1/-1;background:var(--bg-soft);font-weight:700;color:var(--navy);font-size:12.5px;padding:7px 10px}.doc table.cmp-prog tbody td{border-top:0;padding:8px 5px;font-size:12.5px}.doc table.cmp-prog tbody td[colspan]{grid-column:1/-1}}
+@media (max-width:600px){.doc table.cmp-prog tbody td[colspan="2"]{grid-column:2/-1}}
 .doc main ul.zasady{list-style:none;padding:16px 20px;margin:4px 0 18px;background:var(--bg-soft);border-radius:12px;display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;font-size:15.5px}.doc main ul.zasady li{margin:0;padding-left:18px;position:relative}.doc main ul.zasady li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--red)}@media (max-width:600px){.doc main ul.zasady{grid-template-columns:1fr}}
 .doc main p.cmp-note{margin:-8px 0 22px;font-size:15px;color:var(--muted)}
 @media (max-width:600px){
@@ -159,8 +160,8 @@
         <tr class="cmp-grp"><th scope="rowgroup" colspan="4">Integracje</th></tr>
         <tr><th scope="row">Import danych z Excela</th><td>lista maszyn i terminów</td><td>klienci i urządzenia</td><td>także stany i ceny części</td></tr>
         <tr><th scope="row">Powiadomienia dla klienta o stanie zlecenia</th><td><span class="n" aria-label="nie">—</span></td><td>SMS: technik w drodze, zlecenie gotowe</td><td>także: czekamy na część</td></tr>
-        <tr><th scope="row">Program księgowy albo sprzedażowy</th><td colspan="3">wycena osobna, od 3&nbsp;000&nbsp;zł</td></tr>
-        <tr><th scope="row">KSeF, np. faktury zakupowe do przyjęć magazynowych</th><td colspan="3">wycena osobna, od 4&nbsp;000&nbsp;zł</td></tr>
+        <tr><th scope="row">Program księgowy albo sprzedażowy</th><td><span class="n" aria-label="nie">—</span></td><td colspan="2">wycena osobna, od 3&nbsp;000&nbsp;zł</td></tr>
+        <tr><th scope="row">KSeF, np. faktury zakupowe do przyjęć magazynowych</th><td><span class="n" aria-label="nie">—</span></td><td colspan="2">wycena osobna, od 4&nbsp;000&nbsp;zł</td></tr>
         <tr class="cmp-grp"><th scope="rowgroup" colspan="4">Realizacja</th></tr>
         <tr><th scope="row">Czas przygotowania</th><td>3–4 tygodnie</td><td>8–12 tygodni</td><td>12–16 tygodni</td></tr>
         <tr class="cmp-grp"><th scope="rowgroup" colspan="4">Ile zapłacisz</th></tr>
