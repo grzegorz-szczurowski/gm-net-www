@@ -27,7 +27,7 @@
 
   // Artykuly: doczytanie do ramki "Porozmawiajmy" i klikniecie w nia.
   var cta = document.querySelector("article .cta-box");
-  if (!cta || !/^\/artykuly\/.+/.test(page)) return;
+  if (!cta || !/^\/poradniki\/.+/.test(page)) return;
   Array.prototype.forEach.call(cta.querySelectorAll("a"), function (a) {
     a.addEventListener("click", function () { send("porozmawiajmy: " + page, document.title); });
   });

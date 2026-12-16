@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopie zapasowe w małej firmie. Jak sprawdzić, czy działają? – GM-NET</title>
+<meta name="description" content="Kopia to jeszcze nie odzyskane dane. Liczby, polskie przypadki, 7 pytań do osoby od IT, jak długo chmura trzyma usunięte dane i kalendarz testów kopii.">
+<link rel="canonical" href="https://www.gm-net.pl/poradniki/kopie-zapasowe-w-malej-firmie.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://www.gm-net.pl/poradniki/kopie-zapasowe-w-malej-firmie.html">
+<meta property="og:site_name" content="GM-NET">
+<meta property="og:title" content="Kopie zapasowe w małej firmie. Jak sprawdzić, czy można odzyskać dane?">
+<meta property="og:description" content="Kopia to jeszcze nie odzyskane dane. 7 pytań o kopie zapasowe i prosty test, który pokaże, czy w razie awarii firma odzyska swoje dane.">
+<meta property="og:image" content="https://www.gm-net.pl/assets/og-image.png?v=6">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="icon" href="../assets/gm-net-favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/gm-net-favicon-180.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Kopie zapasowe w małej firmie. Jak sprawdzić, czy można odzyskać dane?","inLanguage":"pl","datePublished":"2026-12-04","dateModified":"2026-12-09","author":{"@type":"Person","name":"Grzegorz Szczurowski","url":"https://www.gm-net.pl/"},"publisher":{"@type":"Organization","name":"GM-NET","url":"https://www.gm-net.pl/"},"mainEntityOfPage":"https://www.gm-net.pl/poradniki/kopie-zapasowe-w-malej-firmie.html","image":"https://www.gm-net.pl/assets/og-image.png?v=6"}
+</script>
+<link rel="preload" href="../assets/fonts/texgyreadventor-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/texgyreadventor-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/gm-net.css?v=32">
+</head>
+<body class="doc">
+
+<header>
+  <div class="wrap">
+    <a href="../"><img src="../assets/gm-net-logo-bez-hasla.svg" alt="GM-NET – strona główna"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg class="i-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="i-close" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="menu-txt">Menu</span></button>
+    <nav id="menu" aria-label="Menu główne">
+      <a href="../programy-na-zamowienie/">Programy</a>
+      <a href="../cennik/">Cennik</a>
+      <a href="../poradniki/" class="cur">Poradniki</a>
+      <a href="../o-mnie/">O mnie</a>
+      <a class="btn btn-red" href="../#kontakt">Kontakt</a>
+    </nav>
+  </div>
+  <script>(function(){var h=document.currentScript.parentNode,b=h.querySelector(".menu-btn"),n=h.querySelector("nav"),t=b.querySelector(".menu-txt"),bd=null;h.classList.add("menu-ready");function set(o){n.classList.toggle("open",o);h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");t.textContent=o?"Zamknij":"Menu";document.documentElement.style.overflow=o?"hidden":"";if(o&&!bd){bd=document.createElement("div");bd.className="menu-backdrop";bd.addEventListener("click",function(){set(false);});document.body.appendChild(bd);}else if(!o&&bd){bd.remove();bd=null;}}b.addEventListener("click",function(){set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){set(false);b.focus();}});var mq=window.matchMedia("(min-width: 901px)");if(mq.addEventListener)mq.addEventListener("change",function(m){if(m.matches)set(false);});})();</script>
+</header>
+
+<main>
+  <article class="wrap">
+    <div class="crumbs"><a href="../">Strona główna</a> › <a href="./">Poradniki</a></div>
+    <div class="eyebrow">Bezpieczeństwo IT</div>
+    <h1>Kopie zapasowe w małej firmie. Jak sprawdzić, czy można odzyskać dane?</h1>
+    <p class="lead">Gdy pytam w firmie o kopie zapasowe, zwykle słyszę: „tak, robimy”. Dużo rzadziej ktoś wie, czy z tych kopii da się naprawdę odzyskać dane i ile by to trwało. Można to sprawdzić bez wiedzy technicznej.</p>
+    <p class="meta">Grzegorz Szczurowski · 4 grudnia 2026 r., aktualizacja 7 grudnia 2026 r. · ok. 9 minut czytania</p>
+
+    <div class="box short"><b>W skrócie</b>
+      <ul>
+        <li>Liczy się to, czy z kopii da się odzyskać dane i ile to potrwa.</li>
+        <li>Trzymaj co najmniej jedną kopię poza firmą i jedną, której atak nie zmieni ani nie usunie.</li>
+        <li>Raz w miesiącu przywróć na próbę kilka plików. Prosty test opisuję niżej.</li>
+        <li>OneDrive i Dysk Google przechowują usunięte dane tylko przez określony czas, więc dane z chmury, bez których firma nie pracuje, też potrzebują osobnej kopii.</li>
+      </ul>
+    </div>
+
+    <h2>Kopia to jeszcze nie odzyskane dane</h2>
+    <p>Kopia zapasowa ma jeden cel: żeby po awarii, kradzieży, pomyłce albo ataku dało się odtworzyć dane i wrócić do pracy. Sam fakt, że kopia się wykonuje, tego nie gwarantuje. Często okazuje się, że:</p>
+    <ul>
+      <li>kopia obejmuje tylko część danych, a ważne pliki leżą w innym miejscu,</li>
+      <li>kopia od kilku tygodni się nie wykonuje, a nikt nie dostaje o tym informacji,</li>
+      <li>kopia jest na dysku podłączonym na stałe do komputera albo serwera i została zaszyfrowana razem z danymi,</li>
+      <li>nikt nie wie, jak przywrócić dane i ile to potrwa.</li>
+    </ul>
+    <p>Dlatego zamiast „czy robimy kopie” pytaj: „czy wiemy, że da się z nich odzyskać dane?”.</p>
+
+    <h2>Co mówią liczby</h2>
+    <p>Przestępcy wiedzą, że kopia zapasowa odbiera im okup, więc atakują ją w pierwszej kolejności. W badaniu Sophos z 2024 roku <b>94% zaatakowanych firm</b> potwierdziło, że przestępcy próbowali przejąć ich kopie, a w 57% przypadków im się to udało (<a href="https://www.sophos.com/en-us/press/press-releases/2024/04/ransomware-payments-increase-500-last-year-finds-sophos-state" target="_blank" rel="noopener">Sophos, 2024</a>).</p>
+    <p>Różnica w skutkach jest ogromna. Firmy, których kopie zostały przejęte, częściej miały zaszyfrowane dane (85% wobec 52%), częściej płaciły okup (67% wobec 36%), a odtworzenie kosztowało je ok. 8 razy więcej (mediana 3 mln dolarów wobec 375 tys.) (<a href="https://www.sophos.com/en-us/blog/the-impact-of-compromised-backups-on-ransomware-outcomes" target="_blank" rel="noopener">Sophos</a>).</p>
+    <p>Druga rzecz to pewność siebie. W raporcie Veeam z 2026 roku 90% firm deklarowało, że odtworzy dane po incydencie, a wszystkie dane odzyskało tylko 28% tych, które rzeczywiście zostały zaatakowane. Średnio udało się odzyskać 72% danych (<a href="https://www.veeam.com/company/press-release/veeam-report-reveals-a-market-wide-shift-from-recovery-confidence-to-proven-data-resilience-amid-ransomware-threats-and-ai-adoption.html" target="_blank" rel="noopener">Veeam, 2026</a>).</p>
+    <p>Badania objęły głównie organizacje większe niż typowa mała firma, ale wniosek pasuje do każdej skali: kopia, której nikt nie chroni i nie sprawdza, zawodzi wtedy, kiedy jest najbardziej potrzebna.</p>
+
+    <h2>Polskie przypadki</h2>
+    <ul>
+      <li><b>Urząd Gminy Sokołów Podlaski</b> (sierpień 2024): po ataku ransomware urząd odrzucił żądanie okupu i według komunikatu w krótkim czasie przywrócił pracę z kopii zapasowych (<a href="https://cyberdefence24.pl/cyberbezpieczenstwo/atak-ransomware-na-urzad-gminy-w-sokolowie-podlaskim-danych-nie-wykradziono" target="_blank" rel="noopener">CyberDefence24</a>).</li>
+      <li><b>Starostwo Powiatowe w Jędrzejowie</b> (październik 2024): codzienna nocna kopia została zaszyfrowana razem z danymi. Według CyberDefence24 starostwo najprawdopodobniej odtworzyło dane z pełnej kopii z lipca, a mieszkańców poproszono o sprawdzenie wniosków złożonych po 1 lipca (<a href="https://cyberdefence24.pl/cyberbezpieczenstwo/atak-hakerski-w-jedrzejowie-starostwo-tlumaczy-incydent" target="_blank" rel="noopener">CyberDefence24</a>).</li>
+      <li><b>GOPS w Aleksandrowie</b> (2022): kopię robiono na dysku sieciowym, więc atak zaszyfrował ją razem z danymi ok. 1500 klientów ośrodka. Dane trzeba było odtwarzać z pomocą firmy zewnętrznej, a w 2025 r. UODO nałożył kary na ośrodek i na wójta (<a href="https://uodo.gov.pl/pl/138/3793" target="_blank" rel="noopener">UODO</a>).</li>
+    </ul>
+    <p>Jędrzejów dobrze pokazuje, co znaczy „jak daleko wstecz”. Kopia była codziennie, ale została zaszyfrowana. Starostwo najprawdopodobniej musiało sięgnąć po kopię z lipca, więc dane z ponad trzech miesięcy trzeba było sprawdzać albo odtwarzać.</p>
+
+    <h2>7 pytań do osoby od IT</h2>
+    <p>Odpowiedzi powinna znać osoba, która zajmuje się IT w firmie. Jeśli słyszysz „nie wiem”, to też coś mówi.</p>
+
+    <h3>1. Co dokładnie jest kopiowane?</h3>
+    <p>Pliki na serwerze, pulpity i dokumenty na komputerach, poczta, bazy danych programów, np. księgowego, ustawienia urządzeń. Często kopia obejmuje serwer, ale już nie dokumenty zapisane na laptopach.</p>
+
+    <h3>2. Jak często i jak daleko wstecz?</h3>
+    <p>Jeśli kopia wykonuje się raz w tygodniu, awaria tuż przed kolejną kopią może oznaczać utratę nawet tygodnia zmian. Dowiedz się też, ile wersji wstecz jest przechowywanych. Jeśli plik został uszkodzony dwa tygodnie temu, a kopie sięgają tylko kilka dni wstecz, nie da się go odzyskać.</p>
+
+    <h3>3. Gdzie są przechowywane kopie?</h3>
+    <p>Kopia w tym samym miejscu co dane nie chroni przed pożarem, zalaniem ani kradzieżą. Kopia na dysku stale podłączonym do sieci może zostać zaszyfrowana razem z danymi, jak w Aleksandrowie. Albo po prostu wymazana: CERT Polska zauważył w 2025 r., że kopii na serwerach NAS przestępcy zwykle nie szyfrowali, tylko czyścili cały dysk (<a href="https://cert.pl/posts/2026/04/raport-roczny-2025/" target="_blank" rel="noopener">CERT Polska, raport za 2025 r.</a>). CERT Polska w poradniku dla małych organizacji zaleca, żeby kopia nie była podłączona jako zasób w sieci roboczej (<a href="https://redakcja.samorzad.gov.pl/attachment/9702b7aa-aad1-4513-8a65-43e72ceeafd0" target="_blank" rel="noopener">Poradnik ransomware CSIRT NASK</a>). Trzymaj co najmniej jedną kopię poza firmą i jedną odizolowaną albo zabezpieczoną przed zmianą i usunięciem, także na wypadek przejęcia kont administratorów.</p>
+    <figure class="diagram"><a href="../assets/grafiki/kopie-przed-czym-chroni.svg" target="_blank" rel="noopener" title="Otwórz schemat w pełnym rozmiarze"><picture><source media="(max-width: 600px)" srcset="../assets/grafiki/kopie-przed-czym-chroni-m.svg"><img src="../assets/grafiki/kopie-przed-czym-chroni.svg" width="640" height="352" loading="lazy" alt="Tabela: kopia w firmie na stale podłączonym dysku chroni przed awarią dysku, ale nie przed pożarem, kradzieżą ani ransomware. Kopia poza firmą chroni przed awarią, pożarem i kradzieżą, a przed ransomware nie zawsze. Kopia odizolowana chroni przed awarią i ransomware, a przed pożarem tylko wtedy, gdy nie leży w firmie."></picture></a><figcaption>Każda kopia chroni przed czymś innym. Dlatego potrzebna jest co najmniej jedna kopia poza firmą i jedna odizolowana.</figcaption></figure>
+
+    <h3>4. Skąd wiadomo, że kopia się wykonała?</h3>
+    <p>Program do kopii powinien wysyłać powiadomienie o błędzie, a ktoś powinien je czytać. Jeśli powiadomień nie ma albo trafiają do skrzynki, której nikt nie sprawdza, nie wiadomo, kiedy kopia przestała działać.</p>
+
+    <h3>5. Kiedy ostatnio odtwarzano dane z kopii?</h3>
+    <p>Na to pytanie zwracam największą uwagę. Kopię najlepiej sprawdzić, próbnie odtwarzając z niej dane. Co jakiś czas przywróć wybrany folder, skrzynkę pocztową albo bazę programu w bezpieczne miejsce i zobacz, czy wszystko się otwiera.</p>
+
+    <h3>6. Ile potrwa powrót do pracy?</h3>
+    <p>Odzyskanie pojedynczego pliku może zająć kilka minut. Odtworzenie całego serwera może potrwać znacznie dłużej, zależnie od ilości danych, sprzętu i sposobu wykonywania kopii. Ustal, jak długo firma wytrzyma bez danego systemu i czy odtworzenie zmieści się w tym czasie.</p>
+
+    <h3>7. Kto wie, jak przywrócić dane?</h3>
+    <p>Jeśli wiedzę ma tylko jedna osoba, a jej akurat nie ma, kopie niewiele pomogą. Spisz prostą instrukcję odtwarzania i trzymaj ją tam, gdzie da się do niej dotrzeć bez serwera, bo ten może akurat nie działać.</p>
+
+    <div class="box"><b>Zasada 3-2-1:</b> co najmniej 3 kopie danych, na 2 różnych nośnikach, w tym 1 poza firmą. Tak opisuje ją też Ministerstwo Cyfryzacji (<a href="https://www.gov.pl/web/cyfryzacja/jak-nie-stracic-swoich-danych-czyli-kopie-zapasowe-w-pigulce" target="_blank" rel="noopener">gov.pl</a>). Dziś dodałbym do niej jeszcze dwa elementy: jedną kopię, której nie da się zmienić ani usunąć w razie ataku, i regularne próbne odtwarzanie.</div>
+
+    <h2>A co z danymi w chmurze?</h2>
+    <p>Microsoft 365 i Google Workspace dbają o to, żeby ich serwery działały. Usunięte albo zaszyfrowane dane przechowują jednak tylko przez określony czas, a zaszyfrowane pliki z komputera synchronizują się do chmury tak samo jak zwykłe. Google opisuje ochronę danych w chmurze jako odpowiedzialność współdzieloną, w której za treści i dostęp do nich odpowiada klient (<a href="https://services.google.com/fh/files/misc/google_workspace_data_protection_guide_en_dec2020.pdf" target="_blank" rel="noopener">Google</a>), a Microsoft oferuje kopię zapasową Microsoft 365 jako osobną, płatną usługę (<a href="https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview" target="_blank" rel="noopener">Microsoft</a>).</p>
+    <div class="tbl-wrap">
+    <table class="tbl">
+      <caption>Jak długo można odzyskać usunięte dane w standardzie</caption>
+      <thead><tr><th scope="col">Usługa</th><th scope="col">Co i jak długo</th><th scope="col">Źródło</th></tr></thead>
+      <tbody>
+        <tr><td>OneDrive i SharePoint</td><td>Usunięte pliki: 93 dni w koszu. Przywrócenie całego OneDrive do stanu sprzed ataku: do 30 dni wstecz.</td><td data-l="Źródło"><a href="https://learn.microsoft.com/en-us/compliance/assurance/assurance-sharepoint-onedrive-data-resiliency" target="_blank" rel="noopener">Microsoft</a></td></tr>
+        <tr><td>Poczta Exchange Online</td><td>Wiadomości usunięte z folderu Elementy usunięte: domyślnie 14 dni, maksymalnie 30.</td><td data-l="Źródło"><a href="https://learn.microsoft.com/en-us/exchange/security-and-compliance/recoverable-items-folder/recoverable-items-folder" target="_blank" rel="noopener">Microsoft</a></td></tr>
+        <tr><td>Dysk Google</td><td>Kosz: 30 dni. Po opróżnieniu kosza administrator może przywrócić dane jeszcze przez 25 dni, ale tylko dla wybranego zakresu dat, nie pojedyncze pliki.</td><td data-l="Źródło"><a href="https://knowledge.workspace.google.com/admin/drive/recover-deleted-files-and-folders-for-drive-users?hl=en" target="_blank" rel="noopener">Google</a></td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Jeśli zauważysz problem po dwóch miesiącach albo ktoś celowo usunie dane i opróżni kosz, standardowe mechanizmy mogą nie wystarczyć. Dla danych z chmury, bez których firma nie pracuje, zrób dodatkową, niezależną kopię.</p>
+
+    <h2>Prosty test, który zrobisz sam</h2>
+    <ol>
+      <li>Wybierz jeden ważny plik albo folder, np. umowy z ostatniego miesiąca.</li>
+      <li>Poproś osobę odpowiedzialną za IT o przywrócenie go z dwóch różnych kopii, np. najnowszej i starszej, do innego folderu.</li>
+      <li>Sprawdź, czy pliki się otwierają i czy są aktualne.</li>
+      <li>Zapisz, ile to trwało i kto to zrobił.</li>
+    </ol>
+    <p>Udany test potwierdza, że kopie działają przynajmniej w tym zakresie. A jeśli się nie uda, dowiadujesz się o tym w spokojny dzień, nie w czasie awarii.</p>
+
+    <h2>Kalendarz sprawdzania kopii</h2>
+    <p>Jednorazowy test to dobry początek. Na stałe wystarczy prosty rytm:</p>
+    <div class="tbl-wrap">
+    <table class="tbl">
+      <caption>Co i jak często sprawdzać</caption>
+      <thead><tr><th scope="col">Jak często</th><th scope="col">Co sprawdzić</th><th scope="col">Kto</th></tr></thead>
+      <tbody>
+        <tr><td>Co tydzień</td><td>Czy przyszły raporty z kopii i czy nie ma w nich błędów.</td><td data-l="Kto">Osoba od IT</td></tr>
+        <tr><td>Co miesiąc</td><td>Przywróć jeden folder albo kilka plików do innego miejsca i sprawdź, czy się otwierają.</td><td data-l="Kto">Osoba od IT</td></tr>
+        <tr><td>Co kwartał</td><td>Przywróć skrzynkę pocztową albo bazę programu, np. księgowego. Sprawdź, czy kopia poza firmą jest aktualna.</td><td data-l="Kto">Osoba od IT, z udziałem użytkownika</td></tr>
+        <tr><td>Raz w roku</td><td>Odtwórz na próbę cały serwer albo program, bez którego firma nie pracuje. Zmierz czas i zaktualizuj instrukcję odtwarzania.</td><td data-l="Kto">Osoba od IT i właściciel</td></tr>
+        <tr><td>Po każdej zmianie</td><td>Nowy program, nowy komputer, nowy folder z danymi: dopisz je do kopii.</td><td data-l="Kto">Osoba od IT</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Co zrobić, jeśli odpowiedzi nie są pewne</h2>
+    <p>Nie trzeba od razu wymieniać całego systemu kopii. Zacznij od podstaw: ustal, co ma być kopiowane, dodaj kopię poza firmą i jedną odizolowaną, włącz powiadomienia o błędach i zrób pierwsze próbne odtworzenie.</p>
+
+    <h2>Źródła</h2>
+    <ul class="sources">
+      <li>Sophos: <a href="https://www.sophos.com/en-us/press/press-releases/2024/04/ransomware-payments-increase-500-last-year-finds-sophos-state" target="_blank" rel="noopener">The State of Ransomware 2024</a> (komunikat prasowy, kwiecień 2024 r.)</li>
+      <li>Sophos: <a href="https://www.sophos.com/en-us/blog/the-impact-of-compromised-backups-on-ransomware-outcomes" target="_blank" rel="noopener">The impact of compromised backups on ransomware outcomes</a> (2024 r.)</li>
+      <li>Veeam: <a href="https://www.veeam.com/company/press-release/veeam-report-reveals-a-market-wide-shift-from-recovery-confidence-to-proven-data-resilience-amid-ransomware-threats-and-ai-adoption.html" target="_blank" rel="noopener">Data Trust and Resilience Report 2026</a> (14 kwietnia 2026 r.)</li>
+      <li>CyberDefence24: <a href="https://cyberdefence24.pl/cyberbezpieczenstwo/atak-ransomware-na-urzad-gminy-w-sokolowie-podlaskim-danych-nie-wykradziono" target="_blank" rel="noopener">Atak ransomware na Urząd Gminy w Sokołowie Podlaskim</a> (1 października 2024 r.)</li>
+      <li>CyberDefence24: <a href="https://cyberdefence24.pl/cyberbezpieczenstwo/atak-hakerski-w-jedrzejowie-starostwo-tlumaczy-incydent" target="_blank" rel="noopener">Atak hakerski w Jędrzejowie. Starostwo tłumaczy incydent</a> (18 listopada 2024 r.)</li>
+      <li>UODO: <a href="https://uodo.gov.pl/pl/138/3793" target="_blank" rel="noopener">Kara dla GOPS w Aleksandrowie i wójta</a> (23 czerwca 2025 r.)</li>
+      <li>CSIRT NASK: <a href="https://redakcja.samorzad.gov.pl/attachment/9702b7aa-aad1-4513-8a65-43e72ceeafd0" target="_blank" rel="noopener">Poradnik ransomware</a> (PDF)</li>
+      <li>CERT Polska: <a href="https://cert.pl/posts/2026/04/raport-roczny-2025/" target="_blank" rel="noopener">Raport roczny 2025</a> (kwiecień 2026 r.)</li>
+      <li>Ministerstwo Cyfryzacji: <a href="https://www.gov.pl/web/cyfryzacja/jak-nie-stracic-swoich-danych-czyli-kopie-zapasowe-w-pigulce" target="_blank" rel="noopener">Jak nie stracić swoich danych, czyli kopie zapasowe w pigułce</a> (26 czerwca 2023 r.)</li>
+      <li>Microsoft: <a href="https://learn.microsoft.com/en-us/compliance/assurance/assurance-sharepoint-onedrive-data-resiliency" target="_blank" rel="noopener">SharePoint and OneDrive data resiliency</a>, <a href="https://learn.microsoft.com/en-us/exchange/security-and-compliance/recoverable-items-folder/recoverable-items-folder" target="_blank" rel="noopener">Recoverable Items folder in Exchange Online</a>, <a href="https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview" target="_blank" rel="noopener">Microsoft 365 Backup</a></li>
+      <li>Google: <a href="https://knowledge.workspace.google.com/admin/drive/recover-deleted-files-and-folders-for-drive-users?hl=en" target="_blank" rel="noopener">Recover deleted files and folders for Drive users</a>, <a href="https://services.google.com/fh/files/misc/google_workspace_data_protection_guide_en_dec2020.pdf" target="_blank" rel="noopener">Google Workspace Data Protection Guide</a> (grudzień 2020 r.)</li>
+    </ul>
+
+    <section class="cta-box">
+      <h2>Kopie zapasowe w programie dla Twojej firmy</h2>
+      <p>Programy, które przygotowuję, działają na serwerze z kopiami zapasowymi w cenie utrzymania. Napisz, jaką pracę chcesz uporządkować.</p>
+      <a class="btn btn-red" href="../#kontakt">Porozmawiajmy</a>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/gm-net-logo-bez-hasla-ciemne-tlo.svg" alt="GM-NET">
+    <span>© 2026 GM-NET · Grzegorz Szczurowski · <a href="../">Strona główna</a> · <a href="https://www.linkedin.com/in/grzegorz-szczurowski/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.facebook.com/gmnetpl" target="_blank" rel="noopener">Facebook</a> · <a href="../poradniki/">Poradniki</a> · <a href="../prywatnosc.html">Prywatność</a></span>
+    <a class="foot-help" href="../pomoc-zdalna/" data-goatcounter-click="stopka-pomoc-zdalna" data-goatcounter-title="Pomoc zdalna (stopka)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><circle cx="12" cy="10" r="2" fill="#FF4D4D" stroke="none"/></svg>Pomoc zdalna</a>
+  </div>
+</footer>
+
+<script data-goatcounter="https://gm-net.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="../assets/fx.js?v=1" defer></script>
+<script src="../assets/gc.js?v=1" defer></script>
+</body>
+</html>
